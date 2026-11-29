@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T07:01+01:00",
+ "actualizado": "2026-11-29T08:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 58,
-   "ultima_ok": "2026-11-29T07:01+01:00"
+   "ultima_ok": "2026-11-29T08:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 3,
-   "ultima_ok": "2026-11-29T07:01+01:00"
+   "n": 2,
+   "ultima_ok": "2026-11-29T08:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -888,20 +888,6 @@
    "fin": "2026-12-04",
    "lat": 41.674202,
    "lon": -0.9534562,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30508585",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 16.434 · sentido decreciente · orientación noroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-11-29",
-   "fin": null,
-   "lat": 41.65094,
-   "lon": -0.83818,
    "precision": "exacta"
   }
  ]
