@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T12:01+01:00",
+ "actualizado": "2026-11-29T13:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 58,
-   "ultima_ok": "2026-11-29T12:01+01:00"
+   "ultima_ok": "2026-11-29T13:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 4,
-   "ultima_ok": "2026-11-29T12:01+01:00"
+   "n": 5,
+   "ultima_ok": "2026-11-29T13:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -891,31 +891,45 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30512253",
+   "id": "dgt-30513122",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 300.097 · sentido creciente · orientación norte",
+   "titulo": "A-2",
+   "via": "pk 316.807 · sentido creciente · orientación noreste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-11-29",
    "fin": null,
-   "lat": 41.74952,
-   "lon": -0.83956,
+   "lat": 41.66624,
+   "lon": -0.937365,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30512713",
+   "id": "dgt-30513985",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 301.358 · sentido decreciente · orientación sur",
+   "titulo": "N-125",
+   "via": "pk 7.918 · sentido creciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-11-29",
    "fin": null,
-   "lat": 41.75952,
-   "lon": -0.83449,
+   "lat": 41.66169,
+   "lon": -0.9566,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30514113",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 18.446 · sentido decreciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-11-29",
+   "fin": null,
+   "lat": 41.63477,
+   "lon": -0.83376,
    "precision": "exacta"
   }
  ]
