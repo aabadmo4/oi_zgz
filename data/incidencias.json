@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T10:01+01:00",
+ "actualizado": "2026-11-30T10:53+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 84,
-   "ultima_ok": "2026-11-30T10:01+01:00"
+   "ultima_ok": "2026-11-30T10:53+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 8,
-   "ultima_ok": "2026-11-30T10:01+01:00"
+   "n": 7,
+   "ultima_ok": "2026-11-30T10:53+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -1319,20 +1319,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30532262",
-   "fuente": "DGT",
-   "tipo": "Retención",
-   "titulo": "A-2",
-   "via": "pk 322.0–322.6 · sentido decreciente · orientación oeste",
-   "detalle": "Tráfico lento",
-   "causa": "Tráfico lento",
-   "inicio": "2026-11-30",
-   "fin": null,
-   "lat": 41.67964,
-   "lon": -0.8836497,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30535033",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1347,7 +1333,35 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30538698",
+   "id": "dgt-30542013",
+   "fuente": "DGT",
+   "tipo": "Corte",
+   "titulo": "A-2",
+   "via": "pk 308.0 · sentido creciente · orientación este",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-11-30",
+   "fin": null,
+   "lat": 41.622368,
+   "lon": -1.020695,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30542020",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-232",
+   "via": "pk 243.546 · sentido decreciente · orientación sureste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-11-30",
+   "fin": null,
+   "lat": 41.66404,
+   "lon": -0.93289,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30532412",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -1355,37 +1369,9 @@
    "detalle": "Obras en la vía",
    "causa": "Obras en la vía",
    "inicio": "2026-11-30",
-   "fin": null,
+   "fin": "2026-11-30",
    "lat": 41.69802,
    "lon": -0.9933662,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30539172",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 299.862 · sentido creciente · orientación noreste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-11-30",
-   "fin": null,
-   "lat": 41.74761,
-   "lon": -0.84065,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30539734",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-232",
-   "via": "pk 252.054 · sentido creciente · orientación noroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-11-30",
-   "fin": null,
-   "lat": 41.7097,
-   "lon": -1.01414,
    "precision": "exacta"
   }
  ]
