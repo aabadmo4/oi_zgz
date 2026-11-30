@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T00:02+01:00",
+ "actualizado": "2026-12-01T00:25+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 84,
-   "ultima_ok": "2026-12-01T00:01+01:00"
+   "ultima_ok": "2026-12-01T00:25+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 6,
-   "ultima_ok": "2026-12-01T00:01+01:00"
+   "n": 7,
+   "ultima_ok": "2026-12-01T00:25+01:00"
   }
  },
  "sin_ubicar": 6,
@@ -1247,6 +1247,34 @@
    "precision": "exacta"
   },
   {
+   "id": "dgt-30535307",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 327.7–328.2 · sentido creciente · orientación sureste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-11-30",
+   "fin": "2026-12-01",
+   "lat": 41.667206,
+   "lon": -0.8124138,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30568509",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 327.7–328.2 · sentido creciente · orientación sureste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-11-30",
+   "fin": null,
+   "lat": 41.667206,
+   "lon": -0.8124138,
+   "precision": "exacta"
+  },
+  {
    "id": "dgt-30565838",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1275,31 +1303,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30568509",
+   "id": "dgt-30568749",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "A-2",
-   "via": "pk 327.7–328.2 · sentido creciente · orientación sureste",
+   "via": "pk 329.122 · sentido creciente · orientación este",
    "detalle": "Obras en la vía",
    "causa": "Obras en la vía",
-   "inicio": "2026-11-30",
+   "inicio": "2026-12-01",
    "fin": null,
-   "lat": 41.667206,
-   "lon": -0.8124138,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30535307",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 327.7–328.2 · sentido creciente · orientación sureste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-11-30",
-   "fin": "2026-12-01",
-   "lat": 41.667206,
-   "lon": -0.8124138,
+   "lat": 41.66441,
+   "lon": -0.801928,
    "precision": "exacta"
   }
  ]
