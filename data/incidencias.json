@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T15:01+01:00",
+ "actualizado": "2026-11-30T16:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 85,
-   "ultima_ok": "2026-11-30T15:01+01:00"
+   "ultima_ok": "2026-11-30T16:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 7,
-   "ultima_ok": "2026-11-30T15:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-11-30T16:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -1316,62 +1316,6 @@
    "fin": "2026-12-04",
    "lat": 41.674202,
    "lon": -0.9534562,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30551044",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-D",
-   "via": "pk 326.718 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-11-30",
-   "fin": null,
-   "lat": 41.674664,
-   "lon": -0.8277,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30551985",
-   "fuente": "DGT",
-   "tipo": "Accidente",
-   "titulo": "VS-A-2-D",
-   "via": "pk 326.73–327.0 · sentido decreciente",
-   "detalle": "Accidente",
-   "causa": "Accidente",
-   "inicio": "2026-11-30",
-   "fin": null,
-   "lat": 41.674633,
-   "lon": -0.8274839,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30551984",
-   "fuente": "DGT",
-   "tipo": "Accidente",
-   "titulo": "VS-A-2-D",
-   "via": "pk 326.73 · sentido decreciente",
-   "detalle": "Accidente",
-   "causa": "Accidente",
-   "inicio": "2026-11-30",
-   "fin": null,
-   "lat": 41.67463,
-   "lon": -0.8275252,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30552533",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 252.679 · sentido decreciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-11-30",
-   "fin": null,
-   "lat": 41.70827,
-   "lon": -1.02474,
    "precision": "exacta"
   },
   {
