@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T21:02+01:00",
+ "actualizado": "2026-11-30T22:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 85,
-   "ultima_ok": "2026-11-30T21:01+01:00"
+   "ultima_ok": "2026-11-30T22:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 3,
-   "ultima_ok": "2026-11-30T21:01+01:00"
+   "n": 7,
+   "ultima_ok": "2026-11-30T22:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -1291,7 +1291,7 @@
    "nombre": "Calle del Alcalde Burriel"
   },
   {
-   "id": "dgt-30372137",
+   "id": "dgt-30372136",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -1305,7 +1305,7 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30372136",
+   "id": "dgt-30372137",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -1330,6 +1330,62 @@
    "fin": null,
    "lat": 41.676174,
    "lon": -0.8383114,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30566764",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-23",
+   "via": "pk 292.115 · sentido creciente · orientación norte",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-11-30",
+   "fin": null,
+   "lat": 41.683014,
+   "lon": -0.833326,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30566897",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 330.528 · sentido creciente · orientación sureste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-11-30",
+   "fin": null,
+   "lat": 41.659954,
+   "lon": -0.786163,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30566980",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 316.41 · sentido creciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-11-30",
+   "fin": null,
+   "lat": 41.66352,
+   "lon": -0.9406,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30567063",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 504.065 · sentido decreciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-11-30",
+   "fin": null,
+   "lat": 41.68746,
+   "lon": -0.87245,
    "precision": "exacta"
   }
  ]
