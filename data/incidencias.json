@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T01:18+01:00",
+ "actualizado": "2026-11-30T02:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 58,
-   "ultima_ok": "2026-11-30T01:18+01:00"
+   "ultima_ok": "2026-11-30T02:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 4,
-   "ultima_ok": "2026-11-30T01:18+01:00"
+   "n": 3,
+   "ultima_ok": "2026-11-30T02:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -863,7 +863,7 @@
    "nombre": "Avenida de Valencia"
   },
   {
-   "id": "dgt-30372137",
+   "id": "dgt-30372136",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -877,7 +877,7 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30372136",
+   "id": "dgt-30372137",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -902,20 +902,6 @@
    "fin": null,
    "lat": 41.664707,
    "lon": -0.8033406,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30528442",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 300.931 · sentido creciente · orientación norte",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-11-30",
-   "fin": null,
-   "lat": 41.75637,
-   "lon": -0.83579,
    "precision": "exacta"
   }
  ]
