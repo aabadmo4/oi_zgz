@@ -6005,6 +6005,17 @@
    "titulo": "VS-A-2-D",
    "via": "pk 317.257 · sentido creciente · orientación noreste",
    "visto": "2026-11-30"
+  },
+  "dgt-30535033": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30535033",
+   "inicio": "2026-11-30",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 307.3–308.2 · sentido creciente · orientación noreste",
+   "visto": "2026-11-30"
   }
  },
  "alvarado-pedro-de": {
@@ -6877,6 +6888,17 @@
    "tipo": "Otros",
    "titulo": "ENMEDIO PÑF, 2",
    "via": "",
+   "visto": "2026-11-30"
+  },
+  "zgz-31855": {
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
+   "fin": "2026-12-01",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-31855",
+   "inicio": "2026-12-01",
+   "tipo": "Suministro",
+   "titulo": "ENMEDIO PÑF, 2",
+   "via": "Entre C/ Río Gállego y C/ del Paso",
    "visto": "2026-11-30"
   }
  },
@@ -10917,6 +10939,17 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 13.885 · sentido creciente · orientación sur",
+   "visto": "2026-11-30"
+  },
+  "dgt-30534830": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30534830",
+   "inicio": "2026-11-30",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 33.14–33.2 · sentido creciente · orientación norte",
    "visto": "2026-11-30"
   }
  }
