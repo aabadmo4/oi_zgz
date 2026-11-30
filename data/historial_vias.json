@@ -6902,12 +6902,12 @@
  },
  "enmedio-pnf": {
   "zgz-31144": {
-   "detalle": "Para renovar el colector de saneamiento entre la Plaza de España y la Calle del Paso",
+   "detalle": "HASTA EL 18-12-2026. Para renovar el colector de saneamiento entre la Plaza de España y la Calle del Paso",
    "fin": "2026-12-18",
    "fuente": "Ayuntamiento",
    "id": "zgz-31144",
    "inicio": "2026-10-05",
-   "tipo": "Otros",
+   "tipo": "Corte",
    "titulo": "ENMEDIO PÑF, 2",
    "via": "",
    "visto": "2026-11-30"
@@ -10972,6 +10972,28 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 33.14–33.2 · sentido creciente · orientación norte",
+   "visto": "2026-11-30"
+  },
+  "dgt-30546709": {
+   "detalle": "Obras en la vía",
+   "fin": "2026-11-30",
+   "fuente": "DGT",
+   "id": "dgt-30546709",
+   "inicio": "2026-11-30",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 16.0–18.0 · sentido creciente · orientación sureste",
+   "visto": "2026-11-30"
+  },
+  "dgt-30548257": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30548257",
+   "inicio": "2026-11-30",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 21.371 · sentido decreciente · orientación noreste",
    "visto": "2026-11-30"
   }
  }
