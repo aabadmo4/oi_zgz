@@ -6466,6 +6466,17 @@
    "titulo": "VALENCIA AVENIDA DE, 11",
    "via": "",
    "visto": "2026-11-27"
+  },
+  "zgz-31865": {
+   "detalle": "Cortes de Agua. Desde las 10 hasta las 18 horas",
+   "fin": "2026-12-01",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-31865",
+   "inicio": "2026-12-01",
+   "tipo": "Suministro",
+   "titulo": "VALENCIA AVENIDA DE, 9",
+   "via": "Desde C/ Fueros de Aragón hasta C/ Pamplona Escudero",
+   "visto": "2026-11-30"
   }
  },
  "avenida-pablo-gargallo": {
