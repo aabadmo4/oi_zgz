@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-01T23:01+01:00",
+ "actualizado": "2026-12-02T00:26+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 85,
-   "ultima_ok": "2026-12-01T23:01+01:00"
+   "n": 71,
+   "ultima_ok": "2026-12-02T00:24+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 10,
-   "ultima_ok": "2026-12-01T23:01+01:00"
+   "ultima_ok": "2026-12-02T00:24+01:00"
   }
  },
- "sin_ubicar": 6,
+ "sin_ubicar": 5,
  "incidencias": [
   {
    "id": "zgz-25688",
@@ -144,20 +144,6 @@
    "nombre": "Calle Pedro Cerbuna"
   },
   {
-   "id": "zgz-30111",
-   "fuente": "Ayuntamiento",
-   "tipo": "Obras",
-   "titulo": "ESCOSURA DESIDERIO, 2",
-   "via": "",
-   "detalle": "Continuando con las obras de la Avenida Valencia (fecha de finalización prevista enero de 2027) y para realizar la conexión de la tubería de abastecimiento",
-   "inicio": "2026-07-16",
-   "fin": "2026-12-01",
-   "lat": 41.6464415,
-   "lon": -0.8975153,
-   "precision": "portal",
-   "nombre": "Calle Desiderio Escosura"
-  },
-  {
    "id": "zgz-29137",
    "fuente": "Ayuntamiento",
    "tipo": "Obras",
@@ -200,76 +186,6 @@
    "nombre": "Calle de Biarritz"
   },
   {
-   "id": "zgz-31850",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ESCORIAZA Y FABRO M., 55",
-   "via": "",
-   "detalle": "Dirección: ESCORIAZA Y FABRO M., 55 Tipo: Cortes de Agua Inicio: 2026-12-01 Finalización: 2026-12-01",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.6530928,
-   "lon": -0.8966344,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.65367,
-      -0.897037
-     ],
-     [
-      41.653362,
-      -0.89685
-     ],
-     [
-      41.653285,
-      -0.896774
-     ],
-     [
-      41.653238,
-      -0.896727
-     ],
-     [
-      41.652739,
-      -0.896408
-     ],
-     [
-      41.652495,
-      -0.896257
-     ]
-    ]
-   ],
-   "nombre": "Calle de Manuel Escoriaza y Fabro"
-  },
-  {
-   "id": "zgz-31861",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "LORENTE JUAN JOSE, 1",
-   "via": "Desde c/ Fueros de Aragón hasta c/ Pamplona Escudero",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 14 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.6467227,
-   "lon": -0.8950031,
-   "precision": "portal",
-   "nombre": "Calle Juan José Lorente"
-  },
-  {
-   "id": "zgz-31862",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "LORENTE JUAN JOSE, 1",
-   "via": "Desde C/ Juan José Lorente hasta Avd. Valencia",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 18 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.6467227,
-   "lon": -0.8950031,
-   "precision": "portal",
-   "nombre": "Calle Juan José Lorente"
-  },
-  {
    "id": "zgz-31665",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -282,35 +198,6 @@
    "lon": -0.924004,
    "precision": "portal",
    "nombre": "Calle de La Prima Angélica"
-  },
-  {
-   "id": "zgz-31853",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "PASO PÑF, 95",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.7624067,
-   "lon": -0.7973241,
-   "precision": "portal",
-   "barrio": "Peñaflor",
-   "nombre": "Calle del Paso"
-  },
-  {
-   "id": "zgz-31859",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "SAN VIATOR, 1",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas.",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.6284531,
-   "lon": -0.877215,
-   "precision": "portal",
-   "nombre": "Calle de San Viator"
   },
   {
    "id": "zgz-30876",
@@ -525,63 +412,6 @@
    "nombre": "Calle de Franco y López"
   },
   {
-   "id": "zgz-31848",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "MONCAYO, 8",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.6499255,
-   "lon": -0.8954156,
-   "precision": "portal",
-   "nombre": "Calle Moncayo"
-  },
-  {
-   "id": "zgz-31851",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ORUS JOAQUIN, 10",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.65062,
-   "lon": -0.8956927,
-   "precision": "portal",
-   "nombre": "Calle de Joaquín Orús"
-  },
-  {
-   "id": "zgz-31852",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "SAN PEDRO ARBUES, 10",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.6510688,
-   "lon": -0.8958517,
-   "precision": "calle",
-   "nombre": "Calle de San Pedro Arbués"
-  },
-  {
-   "id": "zgz-31856",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "CARMEN PL. DEL PÑF, 5",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.7610995,
-   "lon": -0.7976045,
-   "precision": "portal",
-   "barrio": "Peñaflor",
-   "nombre": "Plaza del Carmen"
-  },
-  {
    "id": "zgz-31881",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
@@ -723,6 +553,20 @@
    "nombre": "Calle Pedro Cerbuna"
   },
   {
+   "id": "zgz-31895",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "JUAN CARLOS I BORBON, 53",
+   "via": "NÚMEROS IMPARES, DEL N.º 53 AL N.º 61",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
+   "inicio": "2026-12-03",
+   "fin": "2026-12-03",
+   "lat": 41.64055008797172,
+   "lon": -0.9060336759977048,
+   "precision": "aprox",
+   "nombre": "Calle Juan Carlos I Borbon"
+  },
+  {
    "id": "zgz-31167",
    "fuente": "Ayuntamiento",
    "tipo": "Obras",
@@ -793,21 +637,6 @@
    "nombre": "Calle Sixto Celorrio"
   },
   {
-   "id": "zgz-31855",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ENMEDIO PÑF, 2",
-   "via": "Entre C/ Río Gállego y C/ del Paso",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.7615458,
-   "lon": -0.7982642,
-   "precision": "portal",
-   "barrio": "Peñaflor",
-   "nombre": "Calle de Enmedio"
-  },
-  {
    "id": "zgz-31003",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -820,48 +649,6 @@
    "lon": -0.868073,
    "precision": "portal",
    "nombre": "Calle Doctor Blanco Cordero"
-  },
-  {
-   "id": "zgz-31849",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ASTURIAS, 10",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.6503145,
-   "lon": -0.8953713,
-   "precision": "portal",
-   "nombre": "Calle de Asturias"
-  },
-  {
-   "id": "zgz-31858",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "SAGRADO CORAZON JESUS, 4",
-   "via": "Entre C/ PALMA DE MALLORCA Y C/ SAN ANTONIO DE PADUA, N.º 41, 43 Y 45",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.628674,
-   "lon": -0.8767627,
-   "precision": "portal",
-   "nombre": "Calle Sagrado Corazón de Jesús"
-  },
-  {
-   "id": "zgz-31864",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "LORENTE JUAN JOSE, 1",
-   "via": "Desde C/ Fueros de Aragón hasta C/ Pamplona Escudero",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 18 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.6467227,
-   "lon": -0.8950031,
-   "precision": "portal",
-   "nombre": "Calle Juan José Lorente"
   },
   {
    "id": "zgz-31144",
@@ -877,35 +664,6 @@
    "precision": "portal",
    "barrio": "Peñaflor",
    "nombre": "Calle de Enmedio"
-  },
-  {
-   "id": "zgz-31854",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ESCUELAS PL. PÑF, 2",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.7618756,
-   "lon": -0.7978181,
-   "precision": "portal",
-   "barrio": "Peñaflor",
-   "nombre": "Plaza de las Escuelas"
-  },
-  {
-   "id": "zgz-31865",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "VALENCIA AVENIDA DE, 9",
-   "via": "Desde C/ Fueros de Aragón hasta C/ Pamplona Escudero",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 18 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.647136,
-   "lon": -0.8946807,
-   "precision": "portal",
-   "nombre": "Avenida de Valencia"
   },
   {
    "id": "zgz-31877",
@@ -934,44 +692,6 @@
    "lon": -0.883471,
    "precision": "portal",
    "nombre": "Calle del Doctor Casas"
-  },
-  {
-   "id": "zgz-31830",
-   "fuente": "Ayuntamiento",
-   "tipo": "Obras",
-   "titulo": "HISPANIDAD RONDA, 10",
-   "via": "",
-   "detalle": "Para habilitar un acceso de vehículos de obra al depósito de tormentas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.6306746,
-   "lon": -0.9017236,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.630182,
-      -0.900771
-     ],
-     [
-      41.630686,
-      -0.901745
-     ],
-     [
-      41.630812,
-      -0.902001
-     ],
-     [
-      41.631022,
-      -0.902435
-     ],
-     [
-      41.631143,
-      -0.902688
-     ]
-    ]
-   ],
-   "nombre": "Ronda de la Hispanidad"
   },
   {
    "id": "zgz-31747",
@@ -1030,6 +750,20 @@
    "nombre": "Calle del Peine del Viento"
   },
   {
+   "id": "zgz-31894",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "ALCAY (DOCTOR), 10",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
+   "inicio": "2026-12-03",
+   "fin": "2026-12-03",
+   "lat": 41.637934,
+   "lon": -0.888427,
+   "precision": "portal",
+   "nombre": "Calle del Doctor Alcay"
+  },
+  {
    "id": "zgz-31880",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
@@ -1042,6 +776,40 @@
    "lon": -0.8821322,
    "precision": "calle",
    "nombre": "Cuarta Avenida"
+  },
+  {
+   "id": "zgz-31896",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "HUDIES DE LOS ANDADOR, 12",
+   "via": "NÚMEROS PARES, DEL N.º 12 AL N.º 20",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
+   "inicio": "2026-12-03",
+   "fin": "2026-12-03",
+   "lat": 41.6390589,
+   "lon": -0.9072052,
+   "precision": "calle",
+   "trazado": [
+    [
+     [
+      41.638856,
+      -0.907838
+     ],
+     [
+      41.63889,
+      -0.907732
+     ],
+     [
+      41.63912,
+      -0.907014
+     ],
+     [
+      41.639262,
+      -0.906572
+     ]
+    ]
+   ],
+   "nombre": "Andador de los Hudíes"
   },
   {
    "id": "zgz-31621",
@@ -1177,6 +945,20 @@
    "nombre": "Calle de Mosén Andrés Vicente"
   },
   {
+   "id": "zgz-31897",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "GUTIERREZ MELLADO (A), 19",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
+   "inicio": "2026-12-03",
+   "fin": "2026-12-03",
+   "lat": 41.6392841,
+   "lon": -0.9087003,
+   "precision": "calle",
+   "nombre": "Andador del Teniente Coronel Gutiérrez Mellado"
+  },
+  {
    "id": "zgz-31093",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -1191,18 +973,18 @@
    "nombre": "Avenida de Valencia"
   },
   {
-   "id": "zgz-31860",
+   "id": "zgz-31893",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
-   "titulo": "MALLORCA ISLA DE, 8",
-   "via": "Desde C/ Sagrado Corazón de Jesús hasta C/ San Viator",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.665377,
-   "lon": -0.856277,
+   "titulo": "LUZ, 2",
+   "via": "Entre C/ Doctor Alcay y C/ Gascón de Gotor",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
+   "inicio": "2026-12-03",
+   "fin": "2026-12-03",
+   "lat": 41.637985,
+   "lon": -0.888681,
    "precision": "portal",
-   "nombre": "Calle Isla de Mallorca"
+   "nombre": "Calle La Luz"
   },
   {
    "id": "zgz-31883",
@@ -1219,35 +1001,21 @@
    "nombre": "Calle Mujeres R. Gallego Asc"
   },
   {
-   "id": "zgz-31863",
+   "id": "zgz-31898",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
-   "titulo": "BURRIEL (ALCALDE), 2",
+   "titulo": "ECHEGARAY Y CABALLERO, 186",
    "via": "",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 18 horas",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.6462507,
-   "lon": -0.8955777,
-   "precision": "portal",
-   "nombre": "Calle del Alcalde Burriel"
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 14 horas",
+   "inicio": "2026-12-03",
+   "fin": "2026-12-03",
+   "lat": 41.65441528915284,
+   "lon": -0.865437922228995,
+   "precision": "aprox",
+   "nombre": "Calle Echegaray y Caballero"
   },
   {
-   "id": "dgt-30576759",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "AP-68",
-   "via": "pk 290.5–291.8 · sentido creciente · orientación sureste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-02",
-   "lat": 41.68689,
-   "lon": -0.95619774,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30576312",
+   "id": "dgt-30607773",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "A-2",
@@ -1255,9 +1023,51 @@
    "detalle": "Obras en la vía",
    "causa": "Obras en la vía",
    "inicio": "2026-12-01",
-   "fin": "2026-12-02",
+   "fin": null,
    "lat": 41.6755,
    "lon": -0.9278785,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30607285",
+   "fuente": "DGT",
+   "tipo": "Corte",
+   "titulo": "A-2",
+   "via": "pk 318.0 · sentido creciente · orientación noreste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-01",
+   "fin": null,
+   "lat": 41.674736,
+   "lon": -0.9286641,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30607970",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-68",
+   "via": "pk 248.0 · sentido creciente · orientación noroeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-02",
+   "fin": null,
+   "lat": 41.693817,
+   "lon": -0.9778587,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30607969",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-68",
+   "via": "pk 244.0 · sentido decreciente · orientación sur",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-02",
+   "fin": null,
+   "lat": 41.67805,
+   "lon": -0.9327321,
    "precision": "exacta"
   },
   {
@@ -1317,59 +1127,31 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30606213",
+   "id": "dgt-30607355",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "N-330",
-   "via": "pk 508.036 · sentido creciente · orientación noreste",
+   "titulo": "A-2",
+   "via": "pk 306.376 · sentido creciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-01",
    "fin": null,
-   "lat": 41.71992,
-   "lon": -0.85569,
+   "lat": 41.617344,
+   "lon": -1.038756,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30606276",
+   "id": "dgt-30607808",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "A-2",
-   "via": "pk 317.991 · sentido creciente · orientación noreste",
+   "via": "pk 317.987 · sentido creciente · orientación noreste",
    "detalle": "Obras en la vía",
    "causa": "Obras en la vía",
-   "inicio": "2026-12-01",
+   "inicio": "2026-12-02",
    "fin": null,
-   "lat": 41.674694,
-   "lon": -0.928753,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30606382",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 292.251 · sentido creciente · orientación norte",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-01",
-   "fin": null,
-   "lat": 41.68421,
-   "lon": -0.83293,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30606858",
-   "fuente": "DGT",
-   "tipo": "Corte",
-   "titulo": "A-2",
-   "via": "pk 318.0 · sentido creciente · orientación noreste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-01",
-   "fin": null,
-   "lat": 41.674736,
-   "lon": -0.928664,
+   "lat": 41.674587,
+   "lon": -0.928695,
    "precision": "exacta"
   }
  ]

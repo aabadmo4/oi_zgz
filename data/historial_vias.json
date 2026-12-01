@@ -1,27 +1,5 @@
 {
  "a-2": {
-  "dgt-29607200": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29607200",
-   "inicio": "2026-11-01",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 303.669",
-   "visto": "2026-11-01"
-  },
-  "dgt-29608445": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29608445",
-   "inicio": "2026-11-01",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 320.37",
-   "visto": "2026-11-01"
-  },
   "dgt-29619136": {
    "detalle": "",
    "fin": null,
@@ -6312,7 +6290,7 @@
    "tipo": "Obras",
    "titulo": "A-2",
    "via": "pk 322.5–324.0 · sentido decreciente · orientación oeste",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "dgt-30606276": {
    "detalle": "Obras en la vía",
@@ -6335,6 +6313,50 @@
    "titulo": "A-2",
    "via": "pk 318.0 · sentido creciente · orientación noreste",
    "visto": "2026-12-01"
+  },
+  "dgt-30607285": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30607285",
+   "inicio": "2026-12-01",
+   "tipo": "Corte",
+   "titulo": "A-2",
+   "via": "pk 318.0 · sentido creciente · orientación noreste",
+   "visto": "2026-12-02"
+  },
+  "dgt-30607355": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30607355",
+   "inicio": "2026-12-01",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 306.376 · sentido creciente · orientación este",
+   "visto": "2026-12-02"
+  },
+  "dgt-30607773": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30607773",
+   "inicio": "2026-12-01",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 316.7–318.1 · sentido creciente · orientación noreste",
+   "visto": "2026-12-02"
+  },
+  "dgt-30607808": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30607808",
+   "inicio": "2026-12-02",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 317.987 · sentido creciente · orientación noreste",
+   "visto": "2026-12-02"
   }
  },
  "alvarado-pedro-de": {
@@ -6347,21 +6369,10 @@
    "tipo": "Corte",
    "titulo": "ALVARADO PEDRO DE, 1",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   }
  },
  "ap-68": {
-  "dgt-29615457": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29615457",
-   "inicio": "2026-11-01",
-   "tipo": "Otros",
-   "titulo": "AP-68",
-   "via": "pk 284.672",
-   "visto": "2026-11-01"
-  },
   "dgt-29720607": {
    "detalle": "",
    "fin": null,
@@ -6729,7 +6740,7 @@
    "tipo": "Corte",
    "titulo": "VALENCIA AVENIDA DE, 9",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "zgz-29675": {
    "detalle": "Continuando con la renovación integral de la Avenida (fecha de finalización prevista enero de 2027).",
@@ -6740,7 +6751,7 @@
    "tipo": "Otros",
    "titulo": "VALENCIA AVENIDA DE, 41",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "zgz-29796": {
    "detalle": "Continuando con la renovación integral de la Avenida (fecha de finalización prevista enero de 2027)",
@@ -6762,7 +6773,7 @@
    "tipo": "Corte",
    "titulo": "VALENCIA AVENIDA DE, 9",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "zgz-31670": {
    "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
@@ -6832,7 +6843,7 @@
    "tipo": "Obras",
    "titulo": "BONET JUAN PABLO, 16",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   }
  },
  "caballero-fco-alcalde": {
@@ -6869,7 +6880,7 @@
    "tipo": "Obras",
    "titulo": "QUINTO AGUSTIN DE, 7",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   }
  },
  "calle-albardin": {
@@ -6908,7 +6919,7 @@
    "tipo": "Corte",
    "titulo": "BLANCO CORDERO (DR.), 11",
    "via": "Dr. Blanco Cordero se corta en el tramo comprendido entre el n.o 14 y la calle López Abadía",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "zgz-31003": {
    "detalle": "Continuando con la rehabilitación del grupo de viviendas Aloy Salas y para realizar una canalización eléctrica entre las calles López Abadía y Félix Rodriguez de la Fuente",
@@ -6919,7 +6930,7 @@
    "tipo": "Otros",
    "titulo": "BLANCO CORDERO (DR.), 11",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   }
  },
  "calle-doctor-iranzo": {
@@ -6932,7 +6943,7 @@
    "tipo": "Obras",
    "titulo": "IRANZO (DOCTOR), 43",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "zgz-31574": {
    "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
@@ -6980,7 +6991,7 @@
    "tipo": "Corte",
    "titulo": "CANCER JERONIMO, 8",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   }
  },
  "calle-jose-anselmo-clave": {
@@ -6993,7 +7004,7 @@
    "tipo": "Otros",
    "titulo": "CLAVE JOSE ANSELMO, 11",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "zgz-31425": {
    "detalle": "Hasta el 28-12-2026. Continuando con las obras del Proyecto de Urbanización G-19-1 (entorno antigua Estación del Portillo)",
@@ -7004,7 +7015,7 @@
    "tipo": "Corte",
    "titulo": "CLAVE JOSE ANSELMO, 5",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "zgz-31754": {
    "detalle": "Para conectar tuberías. UTE Portillo.",
@@ -7052,7 +7063,7 @@
    "tipo": "Otros",
    "titulo": "CADENA(MARQUES DE LA), 7",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   }
  },
  "calle-pedro-cerbuna": {
@@ -7065,7 +7076,7 @@
    "tipo": "Corte",
    "titulo": "CERBUNA PEDRO, 39",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "zgz-30876": {
    "detalle": "Hasta el 18-02-2027. Continuando con las obras para su renovación integral",
@@ -7076,7 +7087,7 @@
    "tipo": "Corte",
    "titulo": "CERBUNA PEDRO, 5",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "zgz-31536": {
    "detalle": "Continuando con las obras para su renovación integral",
@@ -7087,7 +7098,7 @@
    "tipo": "Corte",
    "titulo": "CERBUNA PEDRO, 5",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   }
  },
  "calle-sadaba": {
@@ -7113,7 +7124,7 @@
    "tipo": "Obras",
    "titulo": "CELORRIO SIXTO, 11",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "zgz-31475": {
    "detalle": "Continuando con las obras del proyecto de renovación del Parque Tío Jorge y como primera fase para renovar un ramal de saneamiento que cruza la vía",
@@ -7135,7 +7146,7 @@
    "tipo": "Corte",
    "titulo": "CELORRIO SIXTO, 11",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   }
  },
  "carretera-albardin": {
@@ -7161,7 +7172,7 @@
    "tipo": "Corte",
    "titulo": "COSO, 94",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "zgz-31401": {
    "detalle": "Para realizar una canalización eléctrica",
@@ -7218,7 +7229,7 @@
    "tipo": "Corte",
    "titulo": "ENMEDIO PÑF, 2",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "zgz-31855": {
    "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
@@ -7255,7 +7266,7 @@
    "tipo": "Corte",
    "titulo": "MIRAL DOMINGO, 1",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   }
  },
  "paseo-de-la-independencia": {
@@ -7327,7 +7338,7 @@
    "tipo": "Suministro",
    "titulo": "HISPANIDAD VIA, 9",
    "via": "Entre C/ Luis Buñuel y C/ Biarritz",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   }
  },
  "vistabella-mrl": {
@@ -7340,7 +7351,7 @@
    "tipo": "Corte",
    "titulo": "VISTABELLA MRL, 47",
    "via": "",
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "zgz-31271": {
    "detalle": "Hasta el 20-11-2026. Dentro del Proyecto de Urbanización del Área F-56-2 y para la renovación de aceras y calzada",
@@ -7355,50 +7366,6 @@
   }
  },
  "z-40": {
-  "dgt-29598684": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29598684",
-   "inicio": "2026-11-01",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 19.158",
-   "visto": "2026-11-01"
-  },
-  "dgt-29603421": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29603421",
-   "inicio": "2026-11-01",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 18.394",
-   "visto": "2026-11-01"
-  },
-  "dgt-29611195": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29611195",
-   "inicio": "2026-11-01",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 23.0–24.0",
-   "visto": "2026-11-01"
-  },
-  "dgt-29612279": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29612279",
-   "inicio": "2026-11-01",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 31.282",
-   "visto": "2026-11-01"
-  },
   "dgt-29615635": {
    "detalle": "",
    "fin": null,
