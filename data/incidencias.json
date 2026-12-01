@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T20:01+01:00",
+ "actualizado": "2026-12-01T21:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 85,
-   "ultima_ok": "2026-12-01T20:01+01:00"
+   "ultima_ok": "2026-12-01T21:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 7,
-   "ultima_ok": "2026-12-01T20:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-01T21:01+01:00"
   }
  },
  "sin_ubicar": 6,
@@ -1233,7 +1233,7 @@
    "nombre": "Calle del Alcalde Burriel"
   },
   {
-   "id": "dgt-30581866",
+   "id": "dgt-30581865",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -1247,7 +1247,7 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30581865",
+   "id": "dgt-30581866",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -1275,59 +1275,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30599402",
+   "id": "dgt-30604098",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 273.682 · sentido decreciente · orientación suroeste",
+   "titulo": "N-330",
+   "via": "pk 509.861 · sentido decreciente · orientación sur",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-01",
    "fin": null,
-   "lat": 41.588276,
-   "lon": -0.951015,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30602219",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 252.96 · sentido decreciente · orientación sureste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-01",
-   "fin": null,
-   "lat": 41.70962,
-   "lon": -1.02773,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30602249",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-232",
-   "via": "pk 250.86 · sentido creciente · orientación noroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-01",
-   "fin": null,
-   "lat": 41.70331,
-   "lon": -1.00265,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30602394",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-232",
-   "via": "pk 242.622 · sentido creciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-01",
-   "fin": null,
-   "lat": 41.65953,
-   "lon": -0.9236,
+   "lat": 41.73503,
+   "lon": -0.84786,
    "precision": "exacta"
   }
  ]
