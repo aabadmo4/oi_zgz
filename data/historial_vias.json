@@ -6237,6 +6237,17 @@
    "via": "pk 316.5–318.2 · sentido decreciente · orientación oeste",
    "visto": "2026-12-01"
   },
+  "dgt-30576312": {
+   "detalle": "Obras en la vía",
+   "fin": "2026-12-02",
+   "fuente": "DGT",
+   "id": "dgt-30576312",
+   "inicio": "2026-12-01",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 316.7–318.1 · sentido creciente · orientación noreste",
+   "visto": "2026-12-01"
+  },
   "dgt-30584034": {
    "detalle": "Obras en la vía",
    "fin": null,
@@ -6301,6 +6312,28 @@
    "tipo": "Obras",
    "titulo": "A-2",
    "via": "pk 322.5–324.0 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-01"
+  },
+  "dgt-30606276": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30606276",
+   "inicio": "2026-12-01",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 317.991 · sentido creciente · orientación noreste",
+   "visto": "2026-12-01"
+  },
+  "dgt-30606858": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30606858",
+   "inicio": "2026-12-01",
+   "tipo": "Corte",
+   "titulo": "A-2",
+   "via": "pk 318.0 · sentido creciente · orientación noreste",
    "visto": "2026-12-01"
   }
  },
@@ -6625,6 +6658,17 @@
    "titulo": "AP-68",
    "via": "pk 288.664 · sentido creciente · orientación sureste",
    "visto": "2026-11-28"
+  },
+  "dgt-30576759": {
+   "detalle": "Obras en la vía",
+   "fin": "2026-12-02",
+   "fuente": "DGT",
+   "id": "dgt-30576759",
+   "inicio": "2026-12-01",
+   "tipo": "Obras",
+   "titulo": "AP-68",
+   "via": "pk 290.5–291.8 · sentido creciente · orientación sureste",
+   "visto": "2026-12-01"
   }
  },
  "avenida-de-madrid": {
