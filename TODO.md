@@ -15,6 +15,10 @@ Abajo a la derecha no se coloca nada: ahí va la atribución de Leaflet y OpenSt
    - **5a.** ⭐ «Seguir esta calle» en la ficha y chip «⭐ Mis calles» que filtra el listado. Varias calles se muestran con «o» (cualquiera de ellas), con un tope de unas 20 y un panel para dejar de seguirlas. Seguir una calle cuenta para toda la calle, sea cual sea el número de portal (pendiente de confirmar).
    - **5b.** Banner «novedades desde tu última visita». Una sola línea con el total y las 2 o 3 primeras novedades, y un botón «Ver» que activa «Mis calles» y marca cada incidencia como «Nueva» o «Terminada». Cuenta como cambio una incidencia nueva, una que ha terminado o desaparecido, o una «Próxima» que ya está en curso. Requiere guardar una foto de los identificadores de la última visita. Sin esa foto (primera vez) no se muestra banner.
 
+## Mejoras técnicas aplazadas
+
+- **Sustituir `pyproj` por una conversión UTM propia.** `pyproj` solo se usa en `coords_geometria` para pasar las coordenadas UTM 30N (ETRS89, EPSG:25830) del Ayuntamiento a latitud y longitud. Se puede reemplazar por una función de unas 25 líneas con la librería estándar (`math`), usando la serie de Krüger con el elipsoide GRS80, meridiano central −3°, factor de escala 0,9996 y falso este 500000. Antes de quitar la dependencia: un test con puntos de referencia fijos de Zaragoza y otro que compare ambas funciones con `pyproj` (se omite si no está instalado). Se deja `pyproj` por ahora.
+
 ## Aplazadas
 
 - **Canal de Telegram** con publicación automática de las incidencias nuevas y las que terminan (gratis, encaja con el cron externo). También serviría para avisos sin montar servidor.
