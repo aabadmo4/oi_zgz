@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-01T10:01+01:00",
+ "actualizado": "2026-12-01T11:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 84,
-   "ultima_ok": "2026-12-01T10:01+01:00"
+   "n": 85,
+   "ultima_ok": "2026-12-01T11:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 12,
-   "ultima_ok": "2026-12-01T10:01+01:00"
+   "n": 6,
+   "ultima_ok": "2026-12-01T11:01+01:00"
   }
  },
  "sin_ubicar": 6,
@@ -1205,6 +1205,20 @@
    "nombre": "Calle Isla de Mallorca"
   },
   {
+   "id": "zgz-31883",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "MUJERES R.GALLEGO ASC , 0",
+   "via": "",
+   "detalle": "Para realizar una canalización eléctrica",
+   "inicio": "2026-12-02",
+   "fin": "2026-12-04",
+   "lat": 41.66713041605076,
+   "lon": -0.8341533629598621,
+   "precision": "aprox",
+   "nombre": "Calle Mujeres R.gallego Asc"
+  },
+  {
    "id": "zgz-31863",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
@@ -1217,48 +1231,6 @@
    "lon": -0.8955777,
    "precision": "portal",
    "nombre": "Calle del Alcalde Burriel"
-  },
-  {
-   "id": "dgt-30372137",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "N-232",
-   "via": "pk 245.6–246.0 · sentido decreciente · orientación sureste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-11-25",
-   "fin": "2026-12-04",
-   "lat": 41.674202,
-   "lon": -0.9534562,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30372136",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "N-232",
-   "via": "pk 245.6–246.0 · sentido decreciente · orientación sureste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-11-25",
-   "fin": "2026-12-04",
-   "lat": 41.674202,
-   "lon": -0.9534562,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30572709",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-68",
-   "via": "pk 249.6–249.9 · sentido creciente · orientación oeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-01",
-   "lat": 41.696945,
-   "lon": -0.9962026,
-   "precision": "exacta"
   },
   {
    "id": "dgt-30573345",
@@ -1331,34 +1303,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30578290",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-232",
-   "via": "pk 251.231 · sentido decreciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-01",
-   "fin": null,
-   "lat": 41.70478,
-   "lon": -1.0066934,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30578603",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 234.098 · sentido decreciente · orientación sureste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-01",
-   "fin": null,
-   "lat": 41.63097,
-   "lon": -0.8575917,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30578777",
    "fuente": "DGT",
    "tipo": "Otros",
@@ -1370,20 +1314,6 @@
    "fin": null,
    "lat": 41.61761,
    "lon": -0.8678242,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30578788",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 253.258 · sentido decreciente · orientación sureste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-01",
-   "fin": null,
-   "lat": 41.711594,
-   "lon": -1.0303683,
    "precision": "exacta"
   }
  ]
