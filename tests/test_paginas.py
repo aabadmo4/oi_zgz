@@ -39,7 +39,9 @@ class TestPaginas(unittest.TestCase):
         self.assertNotIn('name="filtro"', html)  # sin filtros por estado
         self.assertNotIn("Termina hoy", html)  # el estado ya lo da la etiqueta («Solo hoy», «Próxima»…)
         self.assertNotIn('class="ver"', html)  # la celda entera abre el mapa; no hay botón aparte
-        self.assertEqual(html.count("data-t="), 7)  # un elemento buscable por aviso
+        avisos = [i for i in d["incidencias"] if g.es_agua(i)]
+        self.assertGreater(len(avisos), 0)
+        self.assertEqual(html.count("data-t="), len(avisos))  # un elemento buscable por aviso
         self.assertIn("pu-b", html)  # ficha emergente con botón «Abrir en Maps»
         self.assertNotIn("</script><", html.split("var PTS=")[1].split(",C=")[0])  # los datos no cierran el <script>
         # sin avisos no se pintan ni buscador ni mapa
