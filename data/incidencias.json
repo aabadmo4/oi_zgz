@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T17:01+01:00",
+ "actualizado": "2026-12-01T17:08+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 85,
-   "ultima_ok": "2026-12-01T17:01+01:00"
+   "ultima_ok": "2026-12-01T17:07+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 5,
-   "ultima_ok": "2026-12-01T17:01+01:00"
+   "ultima_ok": "2026-12-01T17:07+01:00"
   }
  },
  "sin_ubicar": 6,
@@ -1233,7 +1233,7 @@
    "nombre": "Calle del Alcalde Burriel"
   },
   {
-   "id": "dgt-30581865",
+   "id": "dgt-30581866",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -1247,7 +1247,7 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30581866",
+   "id": "dgt-30581865",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
