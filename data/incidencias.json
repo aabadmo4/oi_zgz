@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T07:01+01:00",
+ "actualizado": "2026-12-02T08:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 71,
-   "ultima_ok": "2026-12-02T07:01+01:00"
+   "ultima_ok": "2026-12-02T08:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 6,
-   "ultima_ok": "2026-12-02T07:01+01:00"
+   "n": 8,
+   "ultima_ok": "2026-12-02T08:01+01:00"
   }
  },
  "sin_ubicar": 5,
@@ -1071,7 +1071,21 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30610908",
+   "id": "dgt-30611392",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-23",
+   "via": "pk 273.82 · sentido decreciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-02",
+   "fin": null,
+   "lat": 41.58915,
+   "lon": -0.94981,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30612256",
    "fuente": "DGT",
    "tipo": "Retención",
    "titulo": "Z-40",
@@ -1085,17 +1099,31 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30611392",
+   "id": "dgt-30612455",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 322.0–322.6 · sentido decreciente · orientación oeste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-02",
+   "fin": null,
+   "lat": 41.67964,
+   "lon": -0.8836497,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30613499",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 273.82 · sentido decreciente · orientación suroeste",
+   "titulo": "A-123",
+   "via": "pk 2.832 · sentido creciente · orientación noreste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-02",
    "fin": null,
-   "lat": 41.58915,
-   "lon": -0.94981,
+   "lat": 41.68983,
+   "lon": -0.82651,
    "precision": "exacta"
   }
  ]
