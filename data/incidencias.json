@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T22:02+01:00",
+ "actualizado": "2026-12-02T23:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 74,
-   "ultima_ok": "2026-12-02T22:01+01:00"
+   "ultima_ok": "2026-12-02T23:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 5,
-   "ultima_ok": "2026-12-02T22:01+01:00"
+   "ultima_ok": "2026-12-02T23:01+01:00"
   }
  },
  "sin_ubicar": 5,
@@ -1057,20 +1057,6 @@
    "nombre": "Calle Echegaray y Caballero"
   },
   {
-   "id": "dgt-30581866",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "N-232",
-   "via": "pk 245.6–246.0 · sentido decreciente · orientación sureste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-04",
-   "lat": 41.674202,
-   "lon": -0.9534562,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30581865",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1085,17 +1071,31 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30590012",
+   "id": "dgt-30581866",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
-   "via": "pk 247.9–248.1 · sentido creciente · orientación noroeste",
+   "via": "pk 245.6–246.0 · sentido decreciente · orientación sureste",
    "detalle": "Obras en la vía",
    "causa": "Obras en la vía",
    "inicio": "2026-12-01",
-   "fin": null,
-   "lat": 41.688206,
-   "lon": -0.97675174,
+   "fin": "2026-12-04",
+   "lat": 41.674202,
+   "lon": -0.9534562,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30616183",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-68",
+   "via": "pk 243.4–244.1 · sentido decreciente · orientación este",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-02",
+   "fin": "2026-12-03",
+   "lat": 41.674023,
+   "lon": -0.9274017,
    "precision": "exacta"
   },
   {
@@ -1113,17 +1113,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30649878",
+   "id": "dgt-30650895",
    "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-2a",
-   "via": "pk 326.267 · sentido decreciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
+   "tipo": "Obras",
+   "titulo": "A-68",
+   "via": "pk 243.499 · sentido decreciente · orientación sureste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
    "inicio": "2026-12-02",
    "fin": null,
-   "lat": 41.67082,
-   "lon": -0.84108,
+   "lat": 41.67477,
+   "lon": -0.928116,
    "precision": "exacta"
   }
  ]
