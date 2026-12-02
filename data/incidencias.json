@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T13:02+01:00",
+ "actualizado": "2026-12-02T14:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 74,
-   "ultima_ok": "2026-12-02T13:01+01:00"
+   "ultima_ok": "2026-12-02T14:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 8,
-   "ultima_ok": "2026-12-02T13:01+01:00"
+   "n": 6,
+   "ultima_ok": "2026-12-02T14:01+01:00"
   }
  },
  "sin_ubicar": 5,
@@ -1099,34 +1099,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30613395",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "N-232",
-   "via": "pk 249.6–249.9 · sentido creciente · orientación noroeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-02",
-   "fin": "2026-12-02",
-   "lat": 41.69802,
-   "lon": -0.9933662,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30620220",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 16.0–18.0 · sentido creciente · orientación sureste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-02",
-   "fin": "2026-12-02",
-   "lat": 41.638504,
-   "lon": -0.83167124,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30625139",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1141,31 +1113,31 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30629402",
+   "id": "dgt-30632242",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "N-330",
-   "via": "pk 482.674 · sentido decreciente · orientación suroeste",
+   "titulo": "VS-A-2-D",
+   "via": "pk 325.225 · sentido creciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-02",
    "fin": null,
-   "lat": 41.55332,
-   "lon": -0.97567,
+   "lat": 41.67825,
+   "lon": -0.8496,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30629786",
+   "id": "dgt-30632372",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 321.793 · sentido creciente · orientación este",
+   "titulo": "Z-40",
+   "via": "pk 30.987 · sentido creciente · orientación oeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-02",
    "fin": null,
-   "lat": 41.67968,
-   "lon": -0.88614,
+   "lat": 41.61936,
+   "lon": -0.9649,
    "precision": "exacta"
   }
  ]
