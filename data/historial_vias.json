@@ -6478,6 +6478,17 @@
    "titulo": "A-2",
    "via": "pk 316.5–318.2 · sentido decreciente · orientación oeste",
    "visto": "2026-12-02"
+  },
+  "dgt-30640630": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30640630",
+   "inicio": "2026-12-02",
+   "tipo": "Retención",
+   "titulo": "VS-A-2-C",
+   "via": "pk 314.97–317.45 · sentido creciente · orientación noreste",
+   "visto": "2026-12-02"
   }
  },
  "alvarado-pedro-de": {
@@ -11533,6 +11544,17 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 14.779 · sentido decreciente · orientación norte",
+   "visto": "2026-12-02"
+  },
+  "dgt-30640709": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30640709",
+   "inicio": "2026-12-02",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 23.0–24.0 · sentido decreciente · orientación este",
    "visto": "2026-12-02"
   }
  }
