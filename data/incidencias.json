@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-02T10:01+01:00",
+ "actualizado": "2026-12-02T11:03+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 71,
-   "ultima_ok": "2026-12-02T10:01+01:00"
+   "n": 74,
+   "ultima_ok": "2026-12-02T11:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 8,
-   "ultima_ok": "2026-12-02T10:01+01:00"
+   "n": 9,
+   "ultima_ok": "2026-12-02T11:01+01:00"
   }
  },
  "sin_ubicar": 5,
@@ -412,6 +412,34 @@
    "nombre": "Calle de Franco y López"
   },
   {
+   "id": "zgz-31900",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "CABALLERO FCO(ALCALDE, 52",
+   "via": "",
+   "detalle": "Para reparar las juntas de dilatación del puente sobre el ferrocarril (sobre Calle Benjamin Franklin",
+   "inicio": "2026-12-03",
+   "fin": "2026-12-04",
+   "lat": 41.67283493889929,
+   "lon": -0.8596966767022661,
+   "precision": "aprox",
+   "nombre": "Calle Alcalde Francisco Caballero"
+  },
+  {
+   "id": "zgz-31901",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "SANTA CECILIA, 3",
+   "via": "",
+   "detalle": "Para realizar una canalización eléctrica",
+   "inicio": "2026-12-03",
+   "fin": "2026-12-17",
+   "lat": 41.640234,
+   "lon": -0.872502,
+   "precision": "portal",
+   "nombre": "Calle Santa Cecilia"
+  },
+  {
    "id": "zgz-31881",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
@@ -750,6 +778,20 @@
    "nombre": "Calle del Peine del Viento"
   },
   {
+   "id": "zgz-31899",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "CINCO DE MARZO, 5",
+   "via": "",
+   "detalle": "Afecciones Importantes. A las 11:00 horas, se modificará el sentido de circulación de la Calle Cinco de Marzo, quedando la Calle Azoque en un único sentido de circulación (hacia la Plaza Salamero).",
+   "inicio": "2026-12-03",
+   "fin": "2026-12-03",
+   "lat": 41.651617,
+   "lon": -0.88264,
+   "precision": "portal",
+   "nombre": "Calle Cinco de Marzo"
+  },
+  {
    "id": "zgz-31894",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
@@ -1071,17 +1113,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30618368",
+   "id": "dgt-30617372",
    "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 21.286 · sentido creciente · orientación suroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
+   "tipo": "Obras",
+   "titulo": "A-68",
+   "via": "pk 253.4–253.6 · sentido decreciente · orientación sureste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
    "inicio": "2026-12-02",
-   "fin": null,
-   "lat": 41.621506,
-   "lon": -0.861246,
+   "fin": "2026-12-02",
+   "lat": 41.712563,
+   "lon": -1.0315914,
    "precision": "exacta"
   },
   {
@@ -1099,20 +1141,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30620829",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 16.0–18.0 · sentido creciente · orientación sureste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-02",
-   "fin": null,
-   "lat": 41.638504,
-   "lon": -0.83167124,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30621206",
    "fuente": "DGT",
    "tipo": "Otros",
@@ -1124,6 +1152,34 @@
    "fin": null,
    "lat": 41.635796,
    "lon": -0.976453,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30623328",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-23",
+   "via": "pk 300.584 · sentido decreciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-02",
+   "fin": null,
+   "lat": 41.75361,
+   "lon": -0.83762,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30624614",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 14.772 · sentido decreciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-02",
+   "fin": null,
+   "lat": 41.66521,
+   "lon": -0.83814,
    "precision": "exacta"
   }
  ]
