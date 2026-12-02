@@ -6355,7 +6355,29 @@
    "inicio": "2026-12-02",
    "tipo": "Obras",
    "titulo": "A-2",
-   "via": "pk 318.048 · sentido creciente · orientación noreste",
+   "via": "pk 318.042 · sentido decreciente · orientación noreste",
+   "visto": "2026-12-02"
+  },
+  "dgt-30608516": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30608516",
+   "inicio": "2026-12-02",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 318.0–318.35 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-02"
+  },
+  "dgt-30608517": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30608517",
+   "inicio": "2026-12-02",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 318.35–319.2 · sentido decreciente · orientación oeste",
    "visto": "2026-12-02"
   }
  },
