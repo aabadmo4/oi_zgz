@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-02T23:01+01:00",
+ "actualizado": "2026-12-03T00:14+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 74,
-   "ultima_ok": "2026-12-02T23:01+01:00"
+   "n": 71,
+   "ultima_ok": "2026-12-03T00:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-02T23:01+01:00"
+   "n": 6,
+   "ultima_ok": "2026-12-03T00:01+01:00"
   }
  },
- "sin_ubicar": 5,
+ "sin_ubicar": 3,
  "incidencias": [
   {
    "id": "zgz-25688",
@@ -186,6 +186,49 @@
    "nombre": "Calle de Biarritz"
   },
   {
+   "id": "zgz-31903",
+   "fuente": "Ayuntamiento",
+   "tipo": "Obras",
+   "titulo": "VISTABELLA MRL, 47",
+   "via": "",
+   "detalle": "Finalizadas las obras",
+   "inicio": "2026-12-04",
+   "fin": "2026-12-04",
+   "lat": 41.6609828,
+   "lon": -0.9423819,
+   "precision": "portal",
+   "barrio": "Miralbueno",
+   "nombre": "Calle de Vistabella"
+  },
+  {
+   "id": "zgz-31917",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "MINGUIJON SALVADOR, 49",
+   "via": "N.º 49 y n.º 51",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas.",
+   "inicio": "2026-12-04",
+   "fin": "2026-12-04",
+   "lat": 41.650305,
+   "lon": -0.861251,
+   "precision": "portal",
+   "nombre": "Calle Salvador Minguijón"
+  },
+  {
+   "id": "zgz-31921",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "CADRETE JARDINES DE, 0",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas.",
+   "inicio": "2026-12-04",
+   "fin": "2026-12-04",
+   "lat": 41.657237100384904,
+   "lon": -0.8634122591872917,
+   "precision": "aprox",
+   "nombre": "Jardines de Cadrete"
+  },
+  {
    "id": "zgz-31665",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -243,34 +286,6 @@
    "nombre": "Calle de Vistabella"
   },
   {
-   "id": "zgz-31876",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "BIARRITZ, 7",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-02",
-   "fin": "2026-12-02",
-   "lat": 41.6577204,
-   "lon": -0.9199948,
-   "precision": "calle",
-   "nombre": "Calle de Biarritz"
-  },
-  {
-   "id": "zgz-31878",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "HISPANIDAD VIA, 9",
-   "via": "Entre C/ Luis Buñuel y C/ Biarritz",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-02",
-   "fin": "2026-12-02",
-   "lat": 41.6471116,
-   "lon": -0.9169874,
-   "precision": "portal",
-   "nombre": "Vía Hispanidad"
-  },
-  {
    "id": "zgz-31591",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -299,33 +314,18 @@
    "nombre": "Calle Doctor Iranzo"
   },
   {
-   "id": "zgz-31874",
+   "id": "zgz-31906",
    "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "VIRGEN LA MNT, 9",
+   "tipo": "Obras",
+   "titulo": "RUIZANGLADA MARTIN , 16",
    "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-02",
-   "fin": "2026-12-02",
-   "lat": 41.6883191,
-   "lon": -0.8286754,
+   "detalle": "Continuando con las obras del Río Huerva (Lote 1)",
+   "inicio": "2026-12-04",
+   "fin": "2026-12-04",
+   "lat": 41.6413848,
+   "lon": -0.8901619,
    "precision": "portal",
-   "barrio": "Montañana",
-   "nombre": "Calle de la Virgen"
-  },
-  {
-   "id": "zgz-31882",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "CUARTA AVENIDA, 13",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
-   "inicio": "2026-12-02",
-   "fin": "2026-12-02",
-   "lat": 41.6251747,
-   "lon": -0.879099,
-   "precision": "portal",
-   "nombre": "Cuarta Avenida"
+   "nombre": "Calle de Martín Ruizanglada"
   },
   {
    "id": "zgz-31425",
@@ -398,6 +398,58 @@
    "nombre": "Calle de San Alberto Magno"
   },
   {
+   "id": "zgz-31902",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "HISPANIDAD RONDA, 10",
+   "via": "",
+   "detalle": "Para reparar la junta en el Puente sobre el Río Huerva",
+   "inicio": "2026-12-04",
+   "fin": "2026-12-04",
+   "lat": 41.6306746,
+   "lon": -0.9017236,
+   "precision": "calle",
+   "trazado": [
+    [
+     [
+      41.630182,
+      -0.900771
+     ],
+     [
+      41.630686,
+      -0.901745
+     ],
+     [
+      41.630812,
+      -0.902001
+     ],
+     [
+      41.631022,
+      -0.902435
+     ],
+     [
+      41.631143,
+      -0.902688
+     ]
+    ]
+   ],
+   "nombre": "Ronda de la Hispanidad"
+  },
+  {
+   "id": "zgz-31905",
+   "fuente": "Ayuntamiento",
+   "tipo": "Obras",
+   "titulo": "LASALA MANUEL, 6",
+   "via": "",
+   "detalle": "Continuando con las obras del Río Huerva (Lote 1)",
+   "inicio": "2026-12-04",
+   "fin": "2026-12-04",
+   "lat": 41.640176,
+   "lon": -0.89081,
+   "precision": "portal",
+   "nombre": "Calle de Manuel Lasala"
+  },
+  {
    "id": "zgz-31742",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -440,18 +492,18 @@
    "nombre": "Calle Santa Cecilia"
   },
   {
-   "id": "zgz-31881",
+   "id": "zgz-31919",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
-   "titulo": "ESMERALDA, 2",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
-   "inicio": "2026-12-02",
-   "fin": "2026-12-02",
-   "lat": 41.6245704,
-   "lon": -0.8780435,
+   "titulo": "ARNAL CAVERO PEDRO, 30",
+   "via": "N.º 30 y n.º 32",
+   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas.",
+   "inicio": "2026-12-04",
+   "fin": "2026-12-04",
+   "lat": 41.6563831,
+   "lon": -0.8645554,
    "precision": "portal",
-   "nombre": "Calle Esmeralda"
+   "nombre": "Calle de Pedro Arnal Cavero"
   },
   {
    "id": "zgz-31660",
@@ -509,20 +561,6 @@
    "lon": -0.8584696,
    "precision": "calle",
    "nombre": "Carretera de Cogullada"
-  },
-  {
-   "id": "zgz-31824",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "PROCION, 39",
-   "via": "",
-   "detalle": "Para realizar una acometida de agua frente al no 39",
-   "inicio": "2026-11-27",
-   "fin": "2026-12-02",
-   "lat": 41.637984,
-   "lon": -0.9278316,
-   "precision": "portal",
-   "nombre": "Calle de Proción"
   },
   {
    "id": "zgz-31837",
@@ -694,20 +732,6 @@
    "nombre": "Calle de Enmedio"
   },
   {
-   "id": "zgz-31877",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "BUÑUEL LUIS(CINEASTA), 4",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-02",
-   "fin": "2026-12-02",
-   "lat": 41.6576724,
-   "lon": -0.9191977,
-   "precision": "portal",
-   "nombre": "Calle Cineasta Luis Buñuel"
-  },
-  {
    "id": "zgz-31828",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -804,20 +828,6 @@
    "lon": -0.888427,
    "precision": "portal",
    "nombre": "Calle del Doctor Alcay"
-  },
-  {
-   "id": "zgz-31880",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "CUARTA AVENIDA, 2",
-   "via": "Entre C/ Pensamiento y C/ La Perla",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
-   "inicio": "2026-12-02",
-   "fin": "2026-12-02",
-   "lat": 41.6252515,
-   "lon": -0.8821322,
-   "precision": "calle",
-   "nombre": "Cuarta Avenida"
   },
   {
    "id": "zgz-31896",
@@ -930,6 +940,34 @@
    "nombre": "Calle de Balbino Orensanz"
   },
   {
+   "id": "zgz-31918",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "TIERMAS, 1",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas.",
+   "inicio": "2026-12-04",
+   "fin": "2026-12-04",
+   "lat": 41.650111,
+   "lon": -0.861357,
+   "precision": "portal",
+   "nombre": "Calle Tiermas"
+  },
+  {
+   "id": "zgz-31920",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "PANIZA, 1",
+   "via": "N.º 1 y n.º 3",
+   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas.",
+   "inicio": "2026-12-04",
+   "fin": "2026-12-04",
+   "lat": 41.656425,
+   "lon": -0.864927,
+   "precision": "portal",
+   "nombre": "Calle de Paniza"
+  },
+  {
    "id": "zgz-31748",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -942,35 +980,6 @@
    "lon": -0.932582,
    "precision": "portal",
    "nombre": "Avenida de Casablanca"
-  },
-  {
-   "id": "zgz-31875",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "MONTAÑANA AV.DE MNT, 327",
-   "via": "NÚMEROS IMPARES DEL N.º 327 AL N.º 389",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-02",
-   "fin": "2026-12-02",
-   "lat": 41.6906277,
-   "lon": -0.8254827,
-   "precision": "portal",
-   "barrio": "Montañana",
-   "nombre": "Calle Montañana Av.de"
-  },
-  {
-   "id": "zgz-31743",
-   "fuente": "Ayuntamiento",
-   "tipo": "Corte",
-   "titulo": "MOVERA, 13",
-   "via": "",
-   "detalle": "Hasta el 02-12-2026. Para reparar una acometida de vertido a la altura del n.º 13",
-   "inicio": "2026-11-23",
-   "fin": "2026-12-02",
-   "lat": 41.6285061,
-   "lon": -0.8812523,
-   "precision": "portal",
-   "nombre": "Calle Movera"
   },
   {
    "id": "zgz-31706",
@@ -1057,20 +1066,6 @@
    "nombre": "Calle Echegaray y Caballero"
   },
   {
-   "id": "dgt-30581865",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "N-232",
-   "via": "pk 245.6–246.0 · sentido decreciente · orientación sureste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-04",
-   "lat": 41.674202,
-   "lon": -0.9534562,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30581866",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1085,7 +1080,21 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30616183",
+   "id": "dgt-30581865",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "N-232",
+   "via": "pk 245.6–246.0 · sentido decreciente · orientación sureste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-01",
+   "fin": "2026-12-04",
+   "lat": 41.674202,
+   "lon": -0.9534562,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30616774",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "A-68",
@@ -1113,17 +1122,31 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30650895",
+   "id": "dgt-30651844",
    "fuente": "DGT",
    "tipo": "Obras",
-   "titulo": "A-68",
-   "via": "pk 243.499 · sentido decreciente · orientación sureste",
+   "titulo": "A-2",
+   "via": "pk 318.014 · sentido creciente · orientación noreste",
    "detalle": "Obras en la vía",
    "causa": "Obras en la vía",
    "inicio": "2026-12-02",
    "fin": null,
-   "lat": 41.67477,
-   "lon": -0.928116,
+   "lat": 41.674923,
+   "lon": -0.928637,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30651888",
+   "fuente": "DGT",
+   "tipo": "Corte",
+   "titulo": "N-330",
+   "via": "pk 502.2–502.63 · sentido creciente · orientación norte",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-02",
+   "fin": null,
+   "lat": 41.67778,
+   "lon": -0.8777894,
    "precision": "exacta"
   }
  ]
