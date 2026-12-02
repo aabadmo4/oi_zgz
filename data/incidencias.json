@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T14:02+01:00",
+ "actualizado": "2026-12-02T14:54+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 74,
-   "ultima_ok": "2026-12-02T14:01+01:00"
+   "ultima_ok": "2026-12-02T14:53+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 6,
-   "ultima_ok": "2026-12-02T14:01+01:00"
+   "n": 7,
+   "ultima_ok": "2026-12-02T14:53+01:00"
   }
  },
  "sin_ubicar": 5,
@@ -1057,7 +1057,7 @@
    "nombre": "Calle Echegaray y Caballero"
   },
   {
-   "id": "dgt-30581865",
+   "id": "dgt-30581866",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -1071,7 +1071,7 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30581866",
+   "id": "dgt-30581865",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -1099,45 +1099,59 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30625139",
+   "id": "dgt-30632834",
    "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 20.0–34.0 · sentido creciente · orientación oeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
+   "tipo": "Retención",
+   "titulo": "A-68",
+   "via": "pk 232.0–233.25 · sentido creciente · orientación noroeste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
    "inicio": "2026-12-02",
-   "fin": "2026-12-02",
-   "lat": 41.642437,
-   "lon": -0.97030026,
+   "fin": null,
+   "lat": 41.625713,
+   "lon": -0.84891886,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30632242",
+   "id": "dgt-30634052",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "VS-A-2-D",
-   "via": "pk 325.225 · sentido creciente · orientación este",
+   "titulo": "N-232",
+   "via": "pk 245.112 · sentido decreciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-02",
    "fin": null,
-   "lat": 41.67825,
-   "lon": -0.8496,
+   "lat": 41.671703,
+   "lon": -0.948512,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30632372",
+   "id": "dgt-30634532",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 30.987 · sentido creciente · orientación oeste",
+   "titulo": "N-232",
+   "via": "pk 242.6 · sentido decreciente · orientación sureste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-02",
    "fin": null,
-   "lat": 41.61936,
-   "lon": -0.9649,
+   "lat": 41.65872,
+   "lon": -0.92371,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30634648",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 489.915 · sentido decreciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-02",
+   "fin": null,
+   "lat": 41.60796,
+   "lon": -0.92991,
    "precision": "exacta"
   }
  ]
