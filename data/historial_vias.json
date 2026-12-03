@@ -6501,6 +6501,17 @@
    "via": "pk 320.0–321.0 · sentido creciente · orientación este",
    "visto": "2026-12-03"
   },
+  "dgt-30658004": {
+   "detalle": "Obras en la vía",
+   "fin": "2026-12-04",
+   "fuente": "DGT",
+   "id": "dgt-30658004",
+   "inicio": "2026-12-03",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 322.2–323.5 · sentido creciente · orientación este",
+   "visto": "2026-12-03"
+  },
   "dgt-30658317": {
    "detalle": "Tráfico lento",
    "fin": null,
@@ -6664,6 +6675,28 @@
    "tipo": "Otros",
    "titulo": "VS-A-2-C",
    "via": "pk 314.878 · sentido creciente · orientación noreste",
+   "visto": "2026-12-03"
+  },
+  "dgt-30679857": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30679857",
+   "inicio": "2026-12-03",
+   "tipo": "Corte",
+   "titulo": "A-2",
+   "via": "pk 322.61–322.92 · sentido creciente · orientación noreste",
+   "visto": "2026-12-03"
+  },
+  "dgt-30679921": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30679921",
+   "inicio": "2026-12-03",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 323.414 · sentido decreciente · orientación oeste",
    "visto": "2026-12-03"
   }
  },
