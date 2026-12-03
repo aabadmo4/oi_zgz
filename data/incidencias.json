@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-03T10:01+01:00",
+ "actualizado": "2026-12-03T11:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 71,
-   "ultima_ok": "2026-12-03T10:01+01:00"
+   "n": 72,
+   "ultima_ok": "2026-12-03T11:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 13,
-   "ultima_ok": "2026-12-03T10:01+01:00"
+   "n": 11,
+   "ultima_ok": "2026-12-03T11:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -591,6 +591,72 @@
    "nombre": "Calle de Don Juan de Aragón"
   },
   {
+   "id": "zgz-31922",
+   "fuente": "Ayuntamiento",
+   "tipo": "Corte",
+   "titulo": "RAM DE VIU LUIS, 34",
+   "via": "",
+   "detalle": "Continuando con la reparación de la red de abastecimiento con caracter de urgencia",
+   "inicio": "2026-12-03",
+   "fin": "2026-12-11",
+   "lat": 41.6399043,
+   "lon": -0.8928915,
+   "precision": "calle",
+   "trazado": [
+    [
+     [
+      41.639057,
+      -0.894038
+     ],
+     [
+      41.639096,
+      -0.893938
+     ],
+     [
+      41.639127,
+      -0.893874
+     ],
+     [
+      41.639536,
+      -0.893304
+     ],
+     [
+      41.639583,
+      -0.893238
+     ],
+     [
+      41.639876,
+      -0.892915
+     ],
+     [
+      41.640072,
+      -0.892753
+     ],
+     [
+      41.640274,
+      -0.892594
+     ],
+     [
+      41.640556,
+      -0.892432
+     ],
+     [
+      41.640907,
+      -0.892262
+     ],
+     [
+      41.641047,
+      -0.892205
+     ],
+     [
+      41.641133,
+      -0.89217
+     ]
+    ]
+   ],
+   "nombre": "Calle de Luis Ram de Viú"
+  },
+  {
    "id": "zgz-31451",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -1094,20 +1160,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30634666",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-68",
-   "via": "pk 249.0–249.6 · sentido creciente · orientación oeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-03",
-   "lat": 41.696983,
-   "lon": -0.99357355,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30634719",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1119,6 +1171,20 @@
    "fin": "2026-12-03",
    "lat": 41.73614,
    "lon": -1.0687267,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30634666",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-68",
+   "via": "pk 249.0–249.6 · sentido creciente · orientación oeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-03",
+   "fin": "2026-12-03",
+   "lat": 41.696983,
+   "lon": -0.99357355,
    "precision": "exacta"
   },
   {
@@ -1150,101 +1216,73 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30658909",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 15.7–17.0 · sentido decreciente · orientación noroeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-03",
-   "fin": null,
-   "lat": 41.656956,
-   "lon": -0.8411627,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30661603",
+   "id": "dgt-30663766",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "ZP-2105",
-   "via": "pk 0.677 · sentido creciente · orientación suroeste",
+   "titulo": "N-330",
+   "via": "pk 487.93 · sentido creciente · orientación noreste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-03",
    "fin": null,
-   "lat": 41.60079,
-   "lon": -0.8333,
+   "lat": 41.59317,
+   "lon": -0.94257,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30661606",
+   "id": "dgt-30663945",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 15.685 · sentido creciente · orientación sur",
+   "titulo": "N-330",
+   "via": "pk 509.279 · sentido decreciente · orientación sur",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-03",
    "fin": null,
-   "lat": 41.657097,
-   "lon": -0.8412067,
+   "lat": 41.73016,
+   "lon": -0.85035,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30661758",
+   "id": "dgt-30664114",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 329.082 · sentido decreciente · orientación oeste",
+   "titulo": "A-23",
+   "via": "pk 295.694 · sentido decreciente · orientación sureste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-03",
    "fin": null,
-   "lat": 41.66473,
-   "lon": -0.80229,
+   "lat": 41.71142,
+   "lon": -0.849151,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30661795",
+   "id": "dgt-30664134",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 318.51 · sentido creciente · orientación noreste",
+   "titulo": "N-330",
+   "via": "pk 487.855 · sentido decreciente · orientación suroeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-03",
    "fin": null,
-   "lat": 41.67828,
-   "lon": -0.92426,
+   "lat": 41.59281,
+   "lon": -0.94335,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30662342",
+   "id": "dgt-30664144",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "VS-A-2-C",
-   "via": "pk 317.085 · sentido creciente · orientación noreste",
+   "titulo": "A-68",
+   "via": "pk 251.963 · sentido decreciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-03",
    "fin": null,
-   "lat": 41.66853,
-   "lon": -0.93483,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30662445",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-C",
-   "via": "pk 315.206 · sentido creciente · orientación noreste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-03",
-   "fin": null,
-   "lat": 41.65805,
-   "lon": -0.95188,
+   "lat": 41.70514,
+   "lon": -1.01695,
    "precision": "exacta"
   }
  ]
