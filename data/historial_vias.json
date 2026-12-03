@@ -6445,6 +6445,61 @@
    "titulo": "A-2",
    "via": "pk 318.05 · sentido decreciente · orientación suroeste",
    "visto": "2026-12-03"
+  },
+  "dgt-30655466": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30655466",
+   "inicio": "2026-12-03",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 330.35 · sentido creciente · orientación este",
+   "visto": "2026-12-03"
+  },
+  "dgt-30656616": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30656616",
+   "inicio": "2026-12-03",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 322.0–322.6 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-03"
+  },
+  "dgt-30656762": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30656762",
+   "inicio": "2026-12-03",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 316.5–318.2 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-03"
+  },
+  "dgt-30657071": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30657071",
+   "inicio": "2026-12-03",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 310.822 · sentido decreciente · orientación suroeste",
+   "visto": "2026-12-03"
+  },
+  "dgt-30657315": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30657315",
+   "inicio": "2026-12-03",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 320.0–321.0 · sentido creciente · orientación este",
+   "visto": "2026-12-03"
   }
  },
  "alvarado-pedro-de": {
@@ -11511,6 +11566,28 @@
    "tipo": "Retención",
    "titulo": "Z-40",
    "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
+   "visto": "2026-12-03"
+  },
+  "dgt-30656590": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30656590",
+   "inicio": "2026-12-03",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 14.75–15.2 · sentido decreciente · orientación noreste",
+   "visto": "2026-12-03"
+  },
+  "dgt-30657563": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30657563",
+   "inicio": "2026-12-03",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 14.415 · sentido decreciente · orientación norte",
    "visto": "2026-12-03"
   }
  }
