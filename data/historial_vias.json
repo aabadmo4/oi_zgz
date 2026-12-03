@@ -11699,6 +11699,17 @@
    "titulo": "Z-40",
    "via": "pk 15.685 · sentido creciente · orientación sur",
    "visto": "2026-12-03"
+  },
+  "dgt-30665043": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30665043",
+   "inicio": "2026-12-03",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 15.704 · sentido decreciente · orientación norte",
+   "visto": "2026-12-03"
   }
  }
 }
