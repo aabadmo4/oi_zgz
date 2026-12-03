@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T17:36+01:00",
+ "actualizado": "2026-12-03T18:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 72,
-   "ultima_ok": "2026-12-03T17:35+01:00"
+   "ultima_ok": "2026-12-03T18:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 8,
-   "ultima_ok": "2026-12-03T17:35+01:00"
+   "n": 10,
+   "ultima_ok": "2026-12-03T18:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1132,7 +1132,7 @@
    "nombre": "Calle Echegaray y Caballero"
   },
   {
-   "id": "dgt-30581865",
+   "id": "dgt-30581866",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -1146,7 +1146,7 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30581866",
+   "id": "dgt-30581865",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -1171,48 +1171,6 @@
    "fin": null,
    "lat": 41.686256,
    "lon": -0.954664,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30672935",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 314.758 · sentido creciente · orientación noreste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-03",
-   "fin": null,
-   "lat": 41.65476,
-   "lon": -0.95656,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30673793",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 250.656 · sentido creciente · orientación noroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-03",
-   "fin": null,
-   "lat": 41.69787,
-   "lon": -1.00455,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30674230",
-   "fuente": "DGT",
-   "tipo": "Retención",
-   "titulo": "A-68",
-   "via": "pk 232.0–233.25 · sentido creciente · orientación noroeste",
-   "detalle": "Tráfico lento",
-   "causa": "Tráfico lento",
-   "inicio": "2026-12-03",
-   "fin": null,
-   "lat": 41.625713,
-   "lon": -0.84891886,
    "precision": "exacta"
   },
   {
@@ -1241,6 +1199,76 @@
    "fin": null,
    "lat": 41.689114,
    "lon": -0.870692,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30674768",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 32.715 · sentido creciente · orientación norte",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-03",
+   "fin": null,
+   "lat": 41.63173,
+   "lon": -0.97459,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30675011",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 26.455 · sentido creciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-03",
+   "fin": null,
+   "lat": 41.60841,
+   "lon": -0.91394,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30675253",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "A-68",
+   "via": "pk 232.0–233.25 · sentido creciente · orientación noroeste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-03",
+   "fin": null,
+   "lat": 41.625713,
+   "lon": -0.84891886,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30675254",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-2",
+   "via": "pk 327.103 · sentido decreciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-03",
+   "fin": null,
+   "lat": 41.66562,
+   "lon": -0.83458,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30675309",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-120",
+   "via": "pk 2.983 · sentido creciente · orientación sureste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-03",
+   "fin": null,
+   "lat": 41.634415,
+   "lon": -0.989562,
    "precision": "exacta"
   }
  ]
