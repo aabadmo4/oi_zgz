@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T01:01+01:00",
+ "actualizado": "2026-12-03T02:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 71,
-   "ultima_ok": "2026-12-03T01:01+01:00"
+   "ultima_ok": "2026-12-03T02:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 6,
-   "ultima_ok": "2026-12-03T01:01+01:00"
+   "n": 7,
+   "ultima_ok": "2026-12-03T02:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1147,6 +1147,20 @@
    "fin": null,
    "lat": 41.674976,
    "lon": -0.8311045,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30652939",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 318.05 · sentido decreciente · orientación suroeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-03",
+   "fin": null,
+   "lat": 41.675205,
+   "lon": -0.928446,
    "precision": "exacta"
   }
  ]
