@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-03T23:01+01:00",
+ "actualizado": "2026-12-04T00:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 72,
-   "ultima_ok": "2026-12-03T23:01+01:00"
+   "n": 65,
+   "ultima_ok": "2026-12-04T00:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 10,
-   "ultima_ok": "2026-12-03T23:01+01:00"
+   "n": 6,
+   "ultima_ok": "2026-12-04T00:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -685,20 +685,6 @@
    "nombre": "Calle Pedro Cerbuna"
   },
   {
-   "id": "zgz-31895",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "JUAN CARLOS I BORBON, 53",
-   "via": "NÚMEROS IMPARES, DEL N.º 53 AL N.º 61",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-03",
-   "lat": 41.64055008797172,
-   "lon": -0.9060336759977048,
-   "precision": "aprox",
-   "nombre": "Calle Juan Carlos I Borbon"
-  },
-  {
    "id": "zgz-31167",
    "fuente": "Ayuntamiento",
    "tipo": "Obras",
@@ -868,68 +854,6 @@
    "nombre": "Calle del Peine del Viento"
   },
   {
-   "id": "zgz-31899",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "CINCO DE MARZO, 5",
-   "via": "",
-   "detalle": "Afecciones Importantes. A las 11:00 horas, se modificará el sentido de circulación de la Calle Cinco de Marzo, quedando la Calle Azoque en un único sentido de circulación (hacia la Plaza Salamero).",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-03",
-   "lat": 41.651617,
-   "lon": -0.88264,
-   "precision": "portal",
-   "nombre": "Calle Cinco de Marzo"
-  },
-  {
-   "id": "zgz-31894",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ALCAY (DOCTOR), 10",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-03",
-   "lat": 41.637934,
-   "lon": -0.888427,
-   "precision": "portal",
-   "nombre": "Calle del Doctor Alcay"
-  },
-  {
-   "id": "zgz-31896",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "HUDIES DE LOS ANDADOR, 12",
-   "via": "NÚMEROS PARES, DEL N.º 12 AL N.º 20",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-03",
-   "lat": 41.6390589,
-   "lon": -0.9072052,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.638856,
-      -0.907838
-     ],
-     [
-      41.63889,
-      -0.907732
-     ],
-     [
-      41.63912,
-      -0.907014
-     ],
-     [
-      41.639262,
-      -0.906572
-     ]
-    ]
-   ],
-   "nombre": "Andador de los Hudíes"
-  },
-  {
    "id": "zgz-31621",
    "fuente": "Ayuntamiento",
    "tipo": "Obras",
@@ -1062,20 +986,6 @@
    "nombre": "Calle de Mosén Andrés Vicente"
   },
   {
-   "id": "zgz-31897",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "GUTIERREZ MELLADO (A), 19",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-03",
-   "lat": 41.6392841,
-   "lon": -0.9087003,
-   "precision": "calle",
-   "nombre": "Andador del Teniente Coronel Gutiérrez Mellado"
-  },
-  {
    "id": "zgz-31093",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -1090,20 +1000,6 @@
    "nombre": "Avenida de Valencia"
   },
   {
-   "id": "zgz-31893",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "LUZ, 2",
-   "via": "Entre C/ Doctor Alcay y C/ Gascón de Gotor",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-03",
-   "lat": 41.637985,
-   "lon": -0.888681,
-   "precision": "portal",
-   "nombre": "Calle La Luz"
-  },
-  {
    "id": "zgz-31883",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -1116,20 +1012,6 @@
    "lon": -0.8341533629598621,
    "precision": "aprox",
    "nombre": "Calle Mujeres R. Gallego Asc"
-  },
-  {
-   "id": "zgz-31898",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ECHEGARAY Y CABALLERO, 186",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 14 horas",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-03",
-   "lat": 41.65441528915284,
-   "lon": -0.865437922228995,
-   "precision": "aprox",
-   "nombre": "Calle Echegaray y Caballero"
   },
   {
    "id": "dgt-30581866",
@@ -1157,20 +1039,6 @@
    "fin": "2026-12-04",
    "lat": 41.674202,
    "lon": -0.9534562,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30658004",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 322.2–323.5 · sentido creciente · orientación este",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-04",
-   "lat": 41.67951,
-   "lon": -0.8656362,
    "precision": "exacta"
   },
   {
@@ -1202,34 +1070,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30679782",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 276.879 · sentido decreciente · orientación sur",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-03",
-   "fin": null,
-   "lat": 41.61311,
-   "lon": -0.93306,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30679851",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 234.081 · sentido creciente · orientación noroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-03",
-   "fin": null,
-   "lat": 41.63089,
-   "lon": -0.85742,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30679857",
    "fuente": "DGT",
    "tipo": "Corte",
@@ -1244,31 +1084,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30679899",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-330",
-   "via": "pk 487.06 · sentido creciente · orientación noreste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-03",
-   "fin": null,
-   "lat": 41.58718,
-   "lon": -0.9493,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30679921",
+   "id": "dgt-30658040",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "A-2",
-   "via": "pk 323.414 · sentido decreciente · orientación oeste",
+   "via": "pk 322.2–323.5 · sentido creciente · orientación este",
    "detalle": "Obras en la vía",
    "causa": "Obras en la vía",
    "inicio": "2026-12-03",
-   "fin": null,
-   "lat": 41.679787,
-   "lon": -0.866643,
+   "fin": "2026-12-04",
+   "lat": 41.67951,
+   "lon": -0.8656362,
    "precision": "exacta"
   }
  ]
