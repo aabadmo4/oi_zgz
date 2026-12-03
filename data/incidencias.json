@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T03:02+01:00",
+ "actualizado": "2026-12-03T04:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 71,
-   "ultima_ok": "2026-12-03T03:01+01:00"
+   "ultima_ok": "2026-12-03T04:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-03T03:01+01:00"
+   "n": 2,
+   "ultima_ok": "2026-12-03T04:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1091,48 +1091,6 @@
    "fin": "2026-12-04",
    "lat": 41.674202,
    "lon": -0.9534562,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30616903",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-68",
-   "via": "pk 243.2–243.5 · sentido creciente · orientación noroeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-03",
-   "lat": 41.67485,
-   "lon": -0.92785454,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30647252",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 324.8–325.8 · sentido creciente · orientación este",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-02",
-   "fin": null,
-   "lat": 41.676174,
-   "lon": -0.8383114,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30652337",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 326.4–326.45 · sentido decreciente · orientación oeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-03",
-   "fin": null,
-   "lat": 41.674976,
-   "lon": -0.8311045,
    "precision": "exacta"
   }
  ]
