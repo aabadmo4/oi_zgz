@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T12:02+01:00",
+ "actualizado": "2026-12-03T13:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 72,
-   "ultima_ok": "2026-12-03T12:01+01:00"
+   "ultima_ok": "2026-12-03T13:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 10,
-   "ultima_ok": "2026-12-03T12:01+01:00"
+   "ultima_ok": "2026-12-03T13:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1132,7 +1132,7 @@
    "nombre": "Calle Echegaray y Caballero"
   },
   {
-   "id": "dgt-30581866",
+   "id": "dgt-30581865",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -1146,7 +1146,7 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30581865",
+   "id": "dgt-30581866",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "N-232",
@@ -1174,20 +1174,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30634666",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-68",
-   "via": "pk 249.0–249.6 · sentido creciente · orientación oeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-03",
-   "lat": 41.696983,
-   "lon": -0.99357355,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30658866",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1202,73 +1188,87 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30658957",
+   "id": "dgt-30667261",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "Z-40",
-   "via": "pk 27.0–34.0 · sentido creciente · orientación oeste",
+   "via": "pk 20.0–34.0 · sentido decreciente · orientación suroeste",
    "detalle": "Obras en la vía",
    "causa": "Obras en la vía",
    "inicio": "2026-12-03",
    "fin": "2026-12-03",
-   "lat": 41.642437,
-   "lon": -0.97030026,
+   "lat": 41.62564,
+   "lon": -0.8469971,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30665043",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 15.704 · sentido decreciente · orientación norte",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-03",
-   "fin": null,
-   "lat": 41.656937,
-   "lon": -0.840976,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30665361",
+   "id": "dgt-30666380",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 298.171 · sentido creciente · orientación norte",
+   "titulo": "A-68",
+   "via": "pk 245.947 · sentido decreciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-03",
    "fin": null,
-   "lat": 41.73314,
-   "lon": -0.84683,
+   "lat": 41.68573,
+   "lon": -0.9536,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30665386",
+   "id": "dgt-30666926",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "N-2a",
-   "via": "pk 326.304 · sentido creciente · orientación sureste",
+   "titulo": "A-68",
+   "via": "pk 246.055 · sentido decreciente · orientación sureste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-03",
    "fin": null,
-   "lat": 41.670395,
-   "lon": -0.840137,
+   "lat": 41.686256,
+   "lon": -0.954664,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30665574",
+   "id": "dgt-30667115",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 297.764 · sentido creciente · orientación norte",
+   "titulo": "A-2",
+   "via": "pk 304.477 · sentido creciente · orientación noreste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-03",
    "fin": null,
-   "lat": 41.72949,
-   "lon": -0.8458,
+   "lat": 41.61556,
+   "lon": -1.06018,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30667172",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 306.528 · sentido creciente · orientación este",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-03",
+   "fin": null,
+   "lat": 41.61729,
+   "lon": -1.03692,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30667361",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-232",
+   "via": "pk 251.227 · sentido decreciente · orientación este",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-03",
+   "fin": null,
+   "lat": 41.70481,
+   "lon": -1.00663,
    "precision": "exacta"
   }
  ]
