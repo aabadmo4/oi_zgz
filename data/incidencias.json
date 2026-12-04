@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-04T23:01+01:00",
+ "actualizado": "2026-12-05T00:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 74,
-   "ultima_ok": "2026-12-04T23:01+01:00"
+   "n": 55,
+   "ultima_ok": "2026-12-05T00:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 2,
-   "ultima_ok": "2026-12-04T23:01+01:00"
+   "n": 1,
+   "ultima_ok": "2026-12-05T00:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -186,35 +186,6 @@
    "nombre": "Calle de Biarritz"
   },
   {
-   "id": "zgz-31903",
-   "fuente": "Ayuntamiento",
-   "tipo": "Obras",
-   "titulo": "VISTABELLA MRL, 47",
-   "via": "",
-   "detalle": "Finalizadas las obras",
-   "inicio": "2026-12-04",
-   "fin": "2026-12-04",
-   "lat": 41.6609828,
-   "lon": -0.9423819,
-   "precision": "portal",
-   "barrio": "Miralbueno",
-   "nombre": "Calle de Vistabella"
-  },
-  {
-   "id": "zgz-31917",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "MINGUIJON SALVADOR, 49",
-   "via": "N.º 49 y n.º 51",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas.",
-   "inicio": "2026-12-04",
-   "fin": "2026-12-04",
-   "lat": 41.650305,
-   "lon": -0.861251,
-   "precision": "portal",
-   "nombre": "Calle Salvador Minguijón"
-  },
-  {
    "id": "zgz-31932",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -227,34 +198,6 @@
    "lon": -0.8251669111724907,
    "precision": "aprox",
    "nombre": "Calle Empresarium Pg.ind."
-  },
-  {
-   "id": "zgz-31921",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "CADRETE JARDINES DE, 0",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas.",
-   "inicio": "2026-12-04",
-   "fin": "2026-12-04",
-   "lat": 41.657237100384904,
-   "lon": -0.8634122591872917,
-   "precision": "aprox",
-   "nombre": "Jardines de Cadrete"
-  },
-  {
-   "id": "zgz-31665",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "PRIMA ANGELICA LA, 6",
-   "via": "",
-   "detalle": "Para realizar la ampliación de aceras e instalación de pasos de peatones inteligentes en la confluencia con la Calle Viridiana",
-   "inicio": "2026-11-17",
-   "fin": "2026-12-04",
-   "lat": 41.617016,
-   "lon": -0.924004,
-   "precision": "portal",
-   "nombre": "Calle de La Prima Angélica"
   },
   {
    "id": "zgz-30876",
@@ -283,21 +226,6 @@
    "lon": -0.8946502,
    "precision": "portal",
    "nombre": "Calle Maestro Tomás Bretón"
-  },
-  {
-   "id": "zgz-30666",
-   "fuente": "Ayuntamiento",
-   "tipo": "Corte",
-   "titulo": "VISTABELLA MRL, 47",
-   "via": "",
-   "detalle": "Hasta el 04-12-2026. Dentro del Proyecto de Urbanización del Área F-56-2 y para la renovación de aceras y calzada",
-   "inicio": "2026-09-01",
-   "fin": "2026-12-04",
-   "lat": 41.6609828,
-   "lon": -0.9423819,
-   "precision": "portal",
-   "barrio": "Miralbueno",
-   "nombre": "Calle de Vistabella"
   },
   {
    "id": "zgz-31935",
@@ -341,20 +269,6 @@
    "lon": -0.864414,
    "precision": "portal",
    "nombre": "Calle Doctor Iranzo"
-  },
-  {
-   "id": "zgz-31906",
-   "fuente": "Ayuntamiento",
-   "tipo": "Obras",
-   "titulo": "RUIZANGLADA MARTIN , 16",
-   "via": "",
-   "detalle": "Continuando con las obras del Río Huerva (Lote 1)",
-   "inicio": "2026-12-04",
-   "fin": "2026-12-04",
-   "lat": 41.6413848,
-   "lon": -0.8901619,
-   "precision": "portal",
-   "nombre": "Calle de Martín Ruizanglada"
   },
   {
    "id": "zgz-31425",
@@ -532,58 +446,6 @@
    "nombre": "Calle de San Alberto Magno"
   },
   {
-   "id": "zgz-31902",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "HISPANIDAD RONDA, 10",
-   "via": "",
-   "detalle": "Para reparar la junta en el Puente sobre el Río Huerva",
-   "inicio": "2026-12-04",
-   "fin": "2026-12-04",
-   "lat": 41.6306746,
-   "lon": -0.9017236,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.630182,
-      -0.900771
-     ],
-     [
-      41.630686,
-      -0.901745
-     ],
-     [
-      41.630812,
-      -0.902001
-     ],
-     [
-      41.631022,
-      -0.902435
-     ],
-     [
-      41.631143,
-      -0.902688
-     ]
-    ]
-   ],
-   "nombre": "Ronda de la Hispanidad"
-  },
-  {
-   "id": "zgz-31905",
-   "fuente": "Ayuntamiento",
-   "tipo": "Obras",
-   "titulo": "LASALA MANUEL, 6",
-   "via": "",
-   "detalle": "Continuando con las obras del Río Huerva (Lote 1)",
-   "inicio": "2026-12-04",
-   "fin": "2026-12-04",
-   "lat": 41.640176,
-   "lon": -0.89081,
-   "precision": "portal",
-   "nombre": "Calle de Manuel Lasala"
-  },
-  {
    "id": "zgz-31939",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -598,34 +460,6 @@
    "nombre": "Calle Jerónimo Borao"
   },
   {
-   "id": "zgz-31742",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "FRANCO Y LOPEZ, 2",
-   "via": "",
-   "detalle": "Continuando con la reparación de la avería en la red de abastecimiento comenzada ayer por urgencia",
-   "inicio": "2026-11-20",
-   "fin": "2026-12-04",
-   "lat": 41.6453414,
-   "lon": -0.899994,
-   "precision": "portal",
-   "nombre": "Calle de Franco y López"
-  },
-  {
-   "id": "zgz-31900",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "CABALLERO FCO(ALCALDE, 52",
-   "via": "",
-   "detalle": "Para reparar las juntas de dilatación del puente sobre el ferrocarril (sobre Calle Benjamin Franklin",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-04",
-   "lat": 41.67283493889929,
-   "lon": -0.8596966767022661,
-   "precision": "aprox",
-   "nombre": "Calle Alcalde Francisco Caballero"
-  },
-  {
    "id": "zgz-31901",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -638,20 +472,6 @@
    "lon": -0.872502,
    "precision": "portal",
    "nombre": "Calle Santa Cecilia"
-  },
-  {
-   "id": "zgz-31919",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ARNAL CAVERO PEDRO, 30",
-   "via": "N.º 30 y n.º 32",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas.",
-   "inicio": "2026-12-04",
-   "fin": "2026-12-04",
-   "lat": 41.6563831,
-   "lon": -0.8645554,
-   "precision": "portal",
-   "nombre": "Calle de Pedro Arnal Cavero"
   },
   {
    "id": "zgz-31940",
@@ -694,35 +514,6 @@
    "lon": -0.872402,
    "precision": "portal",
    "nombre": "Calle Alcalá"
-  },
-  {
-   "id": "zgz-31723",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "MAYOR JSL, 7",
-   "via": "",
-   "detalle": "ara sustituir las farolas tanto de columna como de pared",
-   "inicio": "2026-11-23",
-   "fin": "2026-12-04",
-   "lat": 41.693483,
-   "lon": -0.900009,
-   "precision": "portal",
-   "barrio": "Juslibol",
-   "nombre": "Calle Mayor"
-  },
-  {
-   "id": "zgz-31657",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "COGULLADA CARRETERA, 11",
-   "via": "",
-   "detalle": "Para reparar las juntas de dilatación del puente sobre el ferrocarril (próximo al punto limpio de Cogullada)",
-   "inicio": "2026-11-16",
-   "fin": "2026-12-04",
-   "lat": 41.6726555,
-   "lon": -0.8584696,
-   "precision": "calle",
-   "nombre": "Carretera de Cogullada"
   },
   {
    "id": "zgz-31837",
@@ -960,20 +751,6 @@
    "nombre": "Calle de Enmedio"
   },
   {
-   "id": "zgz-31828",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "CASAS (DOCTOR), 5",
-   "via": "",
-   "detalle": "Para renovar la acometida y el sumidero a la altura del no 20",
-   "inicio": "2026-11-30",
-   "fin": "2026-12-04",
-   "lat": 41.643516,
-   "lon": -0.883471,
-   "precision": "portal",
-   "nombre": "Calle del Doctor Casas"
-  },
-  {
    "id": "zgz-31747",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -988,20 +765,6 @@
    "nombre": "Calle de Lastanosa"
   },
   {
-   "id": "zgz-31234",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "MALPICA II (CALLE D), 0",
-   "via": "",
-   "detalle": "Para la reparación de vertido entre las parcelas 76 (Chatarras Ostariz Frago) y 76A (Mármoles y granitos Marpa)",
-   "inicio": "2026-10-19",
-   "fin": "2026-12-04",
-   "lat": 41.65683284681271,
-   "lon": -0.7887810252750279,
-   "precision": "aprox",
-   "nombre": "Calle D (Malpica II)"
-  },
-  {
    "id": "zgz-31720",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -1014,20 +777,6 @@
    "lon": -0.8982894,
    "precision": "calle",
    "nombre": "Avenida de las Ranillas"
-  },
-  {
-   "id": "zgz-31734",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "PEINE DEL VIENTO , 0",
-   "via": "",
-   "detalle": "Para realizar un nuevo sumidero",
-   "inicio": "2026-11-23",
-   "fin": "2026-12-04",
-   "lat": 41.6291011,
-   "lon": -0.9567109,
-   "precision": "calle",
-   "nombre": "Calle del Peine del Viento"
   },
   {
    "id": "zgz-31621",
@@ -1106,34 +855,6 @@
    "nombre": "Calle de Balbino Orensanz"
   },
   {
-   "id": "zgz-31918",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "TIERMAS, 1",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas.",
-   "inicio": "2026-12-04",
-   "fin": "2026-12-04",
-   "lat": 41.650111,
-   "lon": -0.861357,
-   "precision": "portal",
-   "nombre": "Calle Tiermas"
-  },
-  {
-   "id": "zgz-31920",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "PANIZA, 1",
-   "via": "N.º 1 y n.º 3",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas.",
-   "inicio": "2026-12-04",
-   "fin": "2026-12-04",
-   "lat": 41.656425,
-   "lon": -0.864927,
-   "precision": "portal",
-   "nombre": "Calle de Paniza"
-  },
-  {
    "id": "zgz-31748",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -1176,20 +897,6 @@
    "nombre": "Avenida de Valencia"
   },
   {
-   "id": "zgz-31883",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "MUJERES R.GALLEGO ASC , 0",
-   "via": "",
-   "detalle": "Para realizar una canalización eléctrica",
-   "inicio": "2026-12-02",
-   "fin": "2026-12-04",
-   "lat": 41.66713041605076,
-   "lon": -0.8341533629598621,
-   "precision": "aprox",
-   "nombre": "Calle Mujeres R. Gallego Asc"
-  },
-  {
    "id": "dgt-30713611",
    "fuente": "DGT",
    "tipo": "Otros",
@@ -1201,20 +908,6 @@
    "fin": null,
    "lat": 41.665977,
    "lon": -0.93635833,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30720945",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-232",
-   "via": "pk 243.367 · sentido creciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-04",
-   "fin": null,
-   "lat": 41.66343,
-   "lon": -0.93084,
    "precision": "exacta"
   }
  ]

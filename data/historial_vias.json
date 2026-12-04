@@ -1,192 +1,5 @@
 {
  "a-2": {
-  "dgt-29681245": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29681245",
-   "inicio": "2026-11-03",
-   "tipo": "Corte",
-   "titulo": "A-2",
-   "via": "pk 324.6–325.0",
-   "visto": "2026-11-04"
-  },
-  "dgt-29681615": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29681615",
-   "inicio": "2026-11-03",
-   "tipo": "Corte",
-   "titulo": "A-2",
-   "via": "pk 325.0–326.2",
-   "visto": "2026-11-04"
-  },
-  "dgt-29681616": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29681616",
-   "inicio": "2026-11-03",
-   "tipo": "Corte",
-   "titulo": "A-2",
-   "via": "pk 325.0–326.2",
-   "visto": "2026-11-04"
-  },
-  "dgt-29684088": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29684088",
-   "inicio": "2026-11-03",
-   "tipo": "Corte",
-   "titulo": "A-2",
-   "via": "pk 319.0–321.8",
-   "visto": "2026-11-04"
-  },
-  "dgt-29684089": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29684089",
-   "inicio": "2026-11-03",
-   "tipo": "Corte",
-   "titulo": "A-2",
-   "via": "pk 319.0–321.8",
-   "visto": "2026-11-04"
-  },
-  "dgt-29687082": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29687082",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 322.0–322.6",
-   "visto": "2026-11-04"
-  },
-  "dgt-29687996": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29687996",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 319.48–320.19",
-   "visto": "2026-11-04"
-  },
-  "dgt-29690938": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29690938",
-   "inicio": "2026-11-04",
-   "tipo": "Corte",
-   "titulo": "A-2",
-   "via": "pk 314.568",
-   "visto": "2026-11-04"
-  },
-  "dgt-29691361": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29691361",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 328.485",
-   "visto": "2026-11-04"
-  },
-  "dgt-29698061": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29698061",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-C",
-   "via": "pk 325.736",
-   "visto": "2026-11-04"
-  },
-  "dgt-29700246": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29700246",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 323.555",
-   "visto": "2026-11-04"
-  },
-  "dgt-29705944": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29705944",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 323.486",
-   "visto": "2026-11-04"
-  },
-  "dgt-29710710": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29710710",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 310.237",
-   "visto": "2026-11-04"
-  },
-  "dgt-29712051": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29712051",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 320.594",
-   "visto": "2026-11-04"
-  },
-  "dgt-29713629": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29713629",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 321.113",
-   "visto": "2026-11-04"
-  },
-  "dgt-29713898": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29713898",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 318.502",
-   "visto": "2026-11-04"
-  },
-  "dgt-29717571": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29717571",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 311.293",
-   "visto": "2026-11-04"
-  },
   "dgt-29718202": {
    "detalle": "",
    "fin": null,
@@ -6754,21 +6567,10 @@
    "tipo": "Corte",
    "titulo": "ALVARADO PEDRO DE, 1",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   }
  },
  "ap-68": {
-  "dgt-29720607": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29720607",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "AP-68",
-   "via": "pk 290.971",
-   "visto": "2026-11-04"
-  },
   "dgt-29728000": {
    "detalle": "",
    "fin": null,
@@ -7125,7 +6927,7 @@
    "tipo": "Corte",
    "titulo": "VALENCIA AVENIDA DE, 9",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "zgz-29675": {
    "detalle": "Continuando con la renovación integral de la Avenida (fecha de finalización prevista enero de 2027).",
@@ -7136,7 +6938,7 @@
    "tipo": "Otros",
    "titulo": "VALENCIA AVENIDA DE, 41",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "zgz-31093": {
    "detalle": "Hasta el 31-12-2026. Continuando con las obras de la Avenida",
@@ -7147,7 +6949,7 @@
    "tipo": "Corte",
    "titulo": "VALENCIA AVENIDA DE, 9",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "zgz-31670": {
    "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
@@ -7217,7 +7019,7 @@
    "tipo": "Obras",
    "titulo": "BONET JUAN PABLO, 16",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   }
  },
  "caballero-fco-alcalde": {
@@ -7254,7 +7056,7 @@
    "tipo": "Obras",
    "titulo": "QUINTO AGUSTIN DE, 7",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   }
  },
  "calle-albardin": {
@@ -7293,7 +7095,7 @@
    "tipo": "Corte",
    "titulo": "BLANCO CORDERO (DR.), 11",
    "via": "Dr. Blanco Cordero se corta en el tramo comprendido entre el n.o 14 y la calle López Abadía",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "zgz-31003": {
    "detalle": "Continuando con la rehabilitación del grupo de viviendas Aloy Salas y para realizar una canalización eléctrica entre las calles López Abadía y Félix Rodriguez de la Fuente",
@@ -7304,7 +7106,7 @@
    "tipo": "Otros",
    "titulo": "BLANCO CORDERO (DR.), 11",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   }
  },
  "calle-doctor-iranzo": {
@@ -7317,7 +7119,7 @@
    "tipo": "Obras",
    "titulo": "IRANZO (DOCTOR), 43",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "zgz-31574": {
    "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
@@ -7365,7 +7167,7 @@
    "tipo": "Corte",
    "titulo": "CANCER JERONIMO, 8",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   }
  },
  "calle-jose-anselmo-clave": {
@@ -7378,7 +7180,7 @@
    "tipo": "Otros",
    "titulo": "CLAVE JOSE ANSELMO, 11",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "zgz-31425": {
    "detalle": "Hasta el 28-12-2026. Continuando con las obras del Proyecto de Urbanización G-19-1 (entorno antigua Estación del Portillo)",
@@ -7389,7 +7191,7 @@
    "tipo": "Corte",
    "titulo": "CLAVE JOSE ANSELMO, 5",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "zgz-31754": {
    "detalle": "Para conectar tuberías. UTE Portillo.",
@@ -7437,7 +7239,7 @@
    "tipo": "Otros",
    "titulo": "CADENA(MARQUES DE LA), 7",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   }
  },
  "calle-pedro-cerbuna": {
@@ -7450,7 +7252,7 @@
    "tipo": "Corte",
    "titulo": "CERBUNA PEDRO, 39",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "zgz-30876": {
    "detalle": "Hasta el 18-02-2027. Continuando con las obras para su renovación integral",
@@ -7461,7 +7263,7 @@
    "tipo": "Corte",
    "titulo": "CERBUNA PEDRO, 5",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "zgz-31536": {
    "detalle": "Continuando con las obras para su renovación integral",
@@ -7472,7 +7274,7 @@
    "tipo": "Corte",
    "titulo": "CERBUNA PEDRO, 5",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   }
  },
  "calle-sadaba": {
@@ -7498,7 +7300,7 @@
    "tipo": "Obras",
    "titulo": "CELORRIO SIXTO, 11",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "zgz-31475": {
    "detalle": "Continuando con las obras del proyecto de renovación del Parque Tío Jorge y como primera fase para renovar un ramal de saneamiento que cruza la vía",
@@ -7520,7 +7322,7 @@
    "tipo": "Corte",
    "titulo": "CELORRIO SIXTO, 11",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   }
  },
  "carretera-albardin": {
@@ -7546,7 +7348,7 @@
    "tipo": "Corte",
    "titulo": "COSO, 94",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "zgz-31401": {
    "detalle": "Para realizar una canalización eléctrica",
@@ -7558,17 +7360,6 @@
    "titulo": "COSO, 11",
    "via": "",
    "visto": "2026-11-06"
-  },
-  "zgz-31492": {
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
-   "fin": "2026-11-04",
-   "fuente": "Ayuntamiento",
-   "id": "zgz-31492",
-   "inicio": "2026-11-04",
-   "tipo": "Suministro",
-   "titulo": "COSO, 14",
-   "via": "Números pares, entre C/ Juan Porcell y C/ Rufas",
-   "visto": "2026-11-04"
   },
   "zgz-31727": {
    "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
@@ -7603,7 +7394,7 @@
    "tipo": "Otros",
    "titulo": "EMPRESARIUM PG.IND., 0",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   }
  },
  "enmedio-pnf": {
@@ -7616,7 +7407,7 @@
    "tipo": "Corte",
    "titulo": "ENMEDIO PÑF, 2",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "zgz-31855": {
    "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
@@ -7664,7 +7455,7 @@
    "tipo": "Corte",
    "titulo": "LASALA MANUEL, 2",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   }
  },
  "miral-domingo": {
@@ -7677,21 +7468,10 @@
    "tipo": "Corte",
    "titulo": "MIRAL DOMINGO, 1",
    "via": "",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   }
  },
  "paseo-de-la-independencia": {
-  "zgz-31473": {
-   "detalle": "Para la instalación de la iluminación navideña, del 2 de noviembre (a las 23:00 horas) al 4 de noviembre (a las 05:00 horas).",
-   "fin": "2026-11-04",
-   "fuente": "Ayuntamiento",
-   "id": "zgz-31473",
-   "inicio": "2026-11-02",
-   "tipo": "Corte",
-   "titulo": "INDEPENDENCIA PS, 6",
-   "via": "",
-   "visto": "2026-11-04"
-  },
   "zgz-31616": {
    "detalle": "Para la instalación de la iluminación navideña, del 11 al 13 de noviembre entre la 01:00 y las 05:00 horas se cortará la vía.",
    "fin": "2026-11-13",
@@ -7799,149 +7579,6 @@
   }
  },
  "z-40": {
-  "dgt-29686051": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29686051",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 20.18–20.5",
-   "visto": "2026-11-04"
-  },
-  "dgt-29686917": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29686917",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 20.18–20.5",
-   "visto": "2026-11-04"
-  },
-  "dgt-29687402": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29687402",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 14.75–15.2",
-   "visto": "2026-11-04"
-  },
-  "dgt-29689484": {
-   "detalle": "",
-   "fin": "2026-11-04",
-   "fuente": "DGT",
-   "id": "dgt-29689484",
-   "inicio": "2026-11-04",
-   "tipo": "Corte",
-   "titulo": "Z-40",
-   "via": "pk 15.0–18.0",
-   "visto": "2026-11-04"
-  },
-  "dgt-29690716": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29690716",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 14.75–15.2",
-   "visto": "2026-11-04"
-  },
-  "dgt-29694074": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29694074",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 15.779",
-   "visto": "2026-11-04"
-  },
-  "dgt-29700331": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29700331",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 23.78",
-   "visto": "2026-11-04"
-  },
-  "dgt-29705832": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29705832",
-   "inicio": "2026-11-04",
-   "tipo": "Corte",
-   "titulo": "Z-40",
-   "via": "pk 24.648",
-   "visto": "2026-11-04"
-  },
-  "dgt-29708213": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29708213",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 21.525",
-   "visto": "2026-11-04"
-  },
-  "dgt-29712143": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29712143",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 19.475–19.8",
-   "visto": "2026-11-04"
-  },
-  "dgt-29712314": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29712314",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 18.918",
-   "visto": "2026-11-04"
-  },
-  "dgt-29713464": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29713464",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 23.5–24.0",
-   "visto": "2026-11-04"
-  },
-  "dgt-29715502": {
-   "detalle": "",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-29715502",
-   "inicio": "2026-11-04",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 23.5–24.0",
-   "visto": "2026-11-04"
-  },
   "dgt-29715931": {
    "detalle": "",
    "fin": null,
