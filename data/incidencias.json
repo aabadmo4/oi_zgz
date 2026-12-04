@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-04T13:02+01:00",
+ "actualizado": "2026-12-04T14:03+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 69,
-   "ultima_ok": "2026-12-04T13:01+01:00"
+   "n": 74,
+   "ultima_ok": "2026-12-04T14:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 0,
-   "ultima_ok": "2026-12-04T13:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-12-04T14:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -442,6 +442,82 @@
    "nombre": "Calle de Jesús y María"
   },
   {
+   "id": "zgz-31936",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "ESCORIAZA Y FABRO M., 3",
+   "via": "",
+   "detalle": "Para ejecutar el cruce de calzada de una canalización eléctrica próximo al cruce con la calle San Pedro Arbues",
+   "inicio": "2026-12-09",
+   "fin": "2026-12-11",
+   "lat": 41.6494452,
+   "lon": -0.8944666,
+   "precision": "calle",
+   "trazado": [
+    [
+     [
+      41.649244,
+      -0.894433
+     ],
+     [
+      41.649262,
+      -0.894416
+     ],
+     [
+      41.649271,
+      -0.894409
+     ],
+     [
+      41.649282,
+      -0.894403
+     ],
+     [
+      41.649292,
+      -0.8944
+     ],
+     [
+      41.649302,
+      -0.894401
+     ],
+     [
+      41.649622,
+      -0.894548
+     ],
+     [
+      41.64963,
+      -0.894553
+     ],
+     [
+      41.649636,
+      -0.894557
+     ],
+     [
+      41.64964,
+      -0.894563
+     ],
+     [
+      41.649649,
+      -0.894565
+     ]
+    ]
+   ],
+   "nombre": "Calle de Manuel Escoriaza y Fabro"
+  },
+  {
+   "id": "zgz-31937",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "SAN ALBERTO MAGNO, 17",
+   "via": "",
+   "detalle": "Continuando con la canalización eléctrica por dicha calle",
+   "inicio": "2026-12-09",
+   "fin": "2026-12-11",
+   "lat": 41.650904,
+   "lon": -0.930188,
+   "precision": "portal",
+   "nombre": "Calle de San Alberto Magno"
+  },
+  {
    "id": "zgz-31780",
    "fuente": "Ayuntamiento",
    "tipo": "Obras",
@@ -508,6 +584,20 @@
    "nombre": "Calle de Manuel Lasala"
   },
   {
+   "id": "zgz-31939",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "BORAO JERONIMO, 4",
+   "via": "",
+   "detalle": "Para sustituir un aro y tapa de registro a la altura del n.o 4",
+   "inicio": "2026-12-11",
+   "fin": "2026-12-11",
+   "lat": 41.6548125,
+   "lon": -0.8944128,
+   "precision": "portal",
+   "nombre": "Calle Jerónimo Borao"
+  },
+  {
    "id": "zgz-31742",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -562,6 +652,20 @@
    "lon": -0.8645554,
    "precision": "portal",
    "nombre": "Calle de Pedro Arnal Cavero"
+  },
+  {
+   "id": "zgz-31940",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "VILLACAMPA PEDRO, 14",
+   "via": "",
+   "detalle": "Para renovar la conexión a pozo de registro de un sumidero",
+   "inicio": "2026-12-14",
+   "fin": "2026-12-18",
+   "lat": 41.660112,
+   "lon": -0.8743492,
+   "precision": "portal",
+   "nombre": "Calle Pedro Villacampa"
   },
   {
    "id": "zgz-31660",
@@ -713,6 +817,20 @@
     ]
    ],
    "nombre": "Calle de Luis Ram de Viú"
+  },
+  {
+   "id": "zgz-31938",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "BRAVO ORTEGA ANGELA , 15",
+   "via": "",
+   "detalle": "Para realizar la reposición de la señalización horizontal a la altura del n.o 15",
+   "inicio": "2026-12-10",
+   "fin": "2026-12-10",
+   "lat": 41.652756,
+   "lon": -0.922707,
+   "precision": "portal",
+   "nombre": "Calle Ángela Bravo Ortega"
   },
   {
    "id": "zgz-31451",
@@ -1070,6 +1188,48 @@
    "lon": -0.8341533629598621,
    "precision": "aprox",
    "nombre": "Calle Mujeres R. Gallego Asc"
+  },
+  {
+   "id": "dgt-30697960",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 322.0–322.6 · sentido decreciente · orientación oeste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-04",
+   "fin": null,
+   "lat": 41.67964,
+   "lon": -0.8836497,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30699043",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "A-68",
+   "via": "pk 232.0–233.25 · sentido creciente · orientación noroeste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-04",
+   "fin": null,
+   "lat": 41.625713,
+   "lon": -0.84891886,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30699203",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 27.021 · sentido creciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-04",
+   "fin": null,
+   "lat": 41.61023,
+   "lon": -0.920319,
+   "precision": "exacta"
   }
  ]
 }
