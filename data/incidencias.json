@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T06:01+01:00",
+ "actualizado": "2026-12-04T07:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 65,
-   "ultima_ok": "2026-12-04T06:01+01:00"
+   "ultima_ok": "2026-12-04T07:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 2,
-   "ultima_ok": "2026-12-04T06:01+01:00"
+   "n": 6,
+   "ultima_ok": "2026-12-04T07:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1014,6 +1014,20 @@
    "nombre": "Calle Mujeres R. Gallego Asc"
   },
   {
+   "id": "dgt-30581865",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "N-232",
+   "via": "pk 245.6–246.0 · sentido decreciente · orientación sureste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-01",
+   "fin": "2026-12-04",
+   "lat": 41.674202,
+   "lon": -0.9534562,
+   "precision": "exacta"
+  },
+  {
    "id": "dgt-30581866",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1028,17 +1042,59 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30581865",
+   "id": "dgt-30682160",
    "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "N-232",
-   "via": "pk 245.6–246.0 · sentido decreciente · orientación sureste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-04",
-   "lat": 41.674202,
-   "lon": -0.9534562,
+   "tipo": "Otros",
+   "titulo": "VS-A-2-D",
+   "via": "pk 317.799 · sentido creciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-04",
+   "fin": null,
+   "lat": 41.67373,
+   "lon": -0.930386,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30682181",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "VS-A-2-D",
+   "via": "pk 317.75 · sentido decreciente",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-04",
+   "fin": null,
+   "lat": 41.673275,
+   "lon": -0.9305997,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30682199",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-04",
+   "fin": null,
+   "lat": 41.624924,
+   "lon": -0.8490524,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30682224",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 14.75–15.2 · sentido decreciente · orientación noreste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-04",
+   "fin": null,
+   "lat": 41.665405,
+   "lon": -0.83814114,
    "precision": "exacta"
   }
  ]
