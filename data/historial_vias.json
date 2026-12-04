@@ -6511,6 +6511,17 @@
    "titulo": "A-2",
    "via": "pk 323.381 · sentido decreciente · orientación oeste",
    "visto": "2026-12-04"
+  },
+  "dgt-30681260": {
+   "detalle": "Accidente",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30681260",
+   "inicio": "2026-12-04",
+   "tipo": "Accidente",
+   "titulo": "A-2",
+   "via": "pk 302.73–302.74 · sentido creciente · orientación noreste",
+   "visto": "2026-12-04"
   }
  },
  "alvarado-pedro-de": {
