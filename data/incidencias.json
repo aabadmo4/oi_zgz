@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-04T12:01+01:00",
+ "actualizado": "2026-12-04T13:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 65,
-   "ultima_ok": "2026-12-04T12:01+01:00"
+   "n": 69,
+   "ultima_ok": "2026-12-04T13:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 3,
-   "ultima_ok": "2026-12-04T12:01+01:00"
+   "n": 0,
+   "ultima_ok": "2026-12-04T13:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -215,6 +215,20 @@
    "nombre": "Calle Salvador Minguijón"
   },
   {
+   "id": "zgz-31932",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "EMPRESARIUM PG.IND., 0",
+   "via": "",
+   "detalle": "Para realizar una cámara en la ya finalizada red de abastecimiento para el Centro de Datos de Amazon",
+   "inicio": "2026-08-22",
+   "fin": "2027-02-12",
+   "lat": 41.606547423133364,
+   "lon": -0.8251669111724907,
+   "precision": "aprox",
+   "nombre": "Calle Empresarium Pg.ind."
+  },
+  {
    "id": "zgz-31921",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
@@ -284,6 +298,21 @@
    "precision": "portal",
    "barrio": "Miralbueno",
    "nombre": "Calle de Vistabella"
+  },
+  {
+   "id": "zgz-31935",
+   "fuente": "Ayuntamiento",
+   "tipo": "Corte",
+   "titulo": "SAGRADA LA GRP, 13",
+   "via": "Entre los n.o 13 al 15",
+   "detalle": "Hasta el 09-12-2026. Para la reparación del firme",
+   "inicio": "2026-12-09",
+   "fin": "2026-12-09",
+   "lat": 41.6823922,
+   "lon": -1.0256933,
+   "precision": "portal",
+   "barrio": "Garrapinillos",
+   "nombre": "Calle La Sagrada"
   },
   {
    "id": "zgz-31591",
@@ -382,6 +411,35 @@
    "lon": -0.8671582,
    "precision": "portal",
    "nombre": "Calle de Vicente López Abadía"
+  },
+  {
+   "id": "zgz-31933",
+   "fuente": "Ayuntamiento",
+   "tipo": "Corte",
+   "titulo": "LASALA MANUEL, 2",
+   "via": "",
+   "detalle": "Hasta abril de 2027. Continuando con las obras del Río Huerva (Lote 1) y para sustituir el colector de saneamiento y reformar la calle",
+   "inicio": "2026-11-03",
+   "fin": "2027-04-30",
+   "lat": 41.640539,
+   "lon": -0.890504,
+   "precision": "portal",
+   "nombre": "Calle de Manuel Lasala"
+  },
+  {
+   "id": "zgz-31934",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "JESUS Y MARIA SGR, 1",
+   "via": "",
+   "detalle": "Para la reparación urgente de una avería en la red de agua potable",
+   "inicio": "2026-12-03",
+   "fin": "2026-12-11",
+   "lat": 41.6938126,
+   "lon": -0.8667867,
+   "precision": "portal",
+   "barrio": "San Gregorio",
+   "nombre": "Calle de Jesús y María"
   },
   {
    "id": "zgz-31780",
@@ -1012,48 +1070,6 @@
    "lon": -0.8341533629598621,
    "precision": "aprox",
    "nombre": "Calle Mujeres R. Gallego Asc"
-  },
-  {
-   "id": "dgt-30682997",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-23",
-   "via": "pk 269.0 · sentido decreciente · orientación oeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-04",
-   "fin": "2026-12-04",
-   "lat": 41.555668,
-   "lon": -0.98264647,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30682994",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-23",
-   "via": "pk 269.0 · sentido creciente · orientación este",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-04",
-   "fin": "2026-12-04",
-   "lat": 41.555477,
-   "lon": -0.98261076,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30693558",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-330",
-   "via": "pk 488.901 · sentido creciente · orientación norte",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-04",
-   "fin": null,
-   "lat": 41.600315,
-   "lon": -0.9366596,
-   "precision": "exacta"
   }
  ]
 }

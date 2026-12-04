@@ -7406,6 +7406,19 @@
    "visto": "2026-11-26"
   }
  },
+ "empresarium-pg-ind": {
+  "zgz-31932": {
+   "detalle": "Para realizar una cámara en la ya finalizada red de abastecimiento para el Centro de Datos de Amazon",
+   "fin": "2027-02-12",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-31932",
+   "inicio": "2026-08-22",
+   "tipo": "Otros",
+   "titulo": "EMPRESARIUM PG.IND., 0",
+   "via": "",
+   "visto": "2026-12-04"
+  }
+ },
  "enmedio-pnf": {
   "zgz-31144": {
    "detalle": "HASTA EL 18-12-2026. Para renovar el colector de saneamiento entre la Plaza de España y la Calle del Paso",
@@ -7441,6 +7454,30 @@
    "titulo": "GRAN VIA, 9",
    "via": "",
    "visto": "2026-11-23"
+  }
+ },
+ "lasala-manuel": {
+  "zgz-31905": {
+   "detalle": "Continuando con las obras del Río Huerva (Lote 1)",
+   "fin": "2026-12-04",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-31905",
+   "inicio": "2026-12-04",
+   "tipo": "Obras",
+   "titulo": "LASALA MANUEL, 6",
+   "via": "",
+   "visto": "2026-12-04"
+  },
+  "zgz-31933": {
+   "detalle": "Hasta abril de 2027. Continuando con las obras del Río Huerva (Lote 1) y para sustituir el colector de saneamiento y reformar la calle",
+   "fin": "2027-04-30",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-31933",
+   "inicio": "2026-11-03",
+   "tipo": "Corte",
+   "titulo": "LASALA MANUEL, 2",
+   "via": "",
+   "visto": "2026-12-04"
   }
  },
  "miral-domingo": {
