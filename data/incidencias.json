@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T14:03+01:00",
+ "actualizado": "2026-12-04T15:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 74,
-   "ultima_ok": "2026-12-04T14:01+01:00"
+   "ultima_ok": "2026-12-04T15:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 3,
-   "ultima_ok": "2026-12-04T14:01+01:00"
+   "n": 7,
+   "ultima_ok": "2026-12-04T15:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -840,7 +840,7 @@
    "via": "",
    "detalle": "Para la reconstrucción de orejetas en el paso de peatones a la altura del nº 46",
    "inicio": "2026-10-28",
-   "fin": "2026-12-04",
+   "fin": "2026-12-14",
    "lat": 41.624682,
    "lon": -0.8782324,
    "precision": "portal",
@@ -910,7 +910,7 @@
    "via": "",
    "detalle": "Para realizar una canalización eléctrica a la altura de la Calle Gran Turismo",
    "inicio": "2026-11-30",
-   "fin": "2026-12-04",
+   "fin": "2026-12-11",
    "lat": 41.6392439,
    "lon": -0.9524805,
    "precision": "calle",
@@ -1218,17 +1218,73 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30699203",
+   "id": "dgt-30700539",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 320.0–321.0 · sentido creciente · orientación este",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-04",
+   "fin": null,
+   "lat": 41.679913,
+   "lon": -0.89564735,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30700699",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 316.5–318.2 · sentido decreciente · orientación oeste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-04",
+   "fin": null,
+   "lat": 41.664104,
+   "lon": -0.9398144,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30701309",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 27.021 · sentido creciente · orientación oeste",
+   "titulo": "A-123",
+   "via": "pk 0.086 · sentido creciente · orientación noreste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-04",
    "fin": null,
-   "lat": 41.61023,
-   "lon": -0.920319,
+   "lat": 41.670406,
+   "lon": -0.838585,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30701722",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 27.034 · sentido creciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-04",
+   "fin": null,
+   "lat": 41.61025,
+   "lon": -0.92046154,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30701971",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "VS-A-2-D",
+   "via": "pk 325.371 · sentido creciente · orientación este",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-04",
+   "fin": null,
+   "lat": 41.67804,
+   "lon": -0.847427,
    "precision": "exacta"
   }
  ]
