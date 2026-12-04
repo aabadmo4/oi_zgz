@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T10:01+01:00",
+ "actualizado": "2026-12-04T10:10+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 65,
-   "ultima_ok": "2026-12-04T10:01+01:00"
+   "ultima_ok": "2026-12-04T10:10+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 0,
-   "ultima_ok": "2026-12-04T10:01+01:00"
+   "n": 2,
+   "ultima_ok": "2026-12-04T10:10+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1012,6 +1012,34 @@
    "lon": -0.8341533629598621,
    "precision": "aprox",
    "nombre": "Calle Mujeres R. Gallego Asc"
+  },
+  {
+   "id": "dgt-30682994",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-23",
+   "via": "pk 269.0 · sentido creciente · orientación este",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-04",
+   "fin": "2026-12-04",
+   "lat": 41.555477,
+   "lon": -0.98261076,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30682997",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-23",
+   "via": "pk 269.0 · sentido decreciente · orientación oeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-04",
+   "fin": "2026-12-04",
+   "lat": 41.555668,
+   "lon": -0.98264647,
+   "precision": "exacta"
   }
  ]
 }
