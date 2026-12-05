@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T18:01+01:00",
+ "actualizado": "2026-12-05T19:00+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 55,
-   "ultima_ok": "2026-12-05T18:01+01:00"
+   "ultima_ok": "2026-12-05T19:00+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 7,
-   "ultima_ok": "2026-12-05T18:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-05T19:00+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -897,25 +897,11 @@
    "nombre": "Avenida de Valencia"
   },
   {
-   "id": "dgt-30743477",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 315.579 · sentido creciente · orientación noreste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-05",
-   "fin": null,
-   "lat": 41.659542,
-   "lon": -0.949145,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30743662",
    "fuente": "DGT",
    "tipo": "Retención",
    "titulo": "Z-40",
-   "via": "pk 23.0–24.0 · sentido decreciente · orientación este",
+   "via": "pk 23.0–24.5 · sentido decreciente · orientación este",
    "detalle": "Tráfico lento",
    "causa": "Tráfico lento",
    "inicio": "2026-12-05",
@@ -925,73 +911,45 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30745217",
+   "id": "dgt-30746975",
    "fuente": "DGT",
    "tipo": "Otros",
    "titulo": "ZP-2101",
-   "via": "pk 0.109 · sentido decreciente · orientación noroeste",
+   "via": "pk 0.059 · sentido decreciente · orientación noroeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-05",
    "fin": null,
-   "lat": 41.664192,
-   "lon": -0.836815,
+   "lat": 41.664536,
+   "lon": -0.83696,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30745294",
+   "id": "dgt-30747300",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 297.585 · sentido creciente · orientación norte",
+   "titulo": "A-2",
+   "via": "pk 324.25–324.3 · sentido decreciente · orientación oeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-05",
    "fin": null,
-   "lat": 41.72785,
-   "lon": -0.84578,
+   "lat": 41.6792,
+   "lon": -0.8566005,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30745345",
+   "id": "dgt-30747903",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 14.459 · sentido decreciente · orientación norte",
+   "titulo": "N-330",
+   "via": "pk 483.867 · sentido decreciente · orientación sur",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-05",
    "fin": null,
-   "lat": 41.66796,
-   "lon": -0.8365,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30745652",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "AP-68",
-   "via": "pk 288.732 · sentido creciente · orientación sureste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-05",
-   "fin": null,
-   "lat": 41.70639,
-   "lon": -0.98108,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30745662",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "AP-68",
-   "via": "pk 289.643 · sentido creciente · orientación sureste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-05",
-   "fin": null,
-   "lat": 41.69911,
-   "lon": -0.97638,
+   "lat": 41.56279,
+   "lon": -0.96857,
    "precision": "exacta"
   }
  ]
