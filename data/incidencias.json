@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-05T23:01+01:00",
+ "actualizado": "2026-12-06T00:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 55,
-   "ultima_ok": "2026-12-05T23:01+01:00"
+   "n": 54,
+   "ultima_ok": "2026-12-06T00:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 0,
-   "ultima_ok": "2026-12-05T23:01+01:00"
+   "ultima_ok": "2026-12-06T00:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -114,20 +114,6 @@
    "lon": -0.8970815,
    "precision": "portal",
    "nombre": "Avenida de Valencia"
-  },
-  {
-   "id": "zgz-29691",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "CADENA(MARQUES DE LA), 7",
-   "via": "",
-   "detalle": "Para la instalación de placas fotovoltaicas (Planta solar lote 2) en el estacionamiento situado entre los números 66 y 68.",
-   "inicio": "2026-06-15",
-   "fin": "2026-12-05",
-   "lat": 41.660856970744895,
-   "lon": -0.8603194362593231,
-   "precision": "aprox",
-   "nombre": "Calle Marqués de la Cadena"
   },
   {
    "id": "zgz-29394",
