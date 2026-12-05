@@ -6977,6 +6977,28 @@
    "titulo": "AP-68",
    "via": "pk 289.188 · sentido creciente · orientación sureste",
    "visto": "2026-12-05"
+  },
+  "dgt-30745652": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30745652",
+   "inicio": "2026-12-05",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 288.732 · sentido creciente · orientación sureste",
+   "visto": "2026-12-05"
+  },
+  "dgt-30745662": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30745662",
+   "inicio": "2026-12-05",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 289.643 · sentido creciente · orientación sureste",
+   "visto": "2026-12-05"
   }
  },
  "avenida-de-madrid": {
@@ -11757,6 +11779,17 @@
    "tipo": "Retención",
    "titulo": "Z-40",
    "via": "pk 23.0–24.0 · sentido decreciente · orientación este",
+   "visto": "2026-12-05"
+  },
+  "dgt-30745345": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30745345",
+   "inicio": "2026-12-05",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 14.459 · sentido decreciente · orientación norte",
    "visto": "2026-12-05"
   }
  }
