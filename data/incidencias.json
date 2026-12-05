@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T04:01+01:00",
+ "actualizado": "2026-12-05T05:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 55,
-   "ultima_ok": "2026-12-05T04:01+01:00"
+   "ultima_ok": "2026-12-05T05:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 1,
-   "ultima_ok": "2026-12-05T04:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-12-05T05:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -908,6 +908,34 @@
    "fin": null,
    "lat": 41.665977,
    "lon": -0.93635833,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30723989",
+   "fuente": "DGT",
+   "tipo": "Accidente",
+   "titulo": "A-68",
+   "via": "pk 232.9–233.1 · sentido decreciente · orientación sureste",
+   "detalle": "Accidente",
+   "causa": "Accidente",
+   "inicio": "2026-12-05",
+   "fin": null,
+   "lat": 41.623413,
+   "lon": -0.8462257,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30723994",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-232",
+   "via": "pk 243.366 · sentido creciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-05",
+   "fin": null,
+   "lat": 41.66349,
+   "lon": -0.9308,
    "precision": "exacta"
   }
  ]
