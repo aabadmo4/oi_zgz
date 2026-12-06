@@ -40,8 +40,8 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: pip
@@ -93,26 +93,28 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy_reintento.outputs.page_url || steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main   # incluye el commit de datos que acaba de hacer el job anterior
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: Preparar sitio y generar páginas de vías, sitemap y robots
         run: scripts/construir_sitio.sh _site
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+          # Desde la v4 se excluyen los archivos ocultos; se incluyen para publicar lo mismo que antes (.nojekyll)
+          include-hidden-files: true
       # deploy-pages consulta la lista de artefactos justo después de subirlo y, a veces, la API de GitHub
       # aún no lo muestra («Found 0 artifact(s)»). Pasa con el artefacto ya subido y es transitorio:
       # se espera un poco y se reintenta una vez. Si el segundo intento también falla, el job falla.
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
         continue-on-error: true
       - name: Esperar antes de reintentar el despliegue
         if: steps.deploy.outcome == 'failure'
         run: sleep 30
       - id: deploy_reintento
         if: steps.deploy.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
