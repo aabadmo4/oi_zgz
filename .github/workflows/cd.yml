@@ -101,7 +101,7 @@ jobs:
           python-version: '3.11'
       - name: Preparar sitio y generar páginas de vías, sitemap y robots
         run: scripts/construir_sitio.sh _site
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       # deploy-pages consulta la lista de artefactos justo después de subirlo y, a veces, la API de GitHub
