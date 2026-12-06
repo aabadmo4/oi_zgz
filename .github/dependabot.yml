@@ -10,6 +10,10 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    ignore:
+      # pyproj 3.8 exige Python 3.12 y los workflows usan 3.11. Quitar al subir la versión de Python.
+      - dependency-name: pyproj
+        versions: [">=3.8"]
     commit-message:
       prefix: chore
       include: scope
