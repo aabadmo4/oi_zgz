@@ -2,6 +2,6 @@
 # Versiones fijadas para que CI y CD sean reproducibles; Dependabot propone las actualizaciones.
 requests==2.34.2
 lxml==6.2.1
-pyproj==3.7.2  # última versión compatible con Python 3.11 (la que usan los workflows)
+pyproj==3.8.0  # última versión compatible con Python 3.11 (la que usan los workflows)
 # Opcional: solo se usa si hay GEMINI_API_KEY
 google-genai==3.7.0
