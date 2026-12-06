@@ -1,0 +1,7 @@
+# Dependencias de scripts/actualizar_datos.py (generar_paginas.py solo usa la librería estándar).
+# Versiones fijadas para que CI y CD sean reproducibles; Dependabot propone las actualizaciones.
+requests==2.34.2
+lxml==6.2.1
+pyproj==3.8.0
+# Opcional: solo se usa si hay GEMINI_API_KEY
+google-genai==3.7.0
