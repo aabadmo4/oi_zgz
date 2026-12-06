@@ -133,7 +133,7 @@ Hay tres workflows, identificados en la pestaña *Actions*:
 
 | Workflow | Archivo | Cuándo se ejecuta | Qué hace |
 |---|---|---|---|
-| **CI** | `.github/workflows/ci.yml` | En *pull requests*, en *push* a ramas distintas de `main`, y cuando lo llama CD | Comprueba la sintaxis de los scripts, que los JSON de `config/` y `data/` sean válidos, ejecuta los tests y comprueba que el sitio se genera. |
+| **CI** | `.github/workflows/ci.yml` | En *pull requests*, en *push* a ramas distintas de `main`, y cuando lo llama CD | Pasa ruff (lint y formato), comprueba la sintaxis de los scripts, que los JSON de `config/` y `data/` sean válidos, ejecuta los tests y comprueba que el sitio se genera. |
 | **CI - Git Governance** | `.github/workflows/ci-git-governance.yml` | En cada *push* a `main`, `master` o `develop` | Llama al workflow reutilizable `TechECS/org-ci-workflows` (`conventional-commits-enforcement.yml`) para comprobar que los commits sigan [Conventional Commits](https://www.conventionalcommits.org/es/). |
 | **CD** | `.github/workflows/cd.yml` | *Push* a `main`, **cron externo cada hora** (`workflow_dispatch` con `origen=cron-externo`), `cron` de GitHub (minuto 17 UTC, solo de respaldo) y ejecución manual (`workflow_dispatch`) | Ver abajo. |
 
@@ -188,7 +188,10 @@ El `cron` de GitHub Actions (`schedule: '17 * * * *'`) no funciona de forma fiab
 │   └── nombres_visibles.json      # Correcciones solo del nombre mostrado en el mapa (no cambia URLs)
 ├── scripts/
 │   ├── actualizar_datos.py        # Descarga, clasifica, geolocaliza y escribe el JSON
-│   └── generar_paginas.py         # Páginas por vía, cortes de agua, datos.html, sitemap, robots.txt y llms.txt
+│   ├── generar_paginas.py         # Páginas por vía, cortes de agua, datos.html, sitemap, robots.txt y llms.txt
+│   ├── licencia.py                # Licencia y atribución de los datos (común a los dos scripts)
+│   ├── construir_sitio.sh         # Construye _site igual que CI y CD (copia estáticos + generar_paginas.py)
+│   └── plantillas/                # CSS, Analytics y script del mapa de cortes de agua que inserta generar_paginas.py
 ├── tests/
 │   ├── test_geocodificacion.py    # Geolocalización de direcciones y barrios rurales
 │   ├── test_clasificacion.py      # Tipos: Corte, Suministro, Obras, Accidente...
@@ -196,19 +199,26 @@ El `cron` de GitHub Actions (`schedule: '17 * * * *'`) no funciona de forma fiab
 │   ├── test_texto.py              # limpiar_texto, fechas, caja de Zaragoza, norm_local, UTM
 │   ├── test_nombres.py            # Nombre legible de la calle: reglas, OSM y prioridades
 │   ├── test_datos.py              # Contrato de data/incidencias.json (cabecera, licencia, campos) y tipos de la web
-│   └── test_paginas.py            # generar_paginas.py: estados, robots.txt, llms.txt, datos.html, licencia
+│   ├── test_paginas.py            # generar_paginas.py: estados, robots.txt, llms.txt, datos.html, licencia
+│   ├── test_utilidades.py         # Lectura/escritura de JSON, rutas, plantillas, sitemap y portada
+│   └── fixtures/                  # Datos fijos para tests que no deben depender de los datos del día
 ├── data/
 │   ├── incidencias.json           # Salida que consume la web (generada)
 │   ├── geocache_v2.json           # Caché de geolocalización (generada)
 │   ├── vias_conocidas.json        # Vías con obras de larga duración (generada)
 │   └── historial_vias.json        # Incidencias finalizadas por vía (generada)
-└── .github/workflows/
-    ├── ci.yml                     # CI: validación de código y datos
-    ├── ci-git-governance.yml      # CI: formato de los commits
-    └── cd.yml                     # CD: datos, CI previo y despliegue en Pages (lo lanza el cron externo cada hora)
+├── requirements.txt               # Dependencias de los scripts (versiones fijadas)
+├── requirements-dev.txt           # requirements.txt + ruff (lint y formato)
+├── pyproject.toml                 # Configuración de ruff
+└── .github/
+    ├── dependabot.yml             # Actualizaciones mensuales de Actions y pip
+    └── workflows/
+        ├── ci.yml                 # CI: validación de código y datos
+        ├── ci-git-governance.yml  # CI: formato de los commits
+        └── cd.yml                 # CD: datos, CI previo y despliegue en Pages (lo lanza el cron externo cada hora)
 ```
 
-> El job de despliegue solo publica `*.html`, `*.jpg`, `*.png`, `*.ico`, `CNAME`, `ads.txt`, `robots.txt`, `sitemap.xml` y `data/`. `llms.txt`, `datos.html`, `cortes-de-agua-zaragoza.html` y `vias/` no están en el repositorio: los crea `generar_paginas.py` al desplegar. Si añades un archivo de otro tipo a la web (CSS, JS externo…), inclúyelo en el paso «Preparar sitio» de `cd.yml` y de `ci.yml`. El archivo `.nojekyll` se crea al desplegar.
+> El job de despliegue solo publica `*.html`, `*.jpg`, `*.png`, `*.ico`, `CNAME`, `ads.txt`, `robots.txt`, `sitemap.xml` y `data/`. `llms.txt`, `datos.html`, `cortes-de-agua-zaragoza.html` y `vias/` no están en el repositorio: los crea `generar_paginas.py` al desplegar. Si añades un archivo de otro tipo a la web (CSS, JS externo…), inclúyelo en `scripts/construir_sitio.sh`, que usan CI y CD. El archivo `.nojekyll` se crea al desplegar.
 
 ## Páginas de vías
 
@@ -277,7 +287,7 @@ Abre http://localhost:8000. No sirve abrir `index.html` con doble clic: la pági
 **Regenerar los datos** (Python 3.11):
 
 ```bash
-pip install requests lxml pyproj google-genai
+pip install -r requirements.txt
 # Opcional: solo se usa para direcciones que Nominatim no localiza
 export GEMINI_API_KEY="tu_clave"
 python scripts/actualizar_datos.py
@@ -291,12 +301,18 @@ Si no se obtiene ninguna incidencia con coordenadas, el script termina con códi
 python -m unittest discover -s tests -v
 ```
 
+**Lint y formato** (los comprueba CI con [ruff](https://docs.astral.sh/ruff/); configuración en `pyproject.toml`):
+
+```bash
+pip install -r requirements-dev.txt
+ruff check .              # añade --fix para corregir lo automático
+ruff format scripts tests
+```
+
 **Sitio completo** (igual que hace el workflow CD al desplegar: copia los archivos estáticos y genera las páginas de vías, los cortes de agua, `datos.html`, `sitemap.xml`, `robots.txt` y `llms.txt`, además de rellenar los bloques de la portada). La carpeta de salida es `_site` por defecto:
 
 ```bash
-mkdir _site
-cp -r *.html *.jpg *.png *.ico CNAME ads.txt robots.txt sitemap.xml data _site/
-python scripts/generar_paginas.py _site
+scripts/construir_sitio.sh _site
 ```
 
 Ojo: `generar_paginas.py` también actualiza `data/vias_conocidas.json` y `data/historial_vias.json` en tu copia local; no los subas a mano en una PR.
@@ -320,7 +336,7 @@ Toda ayuda es bienvenida. Algunas ideas basadas en el estado actual del código:
 1. Abre un *issue* para comentar la idea o el error, sobre todo si el cambio es grande.
 2. Haz un *fork* y crea una rama descriptiva: `git checkout -b fix/normalizar-calles`.
 3. Cambios pequeños y centrados en una sola cosa.
-4. Prueba en local (web y, si tocas el script, la generación de datos y los tests). El workflow **CI** ejecuta las mismas comprobaciones en la PR.
+4. Prueba en local (web y, si tocas el script, la generación de datos, los tests y `ruff`). El workflow **CI** ejecuta las mismas comprobaciones en la PR.
 5. Escribe los commits con [Conventional Commits](https://www.conventionalcommits.org/es/): `feat: …`, `fix: …`, `docs: …`, `chore: …`.
 6. Abre una *pull request* explicando qué cambia y por qué. Si afecta a la interfaz, adjunta una captura.
 
