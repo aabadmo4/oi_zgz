@@ -6412,6 +6412,28 @@
    "titulo": "A-2",
    "via": "pk 326.406 · sentido decreciente · orientación oeste",
    "visto": "2026-12-06"
+  },
+  "dgt-30770884": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30770884",
+   "inicio": "2026-12-06",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 319.865 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-06"
+  },
+  "dgt-30770894": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30770894",
+   "inicio": "2026-12-06",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 319.058 · sentido decreciente · orientación suroeste",
+   "visto": "2026-12-06"
   }
  },
  "alvarado-pedro-de": {
@@ -6779,6 +6801,17 @@
    "titulo": "AP-68",
    "via": "pk 289.643 · sentido creciente · orientación sureste",
    "visto": "2026-12-05"
+  },
+  "dgt-30770874": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30770874",
+   "inicio": "2026-12-06",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 286.215 · sentido creciente · orientación este",
+   "visto": "2026-12-06"
   }
  },
  "avenida-de-madrid": {
