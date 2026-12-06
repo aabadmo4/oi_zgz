@@ -1,5 +1,7 @@
 """Utilidades de generar_paginas.py (sin red ni dependencias externas)."""
 
+import json
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -9,9 +11,11 @@ import generar_paginas as g
 
 
 def _cargar_datos():
-    import json
-
     return json.loads((Path(__file__).resolve().parent.parent / "data/incidencias.json").read_text(encoding="utf-8"))
+
+
+def _cargar_fixture(nombre):
+    return json.loads((Path(__file__).resolve().parent / "fixtures" / nombre).read_text(encoding="utf-8"))
 
 
 class TestPaginas(unittest.TestCase):
@@ -36,7 +40,8 @@ class TestPaginas(unittest.TestCase):
         self.assertTrue(all(g.es_agua(i) for i in suministros))
 
     def test_pagina_cortes_agua_tiene_buscador_y_popup_compacto(self):
-        d = _cargar_datos()
+        # Datos fijos: los reales cambian cada hora y a menudo no traen cortes de agua
+        d = _cargar_fixture("cortes_agua.json")
         html = g.pagina_cortes_agua(d["incidencias"], "https://ejemplo.es", d["actualizado"], "2026-11-23")
         self.assertIn('role="search"', html)
         self.assertIn('<label class="lbl" for="q">', html)
@@ -165,11 +170,8 @@ class TestPaginas(unittest.TestCase):
         self.assertIn("67", t)
 
     def test_pagina_datos(self):
-        import json as _json
-        import re as _re
-
         h = g.pagina_datos("https://ejemplo.es", "2026-11-09T02:01+01:00", 67)
-        ld = _json.loads(_re.search(r'<script type="application/ld\+json">(.*?)</script>', h, _re.S).group(1))
+        ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', h, re.S).group(1))
         ds = next(x for x in ld["@graph"] if x["@type"] == "Dataset")
         self.assertEqual(ds["distribution"][0]["contentUrl"], "https://ejemplo.es/data/incidencias.json")
         self.assertEqual(ds["license"], g.LICENCIA_URL)

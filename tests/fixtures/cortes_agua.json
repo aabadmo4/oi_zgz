@@ -1,0 +1,10 @@
+{
+ "actualizado": "2026-11-23T10:01+01:00",
+ "incidencias": [
+  {"id": "zgz-1", "fuente": "Ayuntamiento", "tipo": "Suministro", "titulo": "MINGUIJON SALVADOR, 49", "via": "N.º 49 y n.º 51", "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas.", "inicio": "2026-11-23", "fin": "2026-11-23", "lat": 41.650305, "lon": -0.861251, "precision": "portal", "nombre": "Calle Salvador Minguijón"},
+  {"id": "zgz-2", "fuente": "Ayuntamiento", "tipo": "Suministro", "titulo": "CADRETE JARDINES DE, 0", "via": "", "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas.", "inicio": "2026-11-24", "fin": "2026-11-24", "lat": 41.6572371, "lon": -0.8634122, "precision": "aprox", "nombre": "Jardines de Cadrete"},
+  {"id": "zgz-3", "fuente": "Ayuntamiento", "tipo": "Suministro", "titulo": "LA PAZ, 19", "via": "", "detalle": "Para reparar toma </script><b>x</b>", "inicio": "2026-11-25", "fin": "2026-11-25", "lat": 41.6435, "lon": -0.8862, "precision": "portal", "nombre": "Calle la Paz"},
+  {"id": "zgz-4", "fuente": "Ayuntamiento", "tipo": "Suministro", "titulo": "COSO, 10", "via": "", "detalle": "Corte de luz programado", "inicio": "2026-11-23", "fin": "2026-11-23", "lat": 41.652, "lon": -0.879, "precision": "portal", "nombre": "Calle del Coso"},
+  {"id": "zgz-5", "fuente": "Ayuntamiento", "tipo": "Obras", "titulo": "COSO, 94", "via": "", "detalle": "Reforma integral", "inicio": "2026-05-25", "fin": "2027-02-26", "lat": 41.652, "lon": -0.879, "precision": "calle", "nombre": "Calle del Coso"}
+ ]
+}

@@ -20,7 +20,10 @@ def rec(causa, gestion=None, xsi="sit:RoadOrCarriagewayOrLaneManagement"):
     )
     x = f'<sit:situationRecord {NS} xsi:type="{xsi}" id="1"><sit:cause><sit:causeType>{causa}</sit:causeType></sit:cause>{g}</sit:situationRecord>'
     r = etree.fromstring(x)
-    xp = lambda rec_, q: [t.strip() for t in rec_.xpath(q) if t.strip()]
+
+    def xp(rec_, q):
+        return [t.strip() for t in rec_.xpath(q) if t.strip()]
+
     crudo = (r.get(a.XSI) or "") + " " + " ".join(xp(r, ".//text()"))
     return a.tipo_dgt(r, xp, crudo)
 
