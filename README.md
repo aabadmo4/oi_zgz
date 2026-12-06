@@ -12,7 +12,7 @@ Mapa y listado de **obras, cortes de tráfico, accidentes y retenciones en Zarag
 
 ## Cómo funciona
 
-El sitio es una **página estática** (`index.html`) que lee `data/incidencias.json`. Ese archivo lo genera un script de Python que se ejecuta **cada hora** con GitHub Actions (lanzado por un [cron externo](#ejecución-horaria-cron-externo), porque el `cron` de GitHub no es fiable) y el resultado se publica en GitHub Pages. Otro script genera las páginas estáticas por vía (obras de larga duración y vías principales), la página de [cortes de agua](https://obraseincidenciaszaragoza.es/cortes-de-agua-zaragoza.html), la página de [datos abiertos](https://obraseincidenciaszaragoza.es/datos.html), el sitemap, el `robots.txt` y el `llms.txt`.
+El sitio es una **página estática** (`web/index.html`) que lee `data/incidencias.json`. Ese archivo lo genera un script de Python que se ejecuta **cada hora** con GitHub Actions (lanzado por un [cron externo](#ejecución-horaria-cron-externo), porque el `cron` de GitHub no es fiable) y el resultado se publica en GitHub Pages. Otro script genera las páginas estáticas por vía (obras de larga duración y vías principales), la página de [cortes de agua](https://obraseincidenciaszaragoza.es/cortes-de-agua-zaragoza.html), la página de [datos abiertos](https://obraseincidenciaszaragoza.es/datos.html), el sitemap, el `robots.txt` y el `llms.txt`.
 
 ```
 cron externo (cada hora) ─> GitHub Actions (CD, workflow_dispatch)
@@ -26,7 +26,7 @@ DGT NAP (DATEX II) ──┘         │                                        
 
 ### Iconos del mapa y del listado
 
-La misma tabla se muestra en la web con el botón ℹ️ del mapa. Cada incidencia se dibuja como un círculo de color con un icono. El icono y el color salen de `TIPOS` (en `index.html` y en `scripts/generar_paginas.py`, que deben coincidir: lo comprueba `tests/test_datos.py`).
+La misma tabla se muestra en la web con el botón ℹ️ del mapa. Cada incidencia se dibuja como un círculo de color con un icono. El icono y el color salen de `TIPOS` (en `web/index.html` y en `scripts/generar_paginas.py`, que deben coincidir: lo comprueba `tests/test_datos.py`).
 
 | Icono | Tipo | Color | Cuándo se usa |
 |---|---|---|---|
@@ -38,7 +38,7 @@ La misma tabla se muestra en la web con el botón ℹ️ del mapa. Cada incidenc
 | ⚠️ | `Otros` | `#c9ced3` | Cualquier otra incidencia |
 | 🚗 | `Otros` (`causa` = `Vehículo detenido`) | `#c9ced3` | Aviso de la DGT de vehículo detenido |
 
-- **Vehículo detenido (🚗):** no es un tipo nuevo. Sigue siendo `Otros` (mismo color y mismo filtro), pero se detecta por el campo `causa` y se dibuja con un coche en el mapa, el listado, la ficha, el texto de compartir y las páginas de vías (`visual()` en `generar_paginas.py`; `visual(i)` en `index.html`).
+- **Vehículo detenido (🚗):** no es un tipo nuevo. Sigue siendo `Otros` (mismo color y mismo filtro), pero se detecta por el campo `causa` y se dibuja con un coche en el mapa, el listado, la ficha, el texto de compartir y las páginas de vías (`visual()` en `generar_paginas.py`; `visual(i)` en `web/index.html`).
 - **Cambio de icono en `Retención`:** antes usaba 🚗; ahora usa 🚦 para no confundirla con el vehículo detenido. Cambia también en el chip del filtro y en el texto de compartir.
 - **Incidencia que aún no ha empezado** (`Próxima`, con `inicio` posterior a hoy): el icono se muestra con menos intensidad, desaturado y algo transparente (clases `.pin.fut` en el mapa y `.ico.fut` en el listado: `grayscale(.65) brightness(1.08)` y `opacity:.8`), y su marcador queda por debajo del resto. Al llegar la fecha de inicio recupera el color normal.
 - **Borde discontinuo:** la incidencia afecta a toda la calle o su ubicación es orientativa (`precision` = `calle` o `aprox`).
@@ -47,12 +47,12 @@ La misma tabla se muestra en la web con el botón ℹ️ del mapa. Cada incidenc
 
 - **Mapa** (Leaflet + OpenStreetMap) con un marcador por incidencia, con icono y color según el tipo. Un marcador con borde discontinuo indica que afecta a toda la calle o que su ubicación es orientativa.
 - **Listado** de incidencias con filtro por tipo, por estado y por fuente, buscador por calle o motivo (sin distinguir acentos) y la opción «Solo lo que se ve en el mapa».
-- **Filtro por estado:** botón 🕒 arriba a la derecha del mapa que despliega `En curso` (ya ha empezado y no ha terminado, incluidas las que no tienen fecha de fin), `Próximas` (`inicio` posterior a hoy) y `Terminan pronto` (`fin` dentro de los próximos 7 días, hoy incluido; constante `PRONTO_DIAS` en `index.html`), con recuento. Elegir uno cierra el panel (también con Escape o tocando fuera); pulsar otra vez el activo lo quita. Con un filtro activo el botón se resalta con un punto rojo y el recuento del listado muestra un botón para quitarlo (`12 de 79 incidencias · Próximas ✕`). `Terminan pronto` es un subconjunto de `En curso`, así que los chips no suman el total. Las finalizadas solo aparecen cuando no hay ningún estado seleccionado. Se combina con el resto de filtros y se calcula en el navegador con `estado()`, igual que la ficha. Ideas pendientes y el resto de controles previstos para esa esquina: [`TODO.md`](TODO.md).
+- **Filtro por estado:** botón 🕒 arriba a la derecha del mapa que despliega `En curso` (ya ha empezado y no ha terminado, incluidas las que no tienen fecha de fin), `Próximas` (`inicio` posterior a hoy) y `Terminan pronto` (`fin` dentro de los próximos 7 días, hoy incluido; constante `PRONTO_DIAS` en `web/index.html`), con recuento. Elegir uno cierra el panel (también con Escape o tocando fuera); pulsar otra vez el activo lo quita. Con un filtro activo el botón se resalta con un punto rojo y el recuento del listado muestra un botón para quitarlo (`12 de 79 incidencias · Próximas ✕`). `Terminan pronto` es un subconjunto de `En curso`, así que los chips no suman el total. Las finalizadas solo aparecen cuando no hay ningún estado seleccionado. Se combina con el resto de filtros y se calcula en el navegador con `estado()`, igual que la ficha. Ideas pendientes y el resto de controles previstos para esa esquina: [`docs/TODO.md`](docs/TODO.md).
 - **Leyenda de iconos:** botón ℹ️ bajo el reloj, en la misma columna de controles del mapa. Abre un panel con los iconos y colores de cada tipo, 🚗 para vehículo detenido, el aspecto atenuado de lo que aún no ha empezado y el borde discontinuo de las ubicaciones orientativas. Se genera a partir de `TIPOS`, así que un tipo nuevo aparece solo; «Vehículo detenido» es un caso aparte (`VEHICULO_DETENIDO`). Solo se abre un panel a la vez, y se cierra con Escape o al tocar fuera.
 - **Cerca de mí:** botón 📍 en la columna de controles del mapa. Al elegir un radio (`Hasta 500 m`, `Hasta 1 km` o `Hasta 2 km`) el navegador pide la ubicación del dispositivo; con ella se filtran las incidencias a ese radio (distancia en línea recta al punto marcado, `distM()`), se ordena el listado de más cerca a más lejos y se muestra «a unos 350 m» en el listado y en la ficha. La distancia se redondea a decenas (y a décimas de km desde 1 km) porque muchas ubicaciones son orientativas. En el mapa se dibuja el punto y el radio. Con el filtro activo el botón se resalta y el recuento muestra «Menos de 1 km ✕» para quitarlo. Se combina con el resto de filtros. **La posición no se envía ni se guarda**: solo vive en memoria mientras el filtro está activo y se vuelve a pedir la próxima vez. Si se deniega el permiso o falla, el panel muestra «No se pudo obtener tu ubicación.»
 - **Ficha** de cada incidencia: tramo, detalle (con botón «Ver más» si es largo), fuente, barrio si lo hay, estado y botón **Abrir en Maps**. El estado se calcula en el navegador a partir de las fechas: `Próxima` (`Empieza mañana`, `Empieza en N días`), `En curso` (`Quedan N días` y barra de progreso), `Solo hoy`, `Termina hoy`, `Finalizada` o `Activa` (sin fechas). Las páginas estáticas usan los mismos estados.
 - **Compartir**: genera un texto y un enlace `https://obraseincidenciaszaragoza.es/#<id>` (por ejemplo `#dgt-29808033`). Al abrir el enlace, el mapa se centra en esa incidencia y muestra su ficha. Usa el menú de compartir del móvil o, si no existe, el portapapeles.
-- **Portada con contenido sin JavaScript**: `generar_paginas.py` rellena en la copia publicada de `index.html` los bloques `<!--INC-->` (incidencias actuales más relevantes), `<!--AGUA-->` (resumen de cortes de agua), `<!--VIAS-->` (enlaces a las vías), el párrafo `#resumen` y la fecha de `#estado`, para que buscadores y lectores sin JS vean datos reales. En el repositorio esos bloques están vacíos o con un texto de ejemplo.
+- **Portada con contenido sin JavaScript**: `generar_paginas.py` rellena en la copia publicada de `web/index.html` los bloques `<!--INC-->` (incidencias actuales más relevantes), `<!--AGUA-->` (resumen de cortes de agua), `<!--VIAS-->` (enlaces a las vías), el párrafo `#resumen` y la fecha de `#estado`, para que buscadores y lectores sin JS vean datos reales. En el repositorio esos bloques están vacíos o con un texto de ejemplo.
 - **Analítica y publicidad**: Google Analytics solo se activa si la persona acepta el banner de cookies provisional (consentimiento denegado por defecto en el EEE, Reino Unido y Suiza) y hay anuncios de AdSense en la portada (sin bloques de anuncio en las páginas de vías). Si cambias esto, actualiza `privacidad.html`.
 
 ### Fuentes de datos
@@ -172,16 +172,15 @@ El `cron` de GitHub Actions (`schedule: '17 * * * *'`) no funciona de forma fiab
 
 ```
 .
-├── index.html                     # Aplicación (HTML + CSS + JS, sin build)
-├── TODO.md                        # Ideas y tareas pendientes (no se publica)
-├── acerca.html
-├── avisolegal.html
-├── privacidad.html
-├── robots.txt                     # (se regenera al desplegar)
-├── sitemap.xml                    # (se regenera al desplegar)
-├── ads.txt                        # Google AdSense
-├── CNAME                          # Dominio personalizado en GitHub Pages
-├── favicon.ico, icon-*.png, apple-touch-icon.png, obraseincidenciaszaragoza.jpg   # Iconos e imagen
+├── README.md, LICENSE
+├── web/                           # Archivos estáticos de la web: se publican tal cual en la raíz del sitio
+│   ├── index.html                 # Aplicación (HTML + CSS + JS, sin build)
+│   ├── acerca.html, avisolegal.html, privacidad.html
+│   ├── ads.txt                    # Google AdSense
+│   ├── CNAME                      # Dominio personalizado (también lo usa generar_paginas.py para las URLs)
+│   └── favicon.ico, icon-*.png, apple-touch-icon.png, obraseincidenciaszaragoza.jpg   # Iconos e imagen
+├── docs/
+│   └── TODO.md                    # Ideas y tareas pendientes (no se publica)
 ├── config/
 │   ├── vias_principales.json      # Vías con página propia fija
 │   ├── nombres_vias.json          # Correcciones de nombres de vías (también para las páginas de /vias/)
@@ -218,7 +217,7 @@ El `cron` de GitHub Actions (`schedule: '17 * * * *'`) no funciona de forma fiab
         └── cd.yml                 # CD: datos, CI previo y despliegue en Pages (lo lanza el cron externo cada hora)
 ```
 
-> El job de despliegue solo publica `*.html`, `*.jpg`, `*.png`, `*.ico`, `CNAME`, `ads.txt`, `robots.txt`, `sitemap.xml` y `data/`. `llms.txt`, `datos.html`, `cortes-de-agua-zaragoza.html` y `vias/` no están en el repositorio: los crea `generar_paginas.py` al desplegar. Si añades un archivo de otro tipo a la web (CSS, JS externo…), inclúyelo en `scripts/construir_sitio.sh`, que usan CI y CD. El archivo `.nojekyll` se crea al desplegar.
+> El sitio publicado se construye con `scripts/construir_sitio.sh` (lo usan CI y CD): copia todo `web/` y `data/`, y `generar_paginas.py` añade `sitemap.xml`, `robots.txt`, `llms.txt`, `datos.html`, `cortes-de-agua-zaragoza.html` y `vias/`, que no están en el repositorio. Cualquier archivo nuevo que pongas en `web/` (CSS, JS, imágenes…) se publica tal cual, y lo que no esté en `web/` o `data/` no se publica. El archivo `.nojekyll` se crea al desplegar.
 
 ## Páginas de vías
 
@@ -274,15 +273,16 @@ El `cron` de GitHub Actions (`schedule: '17 * * * *'`) no funciona de forma fiab
 
 ## Ejecutar en local
 
-**Solo la web** (con los datos que ya hay en `data/`):
+**Solo la web** (con los datos que ya hay en `data/`): se construye el sitio como al desplegar y se sirve `_site`.
 
 ```bash
 git clone https://github.com/aabadmo4/oi_zgz.git
 cd oi_zgz
-python3 -m http.server 8000
+scripts/construir_sitio.sh _site
+python3 -m http.server 8000 -d _site
 ```
 
-Abre http://localhost:8000. No sirve abrir `index.html` con doble clic: la página hace `fetch` de `data/incidencias.json`.
+Abre http://localhost:8000. No sirve abrir `web/index.html` con doble clic: la página hace `fetch` de `data/incidencias.json`. Para ver un cambio en `web/`, borra `_site` y vuelve a construirlo.
 
 **Regenerar los datos** (Python 3.11):
 
@@ -348,7 +348,7 @@ Toda ayuda es bienvenida. Algunas ideas basadas en el estado actual del código:
 - **Escapa siempre los datos** antes de insertarlos en el HTML (función `esc()`).
 - **Los datos generados** (`data/`) los actualiza el bot (`TechDEV: OI_ZGZ Data Bot`) cada hora; no los edites a mano en una PR.
 - **El cron externo** que lanza el CD cada hora es parte de la infraestructura: no cambies el nombre del workflow (`cd.yml`) ni la entrada `origen` sin actualizar también el cron.
-- **Privacidad y publicidad:** si cambias cookies, analítica o anuncios, actualiza `privacidad.html`.
+- **Privacidad y publicidad:** si cambias cookies, analítica o anuncios, actualiza `web/privacidad.html`.
 - **Accesibilidad:** foco visible, `aria-label` en controles, buen contraste.
 
 ## Créditos

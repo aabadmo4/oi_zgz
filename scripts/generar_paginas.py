@@ -22,6 +22,7 @@ from pathlib import Path
 from licencia import ATRIBUCION, LICENCIA, LICENCIA_URL
 
 RAIZ = Path(__file__).resolve().parent.parent
+WEB = RAIZ / "web"  # archivos estáticos de la web (se copian tal cual al sitio publicado)
 PLANTILLAS = Path(__file__).resolve().parent / "plantillas"
 DATOS, PRINCIPALES, CONOCIDAS = (
     RAIZ / "data/incidencias.json",
@@ -96,13 +97,13 @@ def slug(s):
 
 def base_url():
     try:
-        return "https://" + (RAIZ / "CNAME").read_text().strip()
+        return "https://" + (WEB / "CNAME").read_text().strip()
     except OSError:
         return "https://obraseincidenciaszaragoza.es"
 
 
 def og_imagen():
-    """Etiquetas de imagen para compartir (Facebook, X, WhatsApp...). El JPG está en la raíz del repo."""
+    """Etiquetas de imagen para compartir (Facebook, X, WhatsApp...). El JPG está en web/ y se publica en la raíz del sitio."""
     u = base_url() + "/obraseincidenciaszaragoza.jpg"
     return (
         f'<meta property="og:image" content="{u}"><meta property="og:image:type" content="image/jpeg">'
