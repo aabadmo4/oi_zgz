@@ -13,15 +13,23 @@ jobs:
   validar:
     name: Validar código y datos
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install requests lxml pyproj google-genai
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-dev.txt
+
+      - name: Lint y formato (ruff)
+        run: |
+          ruff check --output-format=github .
+          ruff format --check scripts tests
 
       - name: Sintaxis de los scripts
-        run: python -m py_compile scripts/actualizar_datos.py scripts/generar_paginas.py
+        run: python -m py_compile scripts/*.py
 
       - name: JSON válido (config y data)
         run: |
@@ -34,7 +42,5 @@ jobs:
 
       - name: El sitio se genera
         run: |
-          mkdir _site
-          cp -r *.html *.jpg *.png *.ico CNAME ads.txt robots.txt sitemap.xml data _site/
-          python scripts/generar_paginas.py _site
+          scripts/construir_sitio.sh _site
           test -f _site/index.html && test -f _site/sitemap.xml
