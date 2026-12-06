@@ -108,11 +108,11 @@ jobs:
       # aún no lo muestra («Found 0 artifact(s)»). Pasa con el artefacto ya subido y es transitorio:
       # se espera un poco y se reintenta una vez. Si el segundo intento también falla, el job falla.
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
         continue-on-error: true
       - name: Esperar antes de reintentar el despliegue
         if: steps.deploy.outcome == 'failure'
         run: sleep 30
       - id: deploy_reintento
         if: steps.deploy.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
