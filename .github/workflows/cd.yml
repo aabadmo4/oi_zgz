@@ -41,7 +41,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: pip
@@ -96,7 +96,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main   # incluye el commit de datos que acaba de hacer el job anterior
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: Preparar sitio y generar páginas de vías, sitemap y robots
