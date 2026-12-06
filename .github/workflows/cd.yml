@@ -36,6 +36,7 @@ jobs:
     name: Actualizar datos (APIs)
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
+    timeout-minutes: 60   # margen para Nominatim (1 petición/s) si la caché está fría
     permissions:
       contents: write
     steps:
@@ -43,7 +44,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install requests lxml pyproj google-genai
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
 
       - name: Obtener incidencias
         id: gen
@@ -81,6 +84,7 @@ jobs:
     # se ejecuta aunque uno de los dos se haya saltado; no si el CI falló o se canceló
     if: ${{ !cancelled() && needs.ci.result != 'failure' && needs.ci.result != 'cancelled' }}
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: read
       pages: write
@@ -95,13 +99,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Preparar sitio
-        run: |
-          mkdir _site
-          cp -r *.html *.jpg *.png *.ico CNAME ads.txt robots.txt sitemap.xml data _site/
-          touch _site/.nojekyll
-      - name: Generar páginas de vías, sitemap y robots
-        run: python scripts/generar_paginas.py _site
+      - name: Preparar sitio y generar páginas de vías, sitemap y robots
+        run: scripts/construir_sitio.sh _site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
