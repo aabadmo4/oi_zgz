@@ -1,6 +1,9 @@
 """Clasificación de tipos: protege los casos que ya dieron problemas (p. ej. cortes de agua)."""
-import sys, unittest
+
+import sys
+import unittest
 from pathlib import Path
+
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import actualizar_datos as a
 

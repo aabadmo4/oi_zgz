@@ -1,6 +1,12 @@
 """Contrato de data/incidencias.json: lo que la web (index.html) da por hecho. Sin red."""
-import json, re, sys, unittest, datetime
+
+import datetime
+import json
+import re
+import sys
+import unittest
 from pathlib import Path
+
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "scripts"))
 import actualizar_datos as a

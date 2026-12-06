@@ -2,10 +2,21 @@
 obtiene coordenadas (propias de la fuente o, si faltan, vía Gemini) y escribe
 data/incidencias.json. Si una fuente falla, conserva sus incidencias de la ejecución anterior (máx. VIDA_MAX_H horas)
 y la marca como caída en "fuentes". Sale con código 1 si no hay datos válidos."""
-import os, re, sys, json, time, datetime, html, math, unicodedata
+
+import datetime
+import html
+import json
+import math
+import os
+import re
+import sys
+import time
+import unicodedata
 from zoneinfo import ZoneInfo
+
 import requests
 from lxml import etree
+
 try:
     from google import genai
     from google.genai import types
@@ -20,6 +31,7 @@ XSI = "{http://www.w3.org/2001/XMLSchema-instance}type"
 
 try:
     from pyproj import Transformer
+
     UTM = Transformer.from_crs(25830, 4326, always_xy=True)
 except Exception:
     UTM = None
@@ -34,12 +46,17 @@ def en_zgz(lat, lon):
 
 def tipo_desde_texto(txt):
     t = txt.lower()
-    if "accident" in t: return "Accidente"
+    if "accident" in t:
+        return "Accidente"
     # Interrupción de un servicio (agua, luz, gas): no es un corte de tráfico
-    if re.search(r"cortes?\s+(de|del)\s+(agua|luz|gas|electricidad|suministro)", t): return "Suministro"
-    if "corte" in t or "closure" in t or "cerrad" in t: return "Corte"
-    if "obra" in t or "works" in t or "maintenance" in t or "mantenimiento" in t: return "Obras"
-    if "retenci" in t or "congestion" in t or "atasco" in t: return "Retención"
+    if re.search(r"cortes?\s+(de|del)\s+(agua|luz|gas|electricidad|suministro)", t):
+        return "Suministro"
+    if "corte" in t or "closure" in t or "cerrad" in t:
+        return "Corte"
+    if "obra" in t or "works" in t or "maintenance" in t or "mantenimiento" in t:
+        return "Obras"
+    if "retenci" in t or "congestion" in t or "atasco" in t:
+        return "Retención"
     return "Otros"
 
 
@@ -91,7 +108,8 @@ def coords_geometria(item):
         c = c[0]
     x, y = float(c[0]), float(c[1])
     if abs(x) > 1000:  # UTM 30N (ETRS89)
-        if not UTM: return None
+        if not UTM:
+            return None
         x, y = UTM.transform(x, y)
     return (y, x) if en_zgz(y, x) else None
 
@@ -100,9 +118,11 @@ def coords_geometria(item):
 LICENCIA_DATOS = {
     "licencia": "CC BY 4.0",
     "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
-    "atribucion": ("Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). "
-                   "Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. "
-                   "El Ayuntamiento y la DGT no avalan este servicio."),
+    "atribucion": (
+        "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). "
+        "Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. "
+        "El Ayuntamiento y la DGT no avalan este servicio."
+    ),
 }
 
 
@@ -126,31 +146,45 @@ def limpiar_texto(t):
 
 def fetch_ayuntamiento():
     url = "https://www.zaragoza.es/sede/servicio/via-publica/incidencia.json"
+
     def get():
         r = requests.get(url, params={"rows": 200}, headers=UA, timeout=(10, 35))
         r.raise_for_status()
         return r.json()
+
     data = reintentar(get)
-    regs = data if isinstance(data, list) else (data.get("result") or data.get("incidencia") or data.get("results") or data.get("items") or [])
+    regs = (
+        data
+        if isinstance(data, list)
+        else (data.get("result") or data.get("incidencia") or data.get("results") or data.get("items") or [])
+    )
     out = []
     for n, it in enumerate(regs):
-        if not isinstance(it, dict): continue
+        if not isinstance(it, dict):
+            continue
         calle = it.get("calle") or it.get("title") or it.get("nombre") or "Vía no especificada"
         tramo = it.get("tramo") or ""
         motivo = it.get("motivo") or it.get("description") or "Afección en la vía"
         tipo = it.get("tipo")
         tipo = tipo.get("title", "") if isinstance(tipo, dict) else str(tipo or "")
         c = coords_geometria(it)
-        out.append({
-            "id": f"zgz-{it.get('id', n)}", "fuente": "Ayuntamiento",
-            "tipo": tipo_desde_texto(f"{tipo} {limpiar_texto(motivo)}"),
-            "titulo": limpiar_texto(calle), "via": limpiar_tramo(tramo),
-            "detalle": limpiar_texto(motivo),
-            "inicio": dia(it.get("inicio")), "fin": dia(it.get("fin")),
-            "lat": c[0] if c else None, "lon": c[1] if c else None,
-            "precision": "aprox" if c else None,
-            "_calle": limpiar_texto(calle), "_tramo": limpiar_texto(tramo),
-        })
+        out.append(
+            {
+                "id": f"zgz-{it.get('id', n)}",
+                "fuente": "Ayuntamiento",
+                "tipo": tipo_desde_texto(f"{tipo} {limpiar_texto(motivo)}"),
+                "titulo": limpiar_texto(calle),
+                "via": limpiar_tramo(tramo),
+                "detalle": limpiar_texto(motivo),
+                "inicio": dia(it.get("inicio")),
+                "fin": dia(it.get("fin")),
+                "lat": c[0] if c else None,
+                "lon": c[1] if c else None,
+                "precision": "aprox" if c else None,
+                "_calle": limpiar_texto(calle),
+                "_tramo": limpiar_texto(tramo),
+            }
+        )
     return out
 
 
@@ -160,19 +194,33 @@ SENTIDOS = {"POSITIVE": "sentido creciente", "NEGATIVE": "sentido decreciente", 
 # Causa DATEX II (<cause><causeType> + <detailedCauseType>): primero el detalle, luego el tipo general.
 CAUSAS = {
     # detailedCauseType
-    "vehiclestuck": "Vehículo detenido", "brokendownvehicle": "Vehículo averiado",
-    "abandonedvehicle": "Vehículo abandonado", "vehicleonfire": "Vehículo en llamas",
+    "vehiclestuck": "Vehículo detenido",
+    "brokendownvehicle": "Vehículo averiado",
+    "abandonedvehicle": "Vehículo abandonado",
+    "vehicleonfire": "Vehículo en llamas",
     "vehiclecarryingdangerousmaterials": "Vehículo con mercancías peligrosas",
-    "objectontheroad": "Objeto en la calzada", "animalpresence": "Animales en la vía",
+    "objectontheroad": "Objeto en la calzada",
+    "animalpresence": "Animales en la vía",
     # causeType
-    "vehicleobstruction": "Vehículo detenido", "accident": "Accidente",
-    "abnormaltraffic": "Tráfico lento", "obstruction": "Obstáculo en la vía",
-    "roadmaintenance": "Obras en la vía", "poorroadinfrastructure": "Mal estado de la vía",
-    "environmentalobstruction": "Obstáculo en la vía", "animalpresenceobstruction": "Animales en la vía",
+    "vehicleobstruction": "Vehículo detenido",
+    "accident": "Accidente",
+    "abnormaltraffic": "Tráfico lento",
+    "obstruction": "Obstáculo en la vía",
+    "roadmaintenance": "Obras en la vía",
+    "poorroadinfrastructure": "Mal estado de la vía",
+    "environmentalobstruction": "Obstáculo en la vía",
+    "animalpresenceobstruction": "Animales en la vía",
 }
-ORIENTACIONES = {"northbound": "norte", "southbound": "sur", "eastbound": "este", "westbound": "oeste",
-                 "northeastbound": "noreste", "northwestbound": "noroeste",
-                 "southeastbound": "sureste", "southwestbound": "suroeste"}
+ORIENTACIONES = {
+    "northbound": "norte",
+    "southbound": "sur",
+    "eastbound": "este",
+    "westbound": "oeste",
+    "northeastbound": "noreste",
+    "northwestbound": "noroeste",
+    "southeastbound": "sureste",
+    "southwestbound": "suroeste",
+}
 
 
 def causa_dgt(rec, xp):
@@ -197,27 +245,45 @@ def fetch_dgt():
         lons = xp(rec, './/*[local-name()="longitude"]/text()')
         if not lats or not lons or not en_zgz(lats[0], lons[0]):
             continue
-        via = (xp(rec, './/*[local-name()="roadName"]/text()') or xp(rec, './/*[local-name()="roadNumber"]/text()') or ["Carretera"])[0]
+        via = (
+            xp(rec, './/*[local-name()="roadName"]/text()')
+            or xp(rec, './/*[local-name()="roadNumber"]/text()')
+            or ["Carretera"]
+        )[0]
         pks = sorted(set(xp(rec, './/*[local-name()="kilometerPoint"]/text()')))
-        dirs = xp(rec, './/*[local-name()="tpegDirectionRoad"]/text()') + xp(rec, './/*[local-name()="tpegDirection"]/text()')
+        dirs = xp(rec, './/*[local-name()="tpegDirectionRoad"]/text()') + xp(
+            rec, './/*[local-name()="tpegDirection"]/text()'
+        )
         sent = [SENTIDOS[v.upper()] for v in dirs if v.upper() in SENTIDOS]
         orient = [ORIENTACIONES[v.lower()] for v in dirs if v.lower() in ORIENTACIONES]
         coment = xp(rec, './/*[local-name()="generalPublicComment"]//*[local-name()="value"]/text()')
         causa, raros = causa_dgt(rec, xp)
-        if raros: print("DGT causa sin traducir:", rec.get("id"), raros)
+        if raros:
+            print("DGT causa sin traducir:", rec.get("id"), raros)
         extra = []
-        if pks: extra.append("pk " + (pks[0] if len(pks) == 1 else f"{pks[0]}–{pks[-1]}"))
-        if sent: extra.append(sent[0])
-        if orient: extra.append("orientación " + orient[0])
+        if pks:
+            extra.append("pk " + (pks[0] if len(pks) == 1 else f"{pks[0]}–{pks[-1]}"))
+        if sent:
+            extra.append(sent[0])
+        if orient:
+            extra.append("orientación " + orient[0])
         crudo = (rec.get(XSI) or "") + " " + " ".join(xp(rec, './/text()'))
-        out.append({
-            "id": f"dgt-{rec.get('id', len(out))}", "fuente": "DGT",
-            "tipo": tipo_dgt(rec, xp, crudo), "titulo": via, "via": " · ".join(extra),
-            "detalle": (" ".join(coment) or causa)[:300], "causa": causa or None,
-            "inicio": dia((xp(rec, './/*[local-name()="overallStartTime"]/text()') or [None])[0]),
-            "fin": dia((xp(rec, './/*[local-name()="overallEndTime"]/text()') or [None])[0]),
-            "lat": float(lats[0]), "lon": float(lons[0]), "precision": "exacta",
-        })
+        out.append(
+            {
+                "id": f"dgt-{rec.get('id', len(out))}",
+                "fuente": "DGT",
+                "tipo": tipo_dgt(rec, xp, crudo),
+                "titulo": via,
+                "via": " · ".join(extra),
+                "detalle": (" ".join(coment) or causa)[:300],
+                "causa": causa or None,
+                "inicio": dia((xp(rec, './/*[local-name()="overallStartTime"]/text()') or [None])[0]),
+                "fin": dia((xp(rec, './/*[local-name()="overallEndTime"]/text()') or [None])[0]),
+                "lat": float(lats[0]),
+                "lon": float(lons[0]),
+                "precision": "exacta",
+            }
+        )
     return out
 
 
@@ -228,30 +294,130 @@ UA_NOM = {"User-Agent": "obraseincidenciaszaragoza.es/1.0 (https://github.com/aa
 # ---------- Nombre legible de la calle ("MADRID AVENIDA DE, 154" -> "Avenida de Madrid") ----------
 # Prioridad: corrección manual > nombre de OpenStreetMap (si es compatible) > Gemini (si es compatible) > reglas.
 ARTICULOS = {"de", "del", "la", "las", "los", "el", "y", "e"}
-TIPOS_NOMBRE = {"AVENIDA": "Avenida", "PASEO": "Paseo", "CARRETERA": "Carretera", "CAMINO": "Camino", "PLAZA": "Plaza",
-                "RONDA": "Ronda", "TRAVESIA": "Travesía", "GLORIETA": "Glorieta", "PASAJE": "Pasaje",
-                "CALLEJON": "Callejón", "CALLE": "Calle", "AUTOVIA": "Autovía"}
-ABREV_TIPO = {"AV": "AVENIDA", "AVDA": "AVENIDA", "PS": "PASEO", "PZA": "PLAZA", "PL": "PLAZA", "CM": "CAMINO", "CN": "CAMINO",
-              "CTRA": "CARRETERA", "GTA": "GLORIETA", "RDA": "RONDA", "TRAV": "TRAVESIA", "PJE": "PASAJE", "CL": "CALLE",
-              "CJ": "CALLEJON", "C": "CALLE"}
-TITULOS = {"ALCALDE", "FRAY", "DOCTOR", "DOCTORA", "DR", "DRA", "GENERAL", "GRAL", "CAPITAN", "CORONEL", "PADRE", "MAESTRO",
-           "DON", "DOÑA", "SAN", "SANTA", "SANTO", "MARQUES", "CONDE", "DUQUE", "INFANTA", "REY", "REINA"}
+TIPOS_NOMBRE = {
+    "AVENIDA": "Avenida",
+    "PASEO": "Paseo",
+    "CARRETERA": "Carretera",
+    "CAMINO": "Camino",
+    "PLAZA": "Plaza",
+    "RONDA": "Ronda",
+    "TRAVESIA": "Travesía",
+    "GLORIETA": "Glorieta",
+    "PASAJE": "Pasaje",
+    "CALLEJON": "Callejón",
+    "CALLE": "Calle",
+    "AUTOVIA": "Autovía",
+}
+ABREV_TIPO = {
+    "AV": "AVENIDA",
+    "AVDA": "AVENIDA",
+    "PS": "PASEO",
+    "PZA": "PLAZA",
+    "PL": "PLAZA",
+    "CM": "CAMINO",
+    "CN": "CAMINO",
+    "CTRA": "CARRETERA",
+    "GTA": "GLORIETA",
+    "RDA": "RONDA",
+    "TRAV": "TRAVESIA",
+    "PJE": "PASAJE",
+    "CL": "CALLE",
+    "CJ": "CALLEJON",
+    "C": "CALLE",
+}
+TITULOS = {
+    "ALCALDE",
+    "FRAY",
+    "DOCTOR",
+    "DOCTORA",
+    "DR",
+    "DRA",
+    "GENERAL",
+    "GRAL",
+    "CAPITAN",
+    "CORONEL",
+    "PADRE",
+    "MAESTRO",
+    "DON",
+    "DOÑA",
+    "SAN",
+    "SANTA",
+    "SANTO",
+    "MARQUES",
+    "CONDE",
+    "DUQUE",
+    "INFANTA",
+    "REY",
+    "REINA",
+}
 NO_INVERTIR = {"SAN", "SANTA", "SANTO", "SANTOS", "VIRGEN", "NTRA", "NUESTRA", "DON", "DOÑA", "FRAY", "DOCTOR"}
 ORDINALES = {"primera", "segunda", "tercera", "cuarta", "quinta", "sexta", "septima", "octava", "novena", "decima"}
 # Nombres de pila habituales (sin tilde -> con tilde): permiten reconocer "APELLIDO NOMBRE" y devolver "Nombre Apellido".
-PILA = {k.lower(): v for k, v in {
-    "JOSE": "José", "MARIA": "María", "PEDRO": "Pedro", "JUAN": "Juan", "MANUEL": "Manuel", "TOMAS": "Tomás",
-    "PABLO": "Pablo", "JAIME": "Jaime", "LEOPOLDO": "Leopoldo", "RODRIGO": "Rodrigo", "AGUSTIN": "Agustín",
-    "ANSELMO": "Anselmo", "JERONIMO": "Jerónimo", "SIXTO": "Sixto", "DESIDERIO": "Desiderio", "MIGUEL": "Miguel",
-    "FRANCISCO": "Francisco", "FCO": "Francisco", "ANTONIO": "Antonio", "RAMON": "Ramón", "SANTIAGO": "Santiago",
-    "LUIS": "Luis", "CARLOS": "Carlos", "FERNANDO": "Fernando", "ENRIQUE": "Enrique", "IGNACIO": "Ignacio",
-    "JOAQUIN": "Joaquín", "VICENTE": "Vicente", "MARIANO": "Mariano", "ALFONSO": "Alfonso", "LORENZO": "Lorenzo",
-    "FELIX": "Félix", "GREGORIO": "Gregorio", "ANDRES": "Andrés", "ANGEL": "Ángel", "JESUS": "Jesús", "JES": "Jesús",
-    "RAFAEL": "Rafael", "RICARDO": "Ricardo", "EDUARDO": "Eduardo", "JULIAN": "Julián", "JULIO": "Julio",
-    "SALVADOR": "Salvador", "DOMINGO": "Domingo", "BENITO": "Benito", "MARCOS": "Marcos", "AMBROSIO": "Ambrosio",
-    "BRUNO": "Bruno", "TEODORO": "Teodoro", "VALENTIN": "Valentín", "ALEJANDRO": "Alejandro", "DIEGO": "Diego",
-    "SEBASTIAN": "Sebastián", "FERMIN": "Fermín", "DAMASO": "Dámaso", "CASIMIRO": "Casimiro", "ISABEL": "Isabel",
-    "ANA": "Ana", "TERESA": "Teresa", "CONCEPCION": "Concepción"}.items()}
+PILA = {
+    k.lower(): v
+    for k, v in {
+        "JOSE": "José",
+        "MARIA": "María",
+        "PEDRO": "Pedro",
+        "JUAN": "Juan",
+        "MANUEL": "Manuel",
+        "TOMAS": "Tomás",
+        "PABLO": "Pablo",
+        "JAIME": "Jaime",
+        "LEOPOLDO": "Leopoldo",
+        "RODRIGO": "Rodrigo",
+        "AGUSTIN": "Agustín",
+        "ANSELMO": "Anselmo",
+        "JERONIMO": "Jerónimo",
+        "SIXTO": "Sixto",
+        "DESIDERIO": "Desiderio",
+        "MIGUEL": "Miguel",
+        "FRANCISCO": "Francisco",
+        "FCO": "Francisco",
+        "ANTONIO": "Antonio",
+        "RAMON": "Ramón",
+        "SANTIAGO": "Santiago",
+        "LUIS": "Luis",
+        "CARLOS": "Carlos",
+        "FERNANDO": "Fernando",
+        "ENRIQUE": "Enrique",
+        "IGNACIO": "Ignacio",
+        "JOAQUIN": "Joaquín",
+        "VICENTE": "Vicente",
+        "MARIANO": "Mariano",
+        "ALFONSO": "Alfonso",
+        "LORENZO": "Lorenzo",
+        "FELIX": "Félix",
+        "GREGORIO": "Gregorio",
+        "ANDRES": "Andrés",
+        "ANGEL": "Ángel",
+        "JESUS": "Jesús",
+        "JES": "Jesús",
+        "RAFAEL": "Rafael",
+        "RICARDO": "Ricardo",
+        "EDUARDO": "Eduardo",
+        "JULIAN": "Julián",
+        "JULIO": "Julio",
+        "SALVADOR": "Salvador",
+        "DOMINGO": "Domingo",
+        "BENITO": "Benito",
+        "MARCOS": "Marcos",
+        "AMBROSIO": "Ambrosio",
+        "BRUNO": "Bruno",
+        "TEODORO": "Teodoro",
+        "VALENTIN": "Valentín",
+        "ALEJANDRO": "Alejandro",
+        "DIEGO": "Diego",
+        "SEBASTIAN": "Sebastián",
+        "FERMIN": "Fermín",
+        "DAMASO": "Dámaso",
+        "CASIMIRO": "Casimiro",
+        "ISABEL": "Isabel",
+        "ANA": "Ana",
+        "TERESA": "Teresa",
+        "CONCEPCION": "Concepción",
+    }.items()
+}
 ACENTOS = {**PILA, "marques": "Marqués", "catolica": "Católica"}
 ROMANOS = re.compile(r"^(II|III|IV|VI|VII|VIII|IX|XI|XII)$", re.I)
 # Calificadores del callejero que NO forman parte del nombre real ("ASIA CONTINENTE" es la Calle de Asia; se añade
@@ -297,8 +463,21 @@ def _tc(tokens, desde=0):
 
 
 def _particula(lista):
-    return {"de": "de", "del": "del", "de la": "de la", "de los": "de los", "de las": "de las",
-            "el": "del", "la": "de la", "los": "de los", "las": "de las"}.get(" ".join(_f(t) for t in lista)) if lista else None
+    return (
+        {
+            "de": "de",
+            "del": "del",
+            "de la": "de la",
+            "de los": "de los",
+            "de las": "de las",
+            "el": "del",
+            "la": "de la",
+            "los": "de los",
+            "las": "de las",
+        }.get(" ".join(_f(t) for t in lista))
+        if lista
+        else None
+    )
 
 
 def _expandir(t):
@@ -320,7 +499,7 @@ def nombre_por_reglas(calle):
     m = re.search(r"\(([^)]*)\)?", s)
     if m:
         cont, cerrado = m.group(1).strip(), m.group(0).endswith(")")
-        s = (s[:m.start()] + " " + s[m.end():]).strip()
+        s = (s[: m.start()] + " " + s[m.end() :]).strip()
         pal = cont.split()
         if pal and cerrado and _f(pal[0]).upper() in TIPOS_NOMBRE:
             entre_tipo = " ".join(w.capitalize() for w in pal)
@@ -329,7 +508,7 @@ def nombre_por_reglas(calle):
     toks = [_expandir(t) for t in s.split()]
     k = next((n for n, t in enumerate(toks) if _f(t).upper() in TIPOS_NOMBRE), None)
     if k is not None:
-        tipo, antes, despues = TIPOS_NOMBRE[_f(toks[k]).upper()], toks[:k], toks[k + 1:]
+        tipo, antes, despues = TIPOS_NOMBRE[_f(toks[k]).upper()], toks[:k], toks[k + 1 :]
         part = _particula(despues)
         if antes and (not despues or part):  # "MADRID AVENIDA DE", "COGULLADA CARRETERA"
             if not despues and _f(antes[0]) in ORDINALES:
@@ -344,8 +523,11 @@ def nombre_por_reglas(calle):
     while len(toks) > 1 and _f(toks[-1]) in ARTICULOS:
         trailing.insert(0, toks.pop())
     part = _particula(trailing)
-    if len(toks) >= 2 and _f(toks[0]).upper() not in NO_INVERTIR and all(
-            _f(t).rstrip(".") in PILA or (len(t.rstrip(".")) == 1 and t.isalpha()) for t in toks[1:]):
+    if (
+        len(toks) >= 2
+        and _f(toks[0]).upper() not in NO_INVERTIR
+        and all(_f(t).rstrip(".") in PILA or (len(t.rstrip(".")) == 1 and t.isalpha()) for t in toks[1:])
+    ):
         nombre = toks[1:] + (part.split() if part else []) + toks[:1]  # "CERBUNA PEDRO" -> "Pedro Cerbuna"
     else:
         nombre = (part.split() + toks) if part else toks + trailing
@@ -376,7 +558,9 @@ def cargar_nombres():
     m = {}
     for f in ("config/nombres_vias.json", "config/nombres_visibles.json"):
         try:
-            m.update({k: v for k, v in json.load(open(f, encoding="utf-8")).items() if isinstance(v, str) and v.strip()})
+            m.update(
+                {k: v for k, v in json.load(open(f, encoding="utf-8")).items() if isinstance(v, str) and v.strip()}
+            )
         except Exception:
             pass
     return m
@@ -403,14 +587,42 @@ def cargar_cache():
 
 
 # Códigos de barrios rurales de Zaragoza (los que el Ayuntamiento añade al final del nombre de calle: "ENMEDIO PÑF").
-BARRIOS = {"ALF": "Alfocea", "CRT": "Cartuja Baja", "CSB": "Casablanca", "CST": "Casetas", "GRP": "Garrapinillos",
-           "JSL": "Juslibol", "MRL": "Miralbueno", "MNT": "Montañana", "MNZ": "Monzalbarba", "MVR": "Movera",
-           "PÑF": "Peñaflor", "SJN": "San Juan de Mozarrifar", "SIS": "Santa Isabel", "TRC": "Torrecilla de Valmadrid",
-           "VNO": "Venta del Olivar", "VLM": "Villamayor de Gállego", "VLR": "Villarrapa", "SGR": "San Gregorio"}
+BARRIOS = {
+    "ALF": "Alfocea",
+    "CRT": "Cartuja Baja",
+    "CSB": "Casablanca",
+    "CST": "Casetas",
+    "GRP": "Garrapinillos",
+    "JSL": "Juslibol",
+    "MRL": "Miralbueno",
+    "MNT": "Montañana",
+    "MNZ": "Monzalbarba",
+    "MVR": "Movera",
+    "PÑF": "Peñaflor",
+    "SJN": "San Juan de Mozarrifar",
+    "SIS": "Santa Isabel",
+    "TRC": "Torrecilla de Valmadrid",
+    "VNO": "Venta del Olivar",
+    "VLM": "Villamayor de Gállego",
+    "VLR": "Villarrapa",
+    "SGR": "San Gregorio",
+}
 # Centros aproximados (tomados de ubicaciones ya verificadas) para no depender de que Nominatim encuentre el barrio.
-CENTROS_BARRIO = {"PÑF": (41.7479, -0.7927), "MRL": (41.6610, -0.9425), "MNT": (41.6883, -0.8287),
-                  "SGR": (41.6924, -0.8652), "CRT": (41.5887, -0.8128), "CST": (41.7206, -1.0264), "MNZ": (41.7034, -0.9679)}
-CAJA_ANCHA = (41.45, 41.85, -1.15, -0.65)  # barrios rurales: Peñaflor, Villamayor, Casetas... pueden quedar fuera de la caja urbana
+CENTROS_BARRIO = {
+    "PÑF": (41.7479, -0.7927),
+    "MRL": (41.6610, -0.9425),
+    "MNT": (41.6883, -0.8287),
+    "SGR": (41.6924, -0.8652),
+    "CRT": (41.5887, -0.8128),
+    "CST": (41.7206, -1.0264),
+    "MNZ": (41.7034, -0.9679),
+}
+CAJA_ANCHA = (
+    41.45,
+    41.85,
+    -1.15,
+    -0.65,
+)  # barrios rurales: Peñaflor, Villamayor, Casetas... pueden quedar fuera de la caja urbana
 CENTRO_ZGZ = (41.6488, -0.8891)
 RADIO_BARRIO_KM = 3.5  # una calle de un barrio rural debe estar a menos de esto de su centro
 
@@ -448,22 +660,49 @@ def _buscar(params, ancha=False):
 
 def zona_coincide(o, cod):
     a = o.get("address") or {}
-    zonas = [sin_acentos(a.get(k, "")) for k in ("suburb", "village", "hamlet", "town", "city_district", "neighbourhood", "quarter", "municipality")]
+    zonas = [
+        sin_acentos(a.get(k, ""))
+        for k in ("suburb", "village", "hamlet", "town", "city_district", "neighbourhood", "quarter", "municipality")
+    ]
     return any(z and ALIAS_ZONA[cod] in z for z in zonas)
 
 
 def en_barrio_rural(o):
     """True si la dirección del resultado (campos de zona de Nominatim, no el nombre de la calle) es un barrio rural."""
     a = o.get("address") or {}
-    zonas = [sin_acentos(a.get(k, "")) for k in ("suburb", "village", "hamlet", "town", "city_district", "neighbourhood", "quarter", "municipality")]
+    zonas = [
+        sin_acentos(a.get(k, ""))
+        for k in ("suburb", "village", "hamlet", "town", "city_district", "neighbourhood", "quarter", "municipality")
+    ]
     nombres = [sin_acentos(n) for n in BARRIOS.values()] + ["villamayor"]
     return any(z and any(z == n or z.startswith(n) for n in nombres) for z in zonas)
 
 
-VECINOS = ("cuarte de huerva", "maria de huerva", "cadrete", "utebo", "villanueva de gallego", "zuera", "perdiguera",
-           "alagon", "la puebla de alfinden", "pastriz", "el burgo de ebro", "fuentes de ebro", "pina de ebro", "vilanova",
-           "la muela", "torres de berrellen", "san mateo de gallego", "alfajarin", "nuez de ebro", "osera de ebro",
-           "villafranca de ebro", "figueruelas", "botorrita")
+VECINOS = (
+    "cuarte de huerva",
+    "maria de huerva",
+    "cadrete",
+    "utebo",
+    "villanueva de gallego",
+    "zuera",
+    "perdiguera",
+    "alagon",
+    "la puebla de alfinden",
+    "pastriz",
+    "el burgo de ebro",
+    "fuentes de ebro",
+    "pina de ebro",
+    "vilanova",
+    "la muela",
+    "torres de berrellen",
+    "san mateo de gallego",
+    "alfajarin",
+    "nuez de ebro",
+    "osera de ebro",
+    "villafranca de ebro",
+    "figueruelas",
+    "botorrita",
+)
 RADIO_URBANO_KM = 12  # una calle urbana (sin código de barrio) debe quedar a menos de esto del centro de Zaragoza
 
 
@@ -533,7 +772,9 @@ def nominatim(via, numero, barrio=None, ancla=None, cache_geo=None):
         print(f"  no se pudo situar el barrio {barrio}: {e}")
         centro = None
     ref_c = (centro["lat"], centro["lon"]) if centro else None
-    nombre = re.sub(r"^(Calle|Avenida|Paseo|Plaza|Camino|Carretera|Glorieta|Ronda|Travesía|Pasaje|Callejón)\s+", "", via)
+    nombre = re.sub(
+        r"^(Calle|Avenida|Paseo|Plaza|Camino|Carretera|Glorieta|Ronda|Travesía|Pasaje|Callejón)\s+", "", via
+    )
     caja = CAJA_ANCHA if barrio else (LAT_MIN, LAT_MAX, LON_MIN, LON_MAX)
     viewbox = {"viewbox": f"{caja[2]},{caja[1]},{caja[3]},{caja[0]}", "bounded": 1}
     intentos = []
@@ -546,28 +787,55 @@ def nominatim(via, numero, barrio=None, ancla=None, cache_geo=None):
     for params in intentos:
         res = _buscar({**params, "polygon_geojson": 0 if numero else 1}, ancha=bool(barrio))
         if barrio:
-            res = [o for o in res if zona_coincide(o, barrio)
-                   or (ref_c and km(ref_c, (float(o["lat"]), float(o["lon"]))) <= RADIO_BARRIO_KM)]
+            res = [
+                o
+                for o in res
+                if zona_coincide(o, barrio)
+                or (ref_c and km(ref_c, (float(o["lat"]), float(o["lon"]))) <= RADIO_BARRIO_KM)
+            ]
         else:
-            res = [o for o in res if not en_barrio_rural(o) and not en_otro_municipio(o) and not fuera_del_radio_urbano(o)]  # si solo hay rurales u otros municipios, mejor no ubicar que ubicar mal
+            res = [
+                o for o in res if not en_barrio_rural(o) and not en_otro_municipio(o) and not fuera_del_radio_urbano(o)
+            ]  # si solo hay rurales u otros municipios, mejor no ubicar que ubicar mal
         if res:
             ref = ref_c or ancla or CENTRO_ZGZ
             if ref:
                 res.sort(key=lambda o: km(ref, (float(o["lat"]), float(o["lon"]))))
             o = res[0]
-            geo = {"lat": float(o["lat"]), "lon": float(o["lon"]),
-                   "precision": "portal" if numero and o.get("category") != "highway" else "calle", "osm": nombre_osm(o)}
+            geo = {
+                "lat": float(o["lat"]),
+                "lon": float(o["lon"]),
+                "precision": "portal" if numero and o.get("category") != "highway" else "calle",
+                "osm": nombre_osm(o),
+            }
             g = o.get("geojson") or {}
-            lineas = [g["coordinates"]] if g.get("type") == "LineString" else (g["coordinates"] if g.get("type") == "MultiLineString" else [])
+            lineas = (
+                [g["coordinates"]]
+                if g.get("type") == "LineString"
+                else (g["coordinates"] if g.get("type") == "MultiLineString" else [])
+            )
             if lineas:
-                geo["trazado"] = [[[round(y, 6), round(x, 6)] for x, y in l[::max(1, len(l) // 40)]] for l in lineas]
+                geo["trazado"] = [[[round(y, 6), round(x, 6)] for x, y in l[:: max(1, len(l) // 40)]] for l in lineas]
             return geo
     return None
 
 
-TIPOS_VIA = {"AV.": "Avenida", "AVDA.": "Avenida", "PS.": "Paseo", "PZA.": "Plaza", "PL.": "Plaza", "CM.": "Camino",
-             "CTRA.": "Carretera", "GTA.": "Glorieta", "RDA.": "Ronda", "TRAV.": "Travesía", "PJE.": "Pasaje",
-             "C/": "Calle", "CL.": "Calle", "CJ.": "Callejón"}
+TIPOS_VIA = {
+    "AV.": "Avenida",
+    "AVDA.": "Avenida",
+    "PS.": "Paseo",
+    "PZA.": "Plaza",
+    "PL.": "Plaza",
+    "CM.": "Camino",
+    "CTRA.": "Carretera",
+    "GTA.": "Glorieta",
+    "RDA.": "Ronda",
+    "TRAV.": "Travesía",
+    "PJE.": "Pasaje",
+    "C/": "Calle",
+    "CL.": "Calle",
+    "CJ.": "Callejón",
+}
 TIPOS_FINALES = {"AV.", "AVDA.", "PS.", "PZA.", "PL.", "CTRA.", "GTA.", "RDA.", "TRAV.", "PJE."}
 HONORIFICOS = {"DR.": "Doctor", "DRA.": "Doctora", "STA.": "Santa", "STO.": "Santo", "GRAL.": "General"}
 MINUSCULAS = {"De", "Del", "La", "Las", "Los", "El", "Y"}
@@ -594,7 +862,9 @@ def norm_local(calle, motivo=""):
             # 'ARAGON (FUEROS DE)' -> 'Fueros de Aragon': el paréntesis es el comienzo del nombre, no un calificador
             nombre = f"{par.strip()} {nombre}".strip()
     toks = nombre.split()
-    if len(toks) >= 2 and toks[-1].upper().rstrip(".") + "." in TIPOS_FINALES:  # 'SAN JUAN DE LA PEÑA AV' -> Avenida San Juan de la Peña
+    if (
+        len(toks) >= 2 and toks[-1].upper().rstrip(".") + "." in TIPOS_FINALES
+    ):  # 'SAN JUAN DE LA PEÑA AV' -> Avenida San Juan de la Peña
         tipo = TIPOS_VIA[toks[-1].upper().rstrip(".") + "."]
         nombre = " ".join(toks[:-1])
     palabras = [w if w not in MINUSCULAS else w.lower() for w in nombre.title().split()]
@@ -610,8 +880,10 @@ def llamar_gemini(cli, prompt):
     for intento in (1, 2):
         try:
             return cli.models.generate_content(
-                model=MODELO, contents=prompt,
-                config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0))
+                model=MODELO,
+                contents=prompt,
+                config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0),
+            )
         except Exception as e:
             t = str(e)
             if "429" in t or "RESOURCE_EXHAUSTED" in t:
@@ -641,7 +913,9 @@ def geocodificar(items):
         if not geo or "osm" not in geo:  # sin caché, o caché antigua sin el nombre de OSM: se consulta de nuevo
             ancla = (i["lat"], i["lon"]) if i.get("lat") is not None else None  # geometría oficial, si la hay
             try:
-                nuevo = nominatim(via, num, bar, ancla, cache["geo"]) or (nominatim(via, None, bar, ancla, cache["geo"]) if num else None)
+                nuevo = nominatim(via, num, bar, ancla, cache["geo"]) or (
+                    nominatim(via, None, bar, ancla, cache["geo"]) if num else None
+                )
             except Exception as e:
                 print(f"Nominatim falló para {gk}: {e}")
                 nuevo = None
@@ -672,7 +946,9 @@ def geocodificar(items):
             fallidos.append(i)
 
     # 2) Gemini solo para direcciones que no se han podido localizar, en pocas peticiones
-    textos = {i["_raw"]: (i["_calle"], i["_tramo"], i["detalle"][:160]) for i in fallidos if i["_raw"] not in cache["norm"]}
+    textos = {
+        i["_raw"]: (i["_calle"], i["_tramo"], i["detalle"][:160]) for i in fallidos if i["_raw"] not in cache["norm"]
+    }
     pend = list(textos)
     key = os.environ.get("GEMINI_API_KEY")
     if pend and key and not genai:
@@ -681,15 +957,19 @@ def geocodificar(items):
         cli = genai.Client(api_key=key)
         try:
             for k in range(0, len(pend), 40):
-                lote = pend[k:k + 40]
-                prompt = ("Normaliza direcciones de incidencias viarias de Zaragoza (España) para geocodificarlas. "
-                          "NO devuelvas coordenadas. Para cada línea devuelve {\"i\": n, \"via\": nombre completo de la vía con "
-                          "su tipo en español (por ejemplo 'Calle Doctor Blanco Cordero'), \"numero\": número de portal como "
-                          "texto si el texto indica uno concreto, o null si no hay número, es un rango o afecta a toda la calle}. "
-                          "Expande las abreviaturas del callejero ((DR.)=Doctor, (AV.)=Avenida, (PS.)=Paseo...) y coloca el tipo "
-                          "delante. Usa solo lo que dice el texto; no inventes. Responde SOLO con una lista JSON.\n"
-                          + "\n".join(f"{n}| calle: {textos[r][0]} | tramo: {textos[r][1]} | motivo: {textos[r][2]}"
-                                      for n, r in enumerate(lote)))
+                lote = pend[k : k + 40]
+                prompt = (
+                    "Normaliza direcciones de incidencias viarias de Zaragoza (España) para geocodificarlas. "
+                    "NO devuelvas coordenadas. Para cada línea devuelve {\"i\": n, \"via\": nombre completo de la vía con "
+                    "su tipo en español (por ejemplo 'Calle Doctor Blanco Cordero'), \"numero\": número de portal como "
+                    "texto si el texto indica uno concreto, o null si no hay número, es un rango o afecta a toda la calle}. "
+                    "Expande las abreviaturas del callejero ((DR.)=Doctor, (AV.)=Avenida, (PS.)=Paseo...) y coloca el tipo "
+                    "delante. Usa solo lo que dice el texto; no inventes. Responde SOLO con una lista JSON.\n"
+                    + "\n".join(
+                        f"{n}| calle: {textos[r][0]} | tramo: {textos[r][1]} | motivo: {textos[r][2]}"
+                        for n, r in enumerate(lote)
+                    )
+                )
                 resp = llamar_gemini(cli, prompt)
                 for o in json.loads(resp.text):
                     cache["norm"][lote[int(o["i"])]] = {"via": o.get("via"), "numero": o.get("numero")}
@@ -705,8 +985,12 @@ def geocodificar(items):
 
     manual = cargar_nombres()
     for i in ay:
-        i["nombre"] = nombre_final(i["titulo"], i.get("_calle_sb") or i["titulo"].split(",")[0], i.get("_osm"), i.get("_gem"), manual)
-    cache["geo"] = {k: v for k, v in cache["geo"].items() if k.startswith("v3:")}  # descarta entradas antiguas (podían estar mal ubicadas)
+        i["nombre"] = nombre_final(
+            i["titulo"], i.get("_calle_sb") or i["titulo"].split(",")[0], i.get("_osm"), i.get("_gem"), manual
+        )
+    cache["geo"] = {
+        k: v for k, v in cache["geo"].items() if k.startswith("v3:")
+    }  # descarta entradas antiguas (podían estar mal ubicadas)
     os.makedirs("data", exist_ok=True)
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
 
@@ -741,8 +1025,11 @@ def conservar(nombre, previo, ahora):
     if not f or ahora - f > datetime.timedelta(hours=VIDA_MAX_H):
         return [], ultima
     hoy = ahora.date().isoformat()
-    viejas = [i for i in previo.get("incidencias", [])
-              if i.get("fuente") == FUENTE_ITEM[nombre] and i.get("lat") is not None and not (i.get("fin") and i["fin"] < hoy)]
+    viejas = [
+        i
+        for i in previo.get("incidencias", [])
+        if i.get("fuente") == FUENTE_ITEM[nombre] and i.get("lat") is not None and not (i.get("fin") and i["fin"] < hoy)
+    ]
     return viejas, ultima
 
 
@@ -768,20 +1055,29 @@ def main():
             print(f"SIN UBICAR: {i['titulo']} | {i['detalle'][:70]}")
     con_coords = [i for i in items if i["lat"] is not None]
     n_ubicadas = len(con_coords)
-    for nombre in caidas:  # fuente caída: se conservan sus datos anteriores (ya geocodificados), sin pasar por geocodificar
+    for (
+        nombre
+    ) in caidas:  # fuente caída: se conservan sus datos anteriores (ya geocodificados), sin pasar por geocodificar
         viejas, ultima = conservar(nombre, previo, ahora)
         if ultima:
             fuentes[nombre]["ultima_ok"] = ultima
         fuentes[nombre]["n"] = len(viejas)
         fuentes[nombre]["conservados"] = bool(viejas)
         con_coords += viejas
-        print(f"::warning title=Fuente caída: {nombre}::Se conservan {len(viejas)} incidencias anteriores (última actualización correcta: {ultima or 'desconocida'}).")
+        print(
+            f"::warning title=Fuente caída: {nombre}::Se conservan {len(viejas)} incidencias anteriores (última actualización correcta: {ultima or 'desconocida'})."
+        )
     if not con_coords:
         print("Sin incidencias con coordenadas: no se actualiza.")
         sys.exit(1)
     os.makedirs("data", exist_ok=True)
-    salida = {"actualizado": datetime.datetime.now(ZoneInfo("Europe/Madrid")).isoformat(timespec="minutes"),
-              **LICENCIA_DATOS, "fuentes": fuentes, "sin_ubicar": len(items) - n_ubicadas, "incidencias": con_coords}
+    salida = {
+        "actualizado": datetime.datetime.now(ZoneInfo("Europe/Madrid")).isoformat(timespec="minutes"),
+        **LICENCIA_DATOS,
+        "fuentes": fuentes,
+        "sin_ubicar": len(items) - n_ubicadas,
+        "incidencias": con_coords,
+    }
     json.dump(salida, open(SALIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"OK: {len(con_coords)} incidencias ({len(items) - n_ubicadas} sin ubicar)")
 

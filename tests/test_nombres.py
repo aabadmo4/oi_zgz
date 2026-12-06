@@ -1,6 +1,10 @@
 """Nombre legible de la calle: reglas de reordenación, validación del nombre de OSM y prioridades. Sin red."""
-import json, sys, unittest
+
+import json
+import sys
+import unittest
 from pathlib import Path
+
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "scripts"))
 import actualizar_datos as a
@@ -75,8 +79,12 @@ class TestCompatibleYOsm(unittest.TestCase):
 
 class TestPrioridad(unittest.TestCase):
     def test_manual_gana_a_todo(self):
-        n = a.nombre_final("AGUSTIN PASEO MARIA, 13", "AGUSTIN PASEO MARIA", osm="Paseo de María Agustín",
-                           manual={"agustin-paseo-maria": "Nombre manual"})
+        n = a.nombre_final(
+            "AGUSTIN PASEO MARIA, 13",
+            "AGUSTIN PASEO MARIA",
+            osm="Paseo de María Agustín",
+            manual={"agustin-paseo-maria": "Nombre manual"},
+        )
         self.assertEqual(n, "Nombre manual")
 
     def test_osm_compatible_gana_a_las_reglas(self):
