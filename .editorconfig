@@ -22,3 +22,8 @@ trim_trailing_whitespace = unset
 
 [*.md]
 trim_trailing_whitespace = false
+
+# Las plantillas se insertan byte a byte en las páginas generadas: no tocar el final de archivo
+[scripts/plantillas/**]
+insert_final_newline = unset
+trim_trailing_whitespace = unset

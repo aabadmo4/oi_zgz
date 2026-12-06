@@ -12,9 +12,11 @@ import re
 import sys
 import time
 import unicodedata
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import requests
+from licencia import ATRIBUCION, LICENCIA, LICENCIA_URL
 from lxml import etree
 
 try:
@@ -25,7 +27,10 @@ except ImportError:  # solo se usa con GEMINI_API_KEY; los tests y el resto del 
 
 MODELO = "gemini-3.6-flash"
 LAT_MIN, LAT_MAX, LON_MIN, LON_MAX = 41.55, 41.76, -1.08, -0.78  # Zaragoza y entorno (rondas, A-2, Z-40...)
-SALIDA, CACHE = "data/incidencias.json", "data/geocache_v2.json"
+RAIZ = Path(__file__).resolve().parent.parent  # rutas relativas a la raíz del repo, se lance desde donde se lance
+DATA = RAIZ / "data"
+SALIDA, CACHE = DATA / "incidencias.json", DATA / "geocache_v2.json"
+NOMBRES_MANUALES = (RAIZ / "config/nombres_vias.json", RAIZ / "config/nombres_visibles.json")
 UA = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
 XSI = "{http://www.w3.org/2001/XMLSchema-instance}type"
 
@@ -35,6 +40,20 @@ try:
     UTM = Transformer.from_crs(25830, 4326, always_xy=True)
 except Exception:
     UTM = None
+
+
+def leer_json(ruta, defecto):
+    """JSON de un archivo; si no existe o no se puede leer, devuelve `defecto`."""
+    try:
+        return json.loads(Path(ruta).read_text(encoding="utf-8"))
+    except Exception:
+        return defecto
+
+
+def escribir_json(ruta, datos, **opciones):
+    """Escribe `datos` como JSON UTF-8 (sin escapar acentos), creando la carpeta si hace falta."""
+    Path(ruta).parent.mkdir(parents=True, exist_ok=True)
+    Path(ruta).write_text(json.dumps(datos, ensure_ascii=False, **opciones), encoding="utf-8")
 
 
 def en_zgz(lat, lon):
@@ -114,16 +133,8 @@ def coords_geometria(item):
     return (y, x) if en_zgz(y, x) else None
 
 
-# Licencia y atribución que viajan dentro de data/incidencias.json (mismos textos que LICENCIA/ATRIBUCION de generar_paginas.py; lo vigila un test)
-LICENCIA_DATOS = {
-    "licencia": "CC BY 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
-    "atribucion": (
-        "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). "
-        "Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. "
-        "El Ayuntamiento y la DGT no avalan este servicio."
-    ),
-}
+# Licencia y atribución que viajan dentro de data/incidencias.json (textos comunes en licencia.py)
+LICENCIA_DATOS = {"licencia": LICENCIA, "licencia_url": LICENCIA_URL, "atribucion": ATRIBUCION}
 
 
 def limpiar_tramo(t):
@@ -238,7 +249,10 @@ def fetch_dgt():
     r = reintentar(lambda: requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=(10, 45)))
     r.raise_for_status()
     root = etree.fromstring(r.content, etree.XMLParser(recover=True, encoding="utf-8"))
-    xp = lambda rec, q: [t.strip() for t in rec.xpath(q) if t.strip()]
+
+    def xp(rec, q):
+        return [t.strip() for t in rec.xpath(q) if t.strip()]
+
     out = []
     for rec in root.xpath('//*[local-name()="situationRecord"]'):
         lats = xp(rec, './/*[local-name()="latitude"]/text()')
@@ -555,14 +569,12 @@ def nombre_osm(o):
 
 
 def cargar_nombres():
+    """Correcciones manuales de nombres (config/). Se ignoran los archivos que falten o no sean un objeto JSON."""
     m = {}
-    for f in ("config/nombres_vias.json", "config/nombres_visibles.json"):
-        try:
-            m.update(
-                {k: v for k, v in json.load(open(f, encoding="utf-8")).items() if isinstance(v, str) and v.strip()}
-            )
-        except Exception:
-            pass
+    for f in NOMBRES_MANUALES:
+        datos = leer_json(f, {})
+        if isinstance(datos, dict):
+            m.update({k: v for k, v in datos.items() if isinstance(v, str) and v.strip()})
     return m
 
 
@@ -577,10 +589,7 @@ def nombre_final(titulo, calle_sb, osm=None, gem=None, manual=None):
 
 
 def cargar_cache():
-    try:
-        c = json.load(open(CACHE, encoding="utf-8"))
-    except Exception:
-        c = {}
+    c = leer_json(CACHE, {})
     c.setdefault("norm", {})
     c.setdefault("geo", {})
     return c
@@ -815,7 +824,9 @@ def nominatim(via, numero, barrio=None, ancla=None, cache_geo=None):
                 else (g["coordinates"] if g.get("type") == "MultiLineString" else [])
             )
             if lineas:
-                geo["trazado"] = [[[round(y, 6), round(x, 6)] for x, y in l[:: max(1, len(l) // 40)]] for l in lineas]
+                geo["trazado"] = [
+                    [[round(y, 6), round(x, 6)] for x, y in linea[:: max(1, len(linea) // 40)]] for linea in lineas
+                ]
             return geo
     return None
 
@@ -887,7 +898,7 @@ def llamar_gemini(cli, prompt):
         except Exception as e:
             t = str(e)
             if "429" in t or "RESOURCE_EXHAUSTED" in t:
-                raise CuotaAgotada(t[:120])
+                raise CuotaAgotada(t[:120]) from e
             print(f"Gemini falló (intento {intento}/2): {t[:120]}")
             if intento == 2:
                 raise
@@ -991,8 +1002,7 @@ def geocodificar(items):
     cache["geo"] = {
         k: v for k, v in cache["geo"].items() if k.startswith("v3:")
     }  # descarta entradas antiguas (podían estar mal ubicadas)
-    os.makedirs("data", exist_ok=True)
-    json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+    escribir_json(CACHE, cache)
 
 
 VIDA_MAX_H = 24  # horas máximas que se siguen mostrando los datos de una fuente caída
@@ -1000,10 +1010,7 @@ FUENTE_ITEM = {"ayuntamiento": "Ayuntamiento", "dgt": "DGT"}
 
 
 def cargar_previo():
-    try:
-        return json.load(open(SALIDA, encoding="utf-8"))
-    except Exception:
-        return {}
+    return leer_json(SALIDA, {})
 
 
 def _fecha(txt, tz):
@@ -1070,7 +1077,6 @@ def main():
     if not con_coords:
         print("Sin incidencias con coordenadas: no se actualiza.")
         sys.exit(1)
-    os.makedirs("data", exist_ok=True)
     salida = {
         "actualizado": datetime.datetime.now(ZoneInfo("Europe/Madrid")).isoformat(timespec="minutes"),
         **LICENCIA_DATOS,
@@ -1078,7 +1084,7 @@ def main():
         "sin_ubicar": len(items) - n_ubicadas,
         "incidencias": con_coords,
     }
-    json.dump(salida, open(SALIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    escribir_json(SALIDA, salida, indent=1)
     print(f"OK: {len(con_coords)} incidencias ({len(items) - n_ubicadas} sin ubicar)")
 
 

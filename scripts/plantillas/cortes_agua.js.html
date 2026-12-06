@@ -1,0 +1,60 @@
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(function(){'use strict';
+var PTS=__PTS__,C='__COLOR__';
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var map=L.map('mapa');
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
+var capa=L.featureGroup().addTo(map),puntos={};
+PTS.forEach(function(p){
+  var m=L.marker([p.lat,p.lon],{title:p.n,alt:p.n,icon:L.divIcon({className:'',html:'<div class="pin" style="background:'+C+'">💧</div>',iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-14]})});
+  m.bindPopup(p.h,{maxWidth:260,minWidth:200,autoPanPaddingTopLeft:[52,12],autoPanPaddingBottomRight:[12,12]});
+  puntos[p.id]={m:m,l:p.tz?L.polyline(p.tz,{color:C,weight:6,opacity:.85}):null};
+});
+function pintar(ids){
+  capa.clearLayers();
+  ids.forEach(function(id){var x=puntos[id];if(x){capa.addLayer(x.m);if(x.l)capa.addLayer(x.l)}});
+  if(ids.length)map.fitBounds(capa.getBounds().pad(.2),{maxZoom:16,animate:!reduce});
+}
+pintar(PTS.map(function(p){return p.id}));
+
+var lis=[].slice.call(document.querySelectorAll('li[data-t]'));
+/* Cada celda de la lista abre su ficha en el mapa. El título pasa a ser un botón real (accesible con teclado y lector de pantalla)
+   y su ::after cubre toda la celda, así que un toque en cualquier parte de la celda lo activa. */
+lis.forEach(function(li){
+  var t=li.querySelector('.t');if(!t||!puntos[li.dataset.id])return;
+  var b=document.createElement('button');b.type='button';b.className='abrir';b.dataset.id=li.dataset.id;
+  b.appendChild(document.createTextNode(t.textContent));
+  var s=document.createElement('span');s.className='sr';s.textContent=': ver en el mapa';b.appendChild(s);
+  t.textContent='';t.appendChild(b);li.classList.add('click');
+});
+document.addEventListener('click',function(e){
+  var b=e.target.closest&&e.target.closest('.abrir');if(!b)return;
+  var x=puntos[b.dataset.id];if(!x||!capa.hasLayer(x.m))return;
+  document.getElementById('mapa').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+  map.setView(x.m.getLatLng(),Math.max(map.getZoom(),16),{animate:!reduce});x.m.openPopup();
+});
+
+var form=document.getElementById('buscador');
+if(!form)return;
+var q=document.getElementById('q'),msg=document.getElementById('resultados'),vacio=document.getElementById('sin-resultados'),
+    secs=[].slice.call(document.querySelectorAll('section[data-grupo]'));
+var plano=function(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()};
+function aplicar(){
+  var t=plano(q.value).split(/\s+/).filter(Boolean),vis=[];
+  lis.forEach(function(li){
+    var ok=t.every(function(w){return li.dataset.t.indexOf(w)>-1});
+    li.hidden=!ok;if(ok)vis.push(li.dataset.id);
+  });
+  secs.forEach(function(s){s.hidden=!s.querySelector('li:not([hidden])')});
+  pintar(vis);
+  vacio.hidden=vis.length>0;
+  msg.textContent=vis.length===lis.length?lis.length+(lis.length===1?' aviso':' avisos'):'Mostrando '+vis.length+' de '+lis.length+(lis.length===1?' aviso':' avisos');
+}
+var espera;
+q.addEventListener('input',function(){clearTimeout(espera);espera=setTimeout(aplicar,150)});
+form.addEventListener('submit',function(e){e.preventDefault();aplicar()});
+document.getElementById('borrar-busqueda').addEventListener('click',function(){q.value='';aplicar();q.focus()});
+form.hidden=false;
+})();
+</script>

@@ -19,7 +19,10 @@ import sys
 import unicodedata
 from pathlib import Path
 
+from licencia import ATRIBUCION, LICENCIA, LICENCIA_URL
+
 RAIZ = Path(__file__).resolve().parent.parent
+PLANTILLAS = Path(__file__).resolve().parent / "plantillas"
 DATOS, PRINCIPALES, CONOCIDAS = (
     RAIZ / "data/incidencias.json",
     RAIZ / "config/vias_principales.json",
@@ -62,7 +65,24 @@ MESES = [
     "noviembre",
     "diciembre",
 ]
-esc = lambda s: html.escape(str(s if s is not None else ""), quote=True)
+
+
+def esc(s):
+    """Escapa un valor para insertarlo en HTML (None se convierte en cadena vacía)."""
+    return html.escape(str(s if s is not None else ""), quote=True)
+
+
+def _plantilla(nombre):
+    """Contenido literal de un archivo de scripts/plantillas/ (se inserta tal cual en las páginas)."""
+    return (PLANTILLAS / nombre).read_text(encoding="utf-8")
+
+
+def leer_json(ruta, defecto):
+    """JSON de un archivo; si no existe o no se puede leer, devuelve `defecto`."""
+    try:
+        return json.loads(Path(ruta).read_text(encoding="utf-8"))
+    except Exception:
+        return defecto
 
 
 def fold(s):
@@ -225,7 +245,7 @@ def clasificar(incs, principales, nombres=None):
                     continue
                 out[destino] = {"nombre": nom, "principal": False, "incidencias": []}
         out[destino]["incidencias"].append(i)
-    for destino, nom, i in pendientes:  # cortas: se añaden a una calle que ya tiene página por una obra larga
+    for destino, _nom, i in pendientes:  # cortas: se añaden a una calle que ya tiene página por una obra larga
         if destino in out:
             out[destino]["incidencias"].append(i)
     for v in out.values():
@@ -258,7 +278,10 @@ def recientes(hist_via, activas):
     """Incidencias ya no activas, sin repetidas: se descartan las de tipo 'Otros' (puntos sueltos de la DGT)
     y las que coinciden en título, tipo, tramo y fechas con otra más reciente o con una activa."""
     ids = {i["id"] for i in activas}
-    clave = lambda r: (r.get("titulo"), r.get("tipo"), r.get("via"), r.get("detalle"), r.get("inicio"))
+
+    def clave(r):
+        return (r.get("titulo"), r.get("tipo"), r.get("via"), r.get("detalle"), r.get("inicio"))
+
     vistas = {clave(i) for i in activas}
     out = []
     for r in sorted(
@@ -359,66 +382,12 @@ def bloque_portada(vias, limite=15, hoy=None):
     return f'<ul class="inc">{out}</ul>' if out else "<p>Ahora mismo no hay incidencias activas registradas.</p>"
 
 
-CSS = """:root{--bg:#f2f1ec;--panel:#fff;--ink:#1d2024;--mute:#5d646c;--line:#d9d8d2;--sign:#ffc400;--asfalto:#22262b;--focus:#0b57d0;--azul:#1a73e8;--verde:#1e8e3e}
-@media(prefers-color-scheme:dark){:root{--bg:#171a1e;--panel:#22262b;--ink:#eceae4;--mute:#a4abb3;--line:#3a4048;--focus:#8ab4f8;--azul:#8ab4f8;--verde:#81c995}}
-*{box-sizing:border-box}body{margin:0;font-family:Barlow,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-header{background:var(--sign);color:#1d2024;padding:10px 16px;border-bottom:6px solid #1d2024}header a{color:#1d2024;font-weight:700;text-decoration:none}
-main{max-width:860px;margin:0 auto;padding:18px 16px 30px}
-nav.mig{font-size:14px;color:var(--mute);margin-bottom:10px}nav.mig a{color:inherit}
-h1{font:800 clamp(24px,5vw,34px)/1.1 "Barlow Condensed",system-ui,sans-serif;margin:.2em 0 .3em}h2{font-size:20px;margin:1.4em 0 .5em}
-.resumen{font-weight:600}.mute{color:var(--mute);font-size:14px}
-#mapa{height:300px;border:1px solid var(--line);border-radius:8px;margin:14px 0}
-ul.lista{list-style:none;margin:0;padding:0}.lista li{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0;display:grid;grid-template-columns:34px 1fr;gap:10px}
-.ico{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:17px;border:2px solid #1d2024}
-.t{font-weight:600}.s{font-size:14px;color:var(--mute)}
-.est{display:inline-block;padding:0 9px;border-radius:99px;font-size:12px;font-weight:700;line-height:1.5;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
-.est-prox{background:#1a73e822;box-shadow:inset 0 0 0 1.5px var(--azul)}.est-hoy{background:#1e8e3e26;box-shadow:inset 0 0 0 1.5px var(--verde)}.est-fin{color:var(--mute)}
-.est-curso{color:var(--ink)}.pasada .ico{opacity:.55;filter:grayscale(.5)}.pasada .t{color:var(--mute)}
-div.datos a{color:var(--focus)}div.datos li,div.datos dd,div.datos blockquote{overflow-wrap:anywhere}div.datos pre{white-space:pre-wrap;overflow-wrap:anywhere}
-dl.campos dt{font-weight:600;margin-top:10px}dl.campos dd{margin:2px 0 0;color:var(--mute)}code{font-size:.92em}pre{overflow-x:auto;padding:10px 12px;background:var(--panel);border:1px solid var(--line);border-radius:10px}blockquote{margin:10px 0;padding:8px 14px;border-left:4px solid var(--line);color:var(--mute)}
-.enlaces{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.enlaces a{display:inline-block;padding:6px 12px;border:1.5px solid var(--line);border-radius:99px;color:inherit;text-decoration:none}
-.enlaces a:hover,a:focus-visible{outline:3px solid var(--focus);outline-offset:1px}
-.ad{margin:0;height:0;overflow:hidden;text-align:center}.ad:has(ins[data-ad-status=filled]){margin:16px 0;height:auto;overflow:visible}.ad small{display:block;font-size:11px;color:var(--mute);text-align:left;margin-bottom:2px}.ad:has(ins[data-ad-status=unfilled]){display:none}
-.pin{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:16px;border:2px solid #1d2024;box-shadow:0 1px 4px #0006}
-footer{font-size:13px;color:var(--mute);padding:14px 16px;background:var(--panel);border-top:1px solid var(--line)}footer a{color:inherit}"""
-
-
-GA_HEAD = '''<script>
-window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
-try{if(localStorage.getItem('oi_analytics_consent')==='granted')gtag('consent','update',{analytics_storage:'granted'});}catch(e){}
-gtag('js',new Date());gtag('config','G-3H1BK6HXLL');
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3H1BK6HXLL"></script>
-<script>
-/* BANNER PROVISIONAL (solo Analytics). Borrar este bloque cuando el mensaje de consentimiento de AdSense funcione. */
-(function(){var K='oi_analytics_consent',b=null;
-function get(){try{return localStorage.getItem(K)}catch(e){return null}}
-function set(v){try{localStorage.setItem(K,v)}catch(e){}}
-function close(){if(b&&b.parentNode)b.parentNode.removeChild(b);b=null}
-function choose(v){set(v);gtag('consent','update',{analytics_storage:v});if(v==='granted')gtag('event','page_view');close()}
-function open(){if(b)return;b=document.createElement('div');b.id='oi-cb';b.setAttribute('role','dialog');b.setAttribute('aria-label','Cookies de estadísticas');
-b.innerHTML='<p>Usamos Google Analytics para medir de forma estadística el uso de la web. Solo se activa si aceptas. <a href="/privacidad.html">Más información</a></p><div><button type="button" data-v="denied">Rechazar</button><button type="button" data-v="granted">Aceptar</button></div>';
-b.addEventListener('click',function(e){var v=e.target&&e.target.getAttribute&&e.target.getAttribute('data-v');if(v)choose(v)});
-document.body.appendChild(b)}
-function init(){var s=document.createElement('style');
-s.textContent='#oi-cb{position:fixed;left:0;right:0;bottom:0;z-index:99999;box-sizing:border-box;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:#202328;color:#f1f1f1;border-top:3px solid #ffc400;font:14px/1.4 system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}#oi-cb p{margin:0;flex:1 1 260px}#oi-cb a{color:#ffc400}#oi-cb div{display:flex;gap:8px}#oi-cb button{font:inherit;font-weight:600;min-height:44px;padding:9px 18px;border:2px solid #ffc400;border-radius:6px;background:transparent;color:#ffc400;cursor:pointer}';
-document.head.appendChild(s);
-var p=document.getElementById('oi-cookie-prefs');if(p)p.addEventListener('click',function(e){e.preventDefault();open()});
-if(get()===null)open()}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();
-</script>
-'''
+# Plantillas estáticas (scripts/plantillas/): estilos comunes y bloque de Google Analytics con el banner de consentimiento
+CSS = _plantilla("comun.css")
+GA_HEAD = _plantilla("analitica.html")
 
 
 # ---------- Datos abiertos: robots.txt, llms.txt y datos.html (para buscadores y agentes de IA) ----------
-LICENCIA = "CC BY 4.0"
-LICENCIA_URL = "https://creativecommons.org/licenses/by/4.0/deed.es"
-ATRIBUCION = (
-    "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). "
-    "Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. "
-    "El Ayuntamiento y la DGT no avalan este servicio."
-)  # mismo texto que LICENCIA_DATOS en actualizar_datos.py (lo vigila un test)
 
 # Datasets de origen (isBasedOn del marcado Dataset). Search Console exige "description" en cada Dataset
 # (error) y recomienda "license" y "creator" (aviso), también en los anidados.
@@ -532,11 +501,14 @@ def pagina_datos(BASE, act, n):
         "Actualizado cada hora, con licencia CC BY 4.0 y documentación de cada campo."
     )
     url_json = f"{BASE}/data/incidencias.json"
-    campos = lambda dic: (
-        "<dl class=\"campos\">"
-        + "".join(f"<dt><code>{esc(k)}</code></dt><dd>{esc(v)}</dd>" for k, v in dic.items())
-        + "</dl>"
-    )
+
+    def campos(dic):
+        return (
+            "<dl class=\"campos\">"
+            + "".join(f"<dt><code>{esc(k)}</code></dt><dd>{esc(v)}</dd>" for k, v in dic.items())
+            + "</dl>"
+        )
+
     cuerpo = f"""<div class="datos"><nav class="mig" aria-label="Migas de pan"><a href="/">Inicio</a> › Datos abiertos</nav>
 <h1>{esc(titulo)}</h1>
 <p>Esta web publica en un único archivo JSON las obras, cortes, accidentes, retenciones y cortes de agua programados de Zaragoza, a partir de los datos del Ayuntamiento de Zaragoza y de la DGT. Cualquier persona, aplicación o asistente de inteligencia artificial puede usarlo, citando la fuente.</p>
@@ -847,93 +819,10 @@ def popup_aviso(i, nombre, hoy):
     )
 
 
-CSS_AGUA = """[hidden]{display:none!important}
-main #mapa{height:340px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.buscador{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0}
-.buscador .lbl{display:block;font-weight:600;margin-bottom:4px}
-.buscador input[type=search]{width:100%;font:inherit;font-size:16px;padding:10px 12px;min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
-.buscador input[type=search]:focus-visible{outline:3px solid var(--focus);outline-offset:1px}
-.resultados{margin:8px 0 0;font-size:14px;color:var(--mute);min-height:1.4em}
-.vacio{background:var(--panel);border:1px dashed var(--line);border-radius:10px;padding:14px;margin:12px 0}
-.vacio button{font:inherit;font-weight:600;min-height:44px;padding:6px 14px;border:1.5px solid var(--line);border-radius:99px;background:transparent;color:var(--ink);cursor:pointer}
-.vacio button:hover{background:var(--bg)}.vacio button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.lista li.click{position:relative;cursor:pointer}.lista li.click:hover{background:var(--bg)}
-.abrir{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer}
-.abrir::after{content:"";position:absolute;inset:0;border-radius:8px}
-.abrir:focus-visible{outline:none}.lista li:has(.abrir:focus-visible){outline:3px solid var(--focus);outline-offset:2px}
-.leaflet-popup-content-wrapper{background:var(--panel);color:var(--ink);border-radius:12px;padding:0;overflow:hidden;box-shadow:0 6px 24px #0006}
-.leaflet-popup-content{margin:0!important;width:min(240px,calc(100vw - 64px))!important;font:400 14px/1.3 Barlow,system-ui,sans-serif}
-.leaflet-popup-tip{background:var(--panel)}
-.leaflet-container a.leaflet-popup-close-button{top:4px;right:4px;width:32px;height:32px;font:400 22px/30px system-ui,sans-serif;color:var(--mute);border-radius:50%}
-.leaflet-container a.leaflet-popup-close-button:hover{background:var(--bg);color:var(--ink)}
-.leaflet-popup-content .pu{border-top:5px solid var(--c);padding:8px 12px 10px}.leaflet-popup-content .pu p{margin:4px 0 0}
-.pu-h{font:800 19px/1.1 "Barlow Condensed",system-ui,sans-serif;margin:0 30px 0 0}
-.leaflet-popup-content .pu .pu-via,.leaflet-popup-content .pu .pu-nota{font-size:13px;color:var(--mute)}
-.leaflet-popup-content .pu .pu-st{margin-top:6px}
-.leaflet-container a.pu-b{display:flex;align-items:center;justify-content:center;min-height:40px;margin-top:8px;border-radius:8px;background:var(--sign);color:#1d2024;font-weight:700;text-decoration:none}
-.leaflet-container a.pu-b:focus-visible{outline:3px solid var(--focus);outline-offset:2px}"""
-
-JS_AGUA = """<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script>
-(function(){'use strict';
-var PTS=__PTS__,C='__COLOR__';
-var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-var map=L.map('mapa');
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
-var capa=L.featureGroup().addTo(map),puntos={};
-PTS.forEach(function(p){
-  var m=L.marker([p.lat,p.lon],{title:p.n,alt:p.n,icon:L.divIcon({className:'',html:'<div class="pin" style="background:'+C+'">💧</div>',iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-14]})});
-  m.bindPopup(p.h,{maxWidth:260,minWidth:200,autoPanPaddingTopLeft:[52,12],autoPanPaddingBottomRight:[12,12]});
-  puntos[p.id]={m:m,l:p.tz?L.polyline(p.tz,{color:C,weight:6,opacity:.85}):null};
-});
-function pintar(ids){
-  capa.clearLayers();
-  ids.forEach(function(id){var x=puntos[id];if(x){capa.addLayer(x.m);if(x.l)capa.addLayer(x.l)}});
-  if(ids.length)map.fitBounds(capa.getBounds().pad(.2),{maxZoom:16,animate:!reduce});
-}
-pintar(PTS.map(function(p){return p.id}));
-
-var lis=[].slice.call(document.querySelectorAll('li[data-t]'));
-/* Cada celda de la lista abre su ficha en el mapa. El título pasa a ser un botón real (accesible con teclado y lector de pantalla)
-   y su ::after cubre toda la celda, así que un toque en cualquier parte de la celda lo activa. */
-lis.forEach(function(li){
-  var t=li.querySelector('.t');if(!t||!puntos[li.dataset.id])return;
-  var b=document.createElement('button');b.type='button';b.className='abrir';b.dataset.id=li.dataset.id;
-  b.appendChild(document.createTextNode(t.textContent));
-  var s=document.createElement('span');s.className='sr';s.textContent=': ver en el mapa';b.appendChild(s);
-  t.textContent='';t.appendChild(b);li.classList.add('click');
-});
-document.addEventListener('click',function(e){
-  var b=e.target.closest&&e.target.closest('.abrir');if(!b)return;
-  var x=puntos[b.dataset.id];if(!x||!capa.hasLayer(x.m))return;
-  document.getElementById('mapa').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
-  map.setView(x.m.getLatLng(),Math.max(map.getZoom(),16),{animate:!reduce});x.m.openPopup();
-});
-
-var form=document.getElementById('buscador');
-if(!form)return;
-var q=document.getElementById('q'),msg=document.getElementById('resultados'),vacio=document.getElementById('sin-resultados'),
-    secs=[].slice.call(document.querySelectorAll('section[data-grupo]'));
-var plano=function(s){return String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase()};
-function aplicar(){
-  var t=plano(q.value).split(/\\s+/).filter(Boolean),vis=[];
-  lis.forEach(function(li){
-    var ok=t.every(function(w){return li.dataset.t.indexOf(w)>-1});
-    li.hidden=!ok;if(ok)vis.push(li.dataset.id);
-  });
-  secs.forEach(function(s){s.hidden=!s.querySelector('li:not([hidden])')});
-  pintar(vis);
-  vacio.hidden=vis.length>0;
-  msg.textContent=vis.length===lis.length?lis.length+(lis.length===1?' aviso':' avisos'):'Mostrando '+vis.length+' de '+lis.length+(lis.length===1?' aviso':' avisos');
-}
-var espera;
-q.addEventListener('input',function(){clearTimeout(espera);espera=setTimeout(aplicar,150)});
-form.addEventListener('submit',function(e){e.preventDefault();aplicar()});
-document.getElementById('borrar-busqueda').addEventListener('click',function(){q.value='';aplicar();q.focus()});
-form.hidden=false;
-})();
-</script>"""
+# Estilos y script del buscador y el mapa de la página de cortes de agua.
+# En el script, __PTS__ (avisos en JSON) y __COLOR__ (color del tipo Suministro) se sustituyen al generar la página.
+CSS_AGUA = _plantilla("cortes_agua.css")
+JS_AGUA = _plantilla("cortes_agua.js.html")
 
 
 def pagina_cortes_agua(incs, BASE, actualizado, hoy, nombres=None):
@@ -1138,63 +1027,31 @@ def pagina_indice(vias, desc_p, BASE, actualizado):
     return plantilla(titulo, desc, canon, cuerpo, footer_primero=("Mapa", "/"))
 
 
-def main():
-    salida = Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
-    BASE = base_url()
-    d = json.loads(DATOS.read_text(encoding="utf-8"))
-    principales = json.loads(PRINCIPALES.read_text(encoding="utf-8"))
-    desc_p = {v["slug"]: v for v in principales}
-    try:
-        nombres = json.loads(NOMBRES.read_text(encoding="utf-8"))
-    except Exception:
-        nombres = {}
-    vias = clasificar(d.get("incidencias", []), principales, nombres)
-    try:
-        conocidas = json.loads(CONOCIDAS.read_text(encoding="utf-8"))
-    except Exception:
-        conocidas = {}
-    for s, v in vias.items():  # recordar calles con obra larga para no romper URLs
+def escribir(ruta, texto):
+    """Escribe un archivo de texto UTF-8."""
+    Path(ruta).write_text(texto, encoding="utf-8")
+
+
+def recordar_vias_conocidas(vias, conocidas):
+    """Añade a `conocidas` las calles no principales con página y crea en `vias` las que ya la tenían.
+
+    Una calle que tuvo página la conserva (con noindex si ya no hay obra larga) para no romper URLs.
+    """
+    for s, v in vias.items():
         if not v["principal"]:
             conocidas[s] = v["nombre"]
-    for s, n in conocidas.items():  # si antes tenían página, se mantiene (noindex si ya no hay obra larga)
+    for s, n in conocidas.items():
         vias.setdefault(s, {"nombre": n, "principal": False, "incidencias": []})
-    CONOCIDAS.parent.mkdir(exist_ok=True)
-    CONOCIDAS.write_text(json.dumps(dict(sorted(conocidas.items())), ensure_ascii=False, indent=1), encoding="utf-8")
+    return conocidas
 
-    act = d.get("actualizado", "")
-    lastmod = act[:10] if act else None
-    hoy = lastmod or datetime.date.today().isoformat()
-    try:
-        hist = json.loads(HISTORIAL.read_text(encoding="utf-8"))
-    except Exception:
-        hist = {}
-    hist = actualizar_historial(vias, hist, hoy)
-    HISTORIAL.write_text(json.dumps(hist, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
-    hermanas = [(v["slug"], v["nombre"]) for v in principales]
-    carpeta = salida / "vias"
-    carpeta.mkdir(parents=True, exist_ok=True)
-    for s, v in vias.items():
-        (carpeta / f"{s}.html").write_text(
-            pagina_via(
-                s,
-                v,
-                desc_p.get(s, {}),
-                BASE,
-                hermanas,
-                act,
-                () if es_carretera(s) else recientes(hist.get(s, {}), v["incidencias"]),
-                hoy,
-            ),
-            encoding="utf-8",
-        )
-    (carpeta / "index.html").write_text(pagina_indice(vias, desc_p, BASE, act), encoding="utf-8")
-    (salida / "cortes-de-agua-zaragoza.html").write_text(
-        pagina_cortes_agua(d.get("incidencias", []), BASE, act, hoy, nombres), encoding="utf-8"
-    )
 
-    def indexable(s, v):
-        return any(es_larga(i) for i in v["incidencias"]) or (v["principal"] and (v["incidencias"] or hist.get(s)))
+def indexable(s, v, hist):
+    """Una página de vía se indexa si tiene una obra larga o es principal con incidencias activas o recientes."""
+    return any(es_larga(i) for i in v["incidencias"]) or (v["principal"] and (v["incidencias"] or hist.get(s)))
 
+
+def urls_sitemap(vias, hist):
+    """(ruta, changefreq, priority) de las páginas del sitemap. Aviso legal y privacidad llevan noindex: no van."""
     urls = [
         ("/", "daily", "1.0"),
         ("/vias/", "daily", "0.8"),
@@ -1203,70 +1060,121 @@ def main():
         ("/datos.html", "hourly", "0.6"),
     ]
     urls += [
-        (f"/vias/{s}.html", "daily", "0.7" if v["principal"] else "0.5") for s, v in vias.items() if indexable(s, v)
+        (f"/vias/{s}.html", "daily", "0.7" if v["principal"] else "0.5")
+        for s, v in vias.items()
+        if indexable(s, v, hist)
     ]
+    return urls
+
+
+def sitemap_xml(BASE, urls, lastmod):
     lm = f"<lastmod>{lastmod}</lastmod>" if lastmod else ""
-    # Aviso legal y privacidad llevan noindex: no van al sitemap.
-    (salida / "sitemap.xml").write_text(
+    return (
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(
             f"  <url><loc>{BASE}{u}</loc>{lm}<changefreq>{c}</changefreq><priority>{p}</priority></url>\n"
             for u, c, p in urls
         )
-        + "</urlset>\n",
-        encoding="utf-8",
+        + "</urlset>\n"
     )
-    # Portada: sustituye el bloque <!--VIAS--> de la copia publicada para que ninguna página quede huérfana
+
+
+def _lista_vias(items):
+    return (
+        '<ul class="vias">'
+        + "".join(f'<li><a href="/vias/{esc(s)}.html">{esc(n)}</a></li>' for s, n in items)
+        + "</ul>"
+    )
+
+
+def _sustituir_bloque(h, marca, contenido):
+    """Sustituye lo que haya entre <!--MARCA--> y <!--/MARCA--> en el HTML de la portada."""
+    return re.sub(
+        rf"<!--{marca}-->.*?<!--/{marca}-->",
+        lambda m: f"<!--{marca}-->" + contenido + f"<!--/{marca}-->",
+        h,
+        flags=re.S,
+    )
+
+
+def rellenar_portada(h, vias, hermanas, incidencias, nombres, act, hoy):
+    """Rellena los bloques de la copia publicada de index.html para que buscadores y lectores sin JS vean datos reales:
+    <!--VIAS--> (enlaces a las vías, para que ninguna página quede huérfana), <!--INC-->, <!--AGUA-->,
+    el párrafo #resumen y la fecha de #estado."""
+    largas = [
+        (s, v["nombre"])
+        for s, v in sorted(vias.items(), key=lambda x: x[1]["nombre"])
+        if not v["principal"] and any(es_larga(i) for i in v["incidencias"])
+    ]
+    enlaces = (
+        "<p>Incidencias de cada vía por separado. Vías principales:</p>"
+        + _lista_vias(hermanas)
+        + ("<p>Obras de larga duración en otras calles:</p>" + _lista_vias(largas) if largas else "")
+        + '<p><a href="/vias/">Ver todas las vías</a></p>'
+    )
+    h = _sustituir_bloque(h, "VIAS", enlaces)
+    h = _sustituir_bloque(h, "INC", bloque_portada(vias, hoy=hoy))
+    h = _sustituir_bloque(h, "AGUA", bloque_agua(incidencias, nombres, hoy=hoy))
+    h = re.sub(
+        r'(<p id="resumen">).*?(</p>)',
+        lambda m: m.group(1) + esc(resumen("Zaragoza", incidencias)) + m.group(2),
+        h,
+        count=1,
+        flags=re.S,
+    )
+    if act:
+        h = h.replace(
+            '<span id="estado">Cargando…</span>', f'<span id="estado">Actualizado {esc(fecha_hora(act))}</span>', 1
+        )
+    return h
+
+
+def main():
+    salida = Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
+    BASE = base_url()
+    d = json.loads(DATOS.read_text(encoding="utf-8"))
+    incidencias = d.get("incidencias", [])
+    principales = json.loads(PRINCIPALES.read_text(encoding="utf-8"))
+    desc_p = {v["slug"]: v for v in principales}
+    nombres = leer_json(NOMBRES, {})
+
+    # Vías: principales, calles con obra larga y las que ya tenían página (data/vias_conocidas.json)
+    vias = clasificar(incidencias, principales, nombres)
+    conocidas = recordar_vias_conocidas(vias, leer_json(CONOCIDAS, {}))
+    CONOCIDAS.parent.mkdir(exist_ok=True)
+    escribir(CONOCIDAS, json.dumps(dict(sorted(conocidas.items())), ensure_ascii=False, indent=1))
+
+    # Historial de incidencias finalizadas por vía (data/historial_vias.json)
+    act = d.get("actualizado", "")
+    lastmod = act[:10] if act else None
+    hoy = lastmod or datetime.date.today().isoformat()
+    hist = actualizar_historial(vias, leer_json(HISTORIAL, {}), hoy)
+    escribir(HISTORIAL, json.dumps(hist, ensure_ascii=False, indent=1, sort_keys=True))
+
+    # Páginas de vías, índice de vías y cortes de agua
+    hermanas = [(v["slug"], v["nombre"]) for v in principales]
+    carpeta = salida / "vias"
+    carpeta.mkdir(parents=True, exist_ok=True)
+    for s, v in vias.items():
+        rec = () if es_carretera(s) else recientes(hist.get(s, {}), v["incidencias"])
+        escribir(carpeta / f"{s}.html", pagina_via(s, v, desc_p.get(s, {}), BASE, hermanas, act, rec, hoy))
+    escribir(carpeta / "index.html", pagina_indice(vias, desc_p, BASE, act))
+    escribir(salida / "cortes-de-agua-zaragoza.html", pagina_cortes_agua(incidencias, BASE, act, hoy, nombres))
+
+    urls = urls_sitemap(vias, hist)
+    escribir(salida / "sitemap.xml", sitemap_xml(BASE, urls, lastmod))
+
     portada = salida / "index.html"
     if portada.exists():
         h = portada.read_text(encoding="utf-8")
-        enl = lambda items: (
-            '<ul class="vias">'
-            + "".join(f'<li><a href="/vias/{esc(s)}.html">{esc(n)}</a></li>' for s, n in items)
-            + "</ul>"
-        )
-        largas = [
-            (s, v["nombre"])
-            for s, v in sorted(vias.items(), key=lambda x: x[1]["nombre"])
-            if not v["principal"] and any(es_larga(i) for i in v["incidencias"])
-        ]
-        nuevo = (
-            "<p>Incidencias de cada vía por separado. Vías principales:</p>"
-            + enl(hermanas)
-            + ("<p>Obras de larga duración en otras calles:</p>" + enl(largas) if largas else "")
-            + '<p><a href="/vias/">Ver todas las vías</a></p>'
-        )
-        h2 = re.sub(r"<!--VIAS-->.*?<!--/VIAS-->", lambda m: "<!--VIAS-->" + nuevo + "<!--/VIAS-->", h, flags=re.S)
-        h2 = re.sub(
-            r"<!--INC-->.*?<!--/INC-->",
-            lambda m: "<!--INC-->" + bloque_portada(vias, hoy=hoy) + "<!--/INC-->",
-            h2,
-            flags=re.S,
-        )
-        todas = d.get("incidencias", [])
-        h2 = re.sub(
-            r"<!--AGUA-->.*?<!--/AGUA-->",
-            lambda m: "<!--AGUA-->" + bloque_agua(todas, nombres, hoy=hoy) + "<!--/AGUA-->",
-            h2,
-            flags=re.S,
-        )
-        h2 = re.sub(
-            r'(<p id="resumen">).*?(</p>)',
-            lambda m: m.group(1) + esc(resumen("Zaragoza", todas)) + m.group(2),
-            h2,
-            count=1,
-            flags=re.S,
-        )
-        if act:
-            h2 = h2.replace(
-                '<span id="estado">Cargando…</span>', f'<span id="estado">Actualizado {esc(fecha_hora(act))}</span>', 1
-            )
-        portada.write_text(h2, encoding="utf-8")
+        escribir(portada, rellenar_portada(h, vias, hermanas, incidencias, nombres, act, hoy))
+
     # Datos abiertos para buscadores y agentes de IA: robots.txt (dominio del CNAME), llms.txt y datos.html
-    n_inc = len(d.get("incidencias", []))
-    (salida / "robots.txt").write_text(robots_txt(BASE), encoding="utf-8")
-    (salida / "llms.txt").write_text(llms_txt(BASE, act, n_inc), encoding="utf-8")
-    (salida / "datos.html").write_text(pagina_datos(BASE, act, n_inc), encoding="utf-8")
+    n_inc = len(incidencias)
+    escribir(salida / "robots.txt", robots_txt(BASE))
+    escribir(salida / "llms.txt", llms_txt(BASE, act, n_inc))
+    escribir(salida / "datos.html", pagina_datos(BASE, act, n_inc))
+
     n_p = sum(v["principal"] for v in vias.values())
     print(
         f"OK: {len(vias)} páginas de vía ({n_p} principales, {len(vias) - n_p} dinámicas), {len(urls)} URLs en sitemap"

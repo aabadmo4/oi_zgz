@@ -1,0 +1,26 @@
+[hidden]{display:none!important}
+main #mapa{height:340px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.buscador{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0}
+.buscador .lbl{display:block;font-weight:600;margin-bottom:4px}
+.buscador input[type=search]{width:100%;font:inherit;font-size:16px;padding:10px 12px;min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.buscador input[type=search]:focus-visible{outline:3px solid var(--focus);outline-offset:1px}
+.resultados{margin:8px 0 0;font-size:14px;color:var(--mute);min-height:1.4em}
+.vacio{background:var(--panel);border:1px dashed var(--line);border-radius:10px;padding:14px;margin:12px 0}
+.vacio button{font:inherit;font-weight:600;min-height:44px;padding:6px 14px;border:1.5px solid var(--line);border-radius:99px;background:transparent;color:var(--ink);cursor:pointer}
+.vacio button:hover{background:var(--bg)}.vacio button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.lista li.click{position:relative;cursor:pointer}.lista li.click:hover{background:var(--bg)}
+.abrir{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.abrir::after{content:"";position:absolute;inset:0;border-radius:8px}
+.abrir:focus-visible{outline:none}.lista li:has(.abrir:focus-visible){outline:3px solid var(--focus);outline-offset:2px}
+.leaflet-popup-content-wrapper{background:var(--panel);color:var(--ink);border-radius:12px;padding:0;overflow:hidden;box-shadow:0 6px 24px #0006}
+.leaflet-popup-content{margin:0!important;width:min(240px,calc(100vw - 64px))!important;font:400 14px/1.3 Barlow,system-ui,sans-serif}
+.leaflet-popup-tip{background:var(--panel)}
+.leaflet-container a.leaflet-popup-close-button{top:4px;right:4px;width:32px;height:32px;font:400 22px/30px system-ui,sans-serif;color:var(--mute);border-radius:50%}
+.leaflet-container a.leaflet-popup-close-button:hover{background:var(--bg);color:var(--ink)}
+.leaflet-popup-content .pu{border-top:5px solid var(--c);padding:8px 12px 10px}.leaflet-popup-content .pu p{margin:4px 0 0}
+.pu-h{font:800 19px/1.1 "Barlow Condensed",system-ui,sans-serif;margin:0 30px 0 0}
+.leaflet-popup-content .pu .pu-via,.leaflet-popup-content .pu .pu-nota{font-size:13px;color:var(--mute)}
+.leaflet-popup-content .pu .pu-st{margin-top:6px}
+.leaflet-container a.pu-b{display:flex;align-items:center;justify-content:center;min-height:40px;margin-top:8px;border-radius:8px;background:var(--sign);color:#1d2024;font-weight:700;text-decoration:none}
+.leaflet-container a.pu-b:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
