@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T13:01+01:00",
+ "actualizado": "2026-12-06T14:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 54,
-   "ultima_ok": "2026-12-06T13:01+01:00"
+   "ultima_ok": "2026-12-06T14:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 0,
-   "ultima_ok": "2026-12-06T13:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-06T14:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -881,6 +881,62 @@
    "lon": -0.8946807,
    "precision": "portal",
    "nombre": "Avenida de Valencia"
+  },
+  {
+   "id": "dgt-30765689",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 13.757 · sentido decreciente · orientación norte",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-06",
+   "fin": null,
+   "lat": 41.67476,
+   "lon": -0.83525,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30765760",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-23",
+   "via": "pk 295.019 · sentido creciente · orientación noroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-06",
+   "fin": null,
+   "lat": 41.70716,
+   "lon": -0.8434,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30766085",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 312.946 · sentido decreciente · orientación sur",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-06",
+   "fin": null,
+   "lat": 41.64194,
+   "lon": -0.9713,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30766105",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 22.518 · sentido creciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-06",
+   "fin": null,
+   "lat": 41.61368,
+   "lon": -0.87146,
+   "precision": "exacta"
   }
  ]
 }
