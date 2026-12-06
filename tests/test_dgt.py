@@ -1,15 +1,24 @@
-import os, sys, unittest
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
-from lxml import etree
-import actualizar_datos as a
+import os
+import sys
+import unittest
 
-NS = ('xmlns:sit="http://levelC/schema/3/situation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" '
-      'xmlns:com="http://levelC/schema/3/common"')
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
+import actualizar_datos as a
+from lxml import etree
+
+NS = (
+    'xmlns:sit="http://levelC/schema/3/situation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" '
+    'xmlns:com="http://levelC/schema/3/common"'
+)
 
 
 def rec(causa, gestion=None, xsi="sit:RoadOrCarriagewayOrLaneManagement"):
-    g = f"<sit:roadOrCarriagewayOrLaneManagementType>{gestion}</sit:roadOrCarriagewayOrLaneManagementType>" if gestion else ""
-    x = (f'<sit:situationRecord {NS} xsi:type="{xsi}" id="1"><sit:cause><sit:causeType>{causa}</sit:causeType></sit:cause>{g}</sit:situationRecord>')
+    g = (
+        f"<sit:roadOrCarriagewayOrLaneManagementType>{gestion}</sit:roadOrCarriagewayOrLaneManagementType>"
+        if gestion
+        else ""
+    )
+    x = f'<sit:situationRecord {NS} xsi:type="{xsi}" id="1"><sit:cause><sit:causeType>{causa}</sit:causeType></sit:cause>{g}</sit:situationRecord>'
     r = etree.fromstring(x)
     xp = lambda rec_, q: [t.strip() for t in rec_.xpath(q) if t.strip()]
     crudo = (r.get(a.XSI) or "") + " " + " ".join(xp(r, ".//text()"))

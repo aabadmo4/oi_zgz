@@ -1,0 +1,28 @@
+# Configuración de herramientas. El proyecto no se empaqueta: los scripts se ejecutan directamente
+# (python scripts/actualizar_datos.py, python scripts/generar_paginas.py).
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+extend-exclude = ["_site"]
+
+[tool.ruff.lint]
+select = [
+  "E",    # pycodestyle
+  "W",    # pycodestyle (avisos)
+  "F",    # pyflakes
+  "I",    # orden de imports
+  "B",    # bugbear
+  "UP",   # sintaxis moderna de Python
+  "SIM",  # simplificaciones
+]
+ignore = [
+  "E501",  # líneas largas: el formateador decide; quedan textos y plantillas HTML largos a propósito
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Los tests añaden scripts/ al path antes de importar los módulos
+"tests/*" = ["E402"]
+
+[tool.ruff.format]
+quote-style = "preserve"

@@ -10,17 +10,33 @@
 
 Genera también sitemap.xml, robots.txt, llms.txt y datos.html. Sin red ni dependencias externas. Uso: python scripts/generar_paginas.py [carpeta_salida=_site]
 """
-import sys, re, json, html, unicodedata, datetime
+
+import datetime
+import html
+import json
+import re
+import sys
+import unicodedata
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-DATOS, PRINCIPALES, CONOCIDAS = RAIZ / "data/incidencias.json", RAIZ / "config/vias_principales.json", RAIZ / "data/vias_conocidas.json"
+DATOS, PRINCIPALES, CONOCIDAS = (
+    RAIZ / "data/incidencias.json",
+    RAIZ / "config/vias_principales.json",
+    RAIZ / "data/vias_conocidas.json",
+)
 NOMBRES = RAIZ / "config/nombres_vias.json"
 HISTORIAL = RAIZ / "data/historial_vias.json"
 DIAS_HISTORIAL = 30  # cuánto tiempo se muestran las incidencias ya finalizadas en la página de la vía
 UMBRAL_DIAS = 60  # duración mínima (inicio→fin) para crear página propia de una calle no principal
-TIPOS = {"Corte": ("⛔", "#ff6b5e"), "Obras": ("🚧", "#ffc400"), "Accidente": ("💥", "#ff9a3c"),
-         "Retención": ("🚦", "#e9d27a"), "Suministro": ("💧", "#5ec8f2"), "Otros": ("⚠️", "#c9ced3")}
+TIPOS = {
+    "Corte": ("⛔", "#ff6b5e"),
+    "Obras": ("🚧", "#ffc400"),
+    "Accidente": ("💥", "#ff9a3c"),
+    "Retención": ("🚦", "#e9d27a"),
+    "Suministro": ("💧", "#5ec8f2"),
+    "Otros": ("⚠️", "#c9ced3"),
+}
 VEHICULO_DETENIDO = "🚗"  # aviso DGT «Vehículo detenido» (tipo Otros); el tráfico lento (Retención) usa 🚦
 
 
@@ -32,7 +48,20 @@ def visual(i):
     return e, c
 
 
-MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+MESES = [
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio",
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre",
+]
 esc = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 
 
@@ -55,10 +84,12 @@ def base_url():
 def og_imagen():
     """Etiquetas de imagen para compartir (Facebook, X, WhatsApp...). El JPG está en la raíz del repo."""
     u = base_url() + "/obraseincidenciaszaragoza.jpg"
-    return (f'<meta property="og:image" content="{u}"><meta property="og:image:type" content="image/jpeg">'
-            f'<meta property="og:image:width" content="1424"><meta property="og:image:height" content="752">'
-            f'<meta property="og:image:alt" content="Mapa de obras e incidencias en Zaragoza">'
-            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{u}">')
+    return (
+        f'<meta property="og:image" content="{u}"><meta property="og:image:type" content="image/jpeg">'
+        f'<meta property="og:image:width" content="1424"><meta property="og:image:height" content="752">'
+        f'<meta property="og:image:alt" content="Mapa de obras e incidencias en Zaragoza">'
+        f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{u}">'
+    )
 
 
 def fecha(s):
@@ -120,7 +151,11 @@ def estado_html(i, hoy=None):
     k, t, r = estado(i, hoy)
     if not t:
         return esc(r)
-    pill = f'<span class="est est-{k}">{esc(t)}</span>' if k in ("prox", "fin", "hoy") else f'<strong class="est-curso">{esc(t)}</strong>'
+    pill = (
+        f'<span class="est est-{k}">{esc(t)}</span>'
+        if k in ("prox", "fin", "hoy")
+        else f'<strong class="est-curso">{esc(t)}</strong>'
+    )
     return pill + (f" {esc(r)}" if r else "")
 
 
@@ -162,7 +197,12 @@ def dur_texto(i):
 def nombre_calle(titulo):
     """'BLANCO CORDERO (DR.), 11' -> 'Blanco Cordero (Dr.)'. Quita el número de portal."""
     n = str(titulo).split(",")[0].strip()
-    return " ".join(w if w.lower() not in ("de", "del", "la", "las", "los", "el", "y") else w.lower() for w in n.title().split()) or "Vía sin nombre"
+    return (
+        " ".join(
+            w if w.lower() not in ("de", "del", "la", "las", "los", "el", "y") else w.lower() for w in n.title().split()
+        )
+        or "Vía sin nombre"
+    )
 
 
 def clasificar(incs, principales, nombres=None):
@@ -198,7 +238,9 @@ def actualizar_historial(vias, hist, hoy):
     for sl, v in vias.items():
         h = hist.setdefault(sl, {})
         for i in v["incidencias"]:
-            h[i["id"]] = {k: i.get(k) for k in ("id", "tipo", "fuente", "titulo", "via", "detalle", "inicio", "fin")} | {"visto": hoy}
+            h[i["id"]] = {
+                k: i.get(k) for k in ("id", "tipo", "fuente", "titulo", "via", "detalle", "inicio", "fin")
+            } | {"visto": hoy}
     lim = (datetime.date.fromisoformat(hoy) - datetime.timedelta(days=DIAS_HISTORIAL)).isoformat()
     for sl in list(hist):
         hist[sl] = {k: r for k, r in hist[sl].items() if r.get("visto", "") >= lim}
@@ -219,8 +261,11 @@ def recientes(hist_via, activas):
     clave = lambda r: (r.get("titulo"), r.get("tipo"), r.get("via"), r.get("detalle"), r.get("inicio"))
     vistas = {clave(i) for i in activas}
     out = []
-    for r in sorted((r for k, r in hist_via.items() if k not in ids and r.get("tipo") != "Otros"),
-                    key=lambda r: r.get("visto", ""), reverse=True):
+    for r in sorted(
+        (r for k, r in hist_via.items() if k not in ids and r.get("tipo") != "Otros"),
+        key=lambda r: r.get("visto", ""),
+        reverse=True,
+    ):
         if clave(r) not in vistas:
             vistas.add(clave(r))
             out.append(r)
@@ -246,7 +291,9 @@ def es_agua(i):
 
 def nombre_corte(i, nombres=None):
     """'AMERICA AVENIDA DE, 68' -> 'Avenida de America'; 'C/ AMBROSIO DEL RUSTE' -> 'Calle Ambrosio del Ruste'; 'ITALIA, 16' -> 'Calle Italia'."""
-    if str(i.get("nombre") or "").strip():  # nombre ya corregido/geocodificado en actualizar_datos.py (el mismo que ve la lista general)
+    if str(
+        i.get("nombre") or ""
+    ).strip():  # nombre ya corregido/geocodificado en actualizar_datos.py (el mismo que ve la lista general)
         return str(i["nombre"]).strip()
     raw = re.sub(r"^(C/|CL\.?)\s*", "", str(i["titulo"]).split(",")[0].strip().upper())
     m = re.match(rf"^(.*?)\s+({TIPOS_VIA})\s+(DE LA|DEL|DE LOS|DE LAS|DE)$", raw)
@@ -265,12 +312,20 @@ def bloque_agua(incs, nombres=None, limite=6, hoy=None):
     for i in avisos[:limite]:
         linea = " · ".join(x for x in [esc(i.get("via", "")), esc(i.get("detalle", ""))] if x)
         est = estado_html(i, hoy)
-        out += (f'<li><span aria-hidden="true">💧</span> <strong>{esc(titulo_ficha(i, nombre_corte(i, nombres)))}</strong>'
-                + (f'<br><span class="mute">{est}</span>' if est else "") + (f'<br><span class="mute">{linea}</span>' if linea else "") + "</li>")
+        out += (
+            f'<li><span aria-hidden="true">💧</span> <strong>{esc(titulo_ficha(i, nombre_corte(i, nombres)))}</strong>'
+            + (f'<br><span class="mute">{est}</span>' if est else "")
+            + (f'<br><span class="mute">{linea}</span>' if linea else "")
+            + "</li>"
+        )
     n = len(avisos)
     if n:
         cab = f"<p>Hay {n} {'aviso' if n == 1 else 'avisos'} de cortes de agua programados en Zaragoza.</p>"
-        mas = f"Ver los {n} cortes de agua, con mapa y horarios" if n > limite else "Ver los cortes de agua con mapa y horarios"
+        mas = (
+            f"Ver los {n} cortes de agua, con mapa y horarios"
+            if n > limite
+            else "Ver los cortes de agua con mapa y horarios"
+        )
         cuerpo = cab + f'<ul class="inc">{out}</ul>'
     else:
         mas = "Consultar los cortes de agua programados"
@@ -296,8 +351,11 @@ def bloque_portada(vias, limite=15, hoy=None):
         t = f'<a href="/vias/{esc(sl)}.html">{t}</a>' if sl else t
         linea = " · ".join(x for x in [esc(i["tipo"]), esc(i["fuente"])] if x)
         est = estado_html(i, hoy)
-        out += (f'<li><span aria-hidden="true">{e}</span> <strong>{t}</strong>'
-                + (f'<br><span class="mute">{est}</span>' if est else "") + f'<br><span class="mute">{linea}</span></li>')
+        out += (
+            f'<li><span aria-hidden="true">{e}</span> <strong>{t}</strong>'
+            + (f'<br><span class="mute">{est}</span>' if est else "")
+            + f'<br><span class="mute">{linea}</span></li>'
+        )
     return f'<ul class="inc">{out}</ul>' if out else "<p>Ahora mismo no hay incidencias activas registradas.</p>"
 
 
@@ -356,28 +414,51 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 # ---------- Datos abiertos: robots.txt, llms.txt y datos.html (para buscadores y agentes de IA) ----------
 LICENCIA = "CC BY 4.0"
 LICENCIA_URL = "https://creativecommons.org/licenses/by/4.0/deed.es"
-ATRIBUCION = ("Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). "
-              "Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. "
-              "El Ayuntamiento y la DGT no avalan este servicio.")  # mismo texto que LICENCIA_DATOS en actualizar_datos.py (lo vigila un test)
+ATRIBUCION = (
+    "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). "
+    "Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. "
+    "El Ayuntamiento y la DGT no avalan este servicio."
+)  # mismo texto que LICENCIA_DATOS en actualizar_datos.py (lo vigila un test)
 
 # Datasets de origen (isBasedOn del marcado Dataset). Search Console exige "description" en cada Dataset
 # (error) y recomienda "license" y "creator" (aviso), también en los anidados.
 FUENTES_DATASET = [
-    {"@type": "Dataset", "name": "Incidencias de vía pública - Ayuntamiento de Zaragoza",
-     "description": ("Relación de incidencias (cortes de agua, cortes de tráfico y otras afecciones importantes) en las calles "
-                     "y viales de la ciudad de Zaragoza, publicada como datos abiertos por el Ayuntamiento de Zaragoza."),
-     "url": "https://www.zaragoza.es/sede/portal/datos-abiertos/servicio/catalogo/67",
-     "license": "https://www.zaragoza.es/sede/portal/aviso-legal",
-     "creator": {"@type": "Organization", "name": "Ayuntamiento de Zaragoza", "url": "https://www.zaragoza.es"}},
-    {"@type": "Dataset", "name": "Incidencias DGT (Punto de Acceso Nacional)",
-     "description": ("Incidencias de tráfico en la red estatal de carreteras de España, excepto Cataluña y País Vasco, en formato "
-                     "DATEX II, publicadas por la Dirección General de Tráfico en el Punto de Acceso Nacional."),
-     "url": "https://nap.dgt.es/en/dataset/incidencias-dgt-datex2-v3-7",
-     "license": "https://creativecommons.org/licenses/by/4.0/",
-     "creator": {"@type": "Organization", "name": "Dirección General de Tráfico (DGT)", "url": "https://www.dgt.es"}},
+    {
+        "@type": "Dataset",
+        "name": "Incidencias de vía pública - Ayuntamiento de Zaragoza",
+        "description": (
+            "Relación de incidencias (cortes de agua, cortes de tráfico y otras afecciones importantes) en las calles "
+            "y viales de la ciudad de Zaragoza, publicada como datos abiertos por el Ayuntamiento de Zaragoza."
+        ),
+        "url": "https://www.zaragoza.es/sede/portal/datos-abiertos/servicio/catalogo/67",
+        "license": "https://www.zaragoza.es/sede/portal/aviso-legal",
+        "creator": {"@type": "Organization", "name": "Ayuntamiento de Zaragoza", "url": "https://www.zaragoza.es"},
+    },
+    {
+        "@type": "Dataset",
+        "name": "Incidencias DGT (Punto de Acceso Nacional)",
+        "description": (
+            "Incidencias de tráfico en la red estatal de carreteras de España, excepto Cataluña y País Vasco, en formato "
+            "DATEX II, publicadas por la Dirección General de Tráfico en el Punto de Acceso Nacional."
+        ),
+        "url": "https://nap.dgt.es/en/dataset/incidencias-dgt-datex2-v3-7",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creator": {"@type": "Organization", "name": "Dirección General de Tráfico (DGT)", "url": "https://www.dgt.es"},
+    },
 ]
-AGENTES_IA = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
-              "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "CCBot"]
+AGENTES_IA = [
+    "GPTBot",
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "ClaudeBot",
+    "Claude-SearchBot",
+    "Claude-User",
+    "PerplexityBot",
+    "Perplexity-User",
+    "Google-Extended",
+    "Applebot-Extended",
+    "CCBot",
+]
 # Campos de cada incidencia en data/incidencias.json (un test comprueba que no falte ninguno)
 CAMPOS = {
     "id": "Identificador estable. Empieza por zgz- (Ayuntamiento) o dgt- (DGT). Sirve para enlazar: /#<id>.",
@@ -411,8 +492,10 @@ def robots_txt(BASE):
     """robots.txt: todo permitido. Se nombran los rastreadores y agentes de IA para dejar claro que son bienvenidos.
     No se bloquean las páginas noindex: Google debe poder rastrearlas para ver la etiqueta noindex y retirarlas del índice."""
     ia = "".join(f"User-agent: {a}\n" for a in AGENTES_IA)
-    return (f"User-agent: *\nAllow: /\n\n# Rastreadores y agentes de IA bienvenidos. Datos abiertos: {BASE}/datos.html y {BASE}/llms.txt\n"
-            f"{ia}Allow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+    return (
+        f"User-agent: *\nAllow: /\n\n# Rastreadores y agentes de IA bienvenidos. Datos abiertos: {BASE}/datos.html y {BASE}/llms.txt\n"
+        f"{ia}Allow: /\n\nSitemap: {BASE}/sitemap.xml\n"
+    )
 
 
 def llms_txt(BASE, act, n):
@@ -444,10 +527,16 @@ Datos tratados bajo {LICENCIA} ({LICENCIA_URL}). Los datos originales mantienen 
 def pagina_datos(BASE, act, n):
     canon = f"{BASE}/datos.html"
     titulo = "Datos abiertos de obras e incidencias en Zaragoza (JSON)"
-    desc = ("Incidencias de la vía pública de Zaragoza en JSON: obras, cortes de tráfico, accidentes, retenciones y cortes de agua programados. "
-            "Actualizado cada hora, con licencia CC BY 4.0 y documentación de cada campo.")
+    desc = (
+        "Incidencias de la vía pública de Zaragoza en JSON: obras, cortes de tráfico, accidentes, retenciones y cortes de agua programados. "
+        "Actualizado cada hora, con licencia CC BY 4.0 y documentación de cada campo."
+    )
     url_json = f"{BASE}/data/incidencias.json"
-    campos = lambda dic: "<dl class=\"campos\">" + "".join(f"<dt><code>{esc(k)}</code></dt><dd>{esc(v)}</dd>" for k, v in dic.items()) + "</dl>"
+    campos = lambda dic: (
+        "<dl class=\"campos\">"
+        + "".join(f"<dt><code>{esc(k)}</code></dt><dd>{esc(v)}</dd>" for k, v in dic.items())
+        + "</dl>"
+    )
     cuerpo = f"""<div class="datos"><nav class="mig" aria-label="Migas de pan"><a href="/">Inicio</a> › Datos abiertos</nav>
 <h1>{esc(titulo)}</h1>
 <p>Esta web publica en un único archivo JSON las obras, cortes, accidentes, retenciones y cortes de agua programados de Zaragoza, a partir de los datos del Ayuntamiento de Zaragoza y de la DGT. Cualquier persona, aplicación o asistente de inteligencia artificial puede usarlo, citando la fuente.</p>
@@ -472,35 +561,90 @@ def pagina_datos(BASE, act, n):
 <blockquote>{esc(ATRIBUCION)}</blockquote>
 <p>Información orientativa, no oficial: puede contener errores u omisiones y las ubicaciones pueden ser aproximadas. Obedece siempre la señalización.</p>
 <p>Resumen para asistentes de IA: <a href="/llms.txt">llms.txt</a>.</p></div>"""
-    ld = ld_json({"@context": "https://schema.org", "@graph": [
-        {"@type": "WebPage", "@id": canon, "url": canon, "name": titulo, "inLanguage": "es-ES", "description": desc},
-        {"@type": "Dataset", "@id": canon + "#dataset", "name": "Obras e incidencias de la vía pública de Zaragoza",
-         "description": ("Incidencias activas y programadas en la vía pública de Zaragoza: obras, cortes de tráfico, accidentes, retenciones y cortes de agua. "
-                         "Incluye ubicación, tipo, fechas de inicio y fin, y fuente (Ayuntamiento de Zaragoza o DGT). Se actualiza cada hora."),
-         "url": canon, "inLanguage": "es-ES", "isAccessibleForFree": True, "license": LICENCIA_URL, "creditText": ATRIBUCION,
-         "keywords": ["Zaragoza", "obras", "incidencias", "cortes de tráfico", "cortes de agua", "movilidad", "datos abiertos"],
-         "spatialCoverage": {"@type": "Place", "name": "Zaragoza, España"},
-         "creator": {"@type": "Organization", "name": "Obras e Incidencias Zaragoza", "url": BASE + "/"},
-         "isBasedOn": FUENTES_DATASET,
-         "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": url_json}],
-         **({"dateModified": act} if act else {})},
-        {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Inicio", "item": BASE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Datos abiertos", "item": canon}]}]})
-    extra = f'<link rel="alternate" type="application/json" href="/data/incidencias.json" title="Incidencias en Zaragoza (JSON)">'
+    ld = ld_json(
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebPage",
+                    "@id": canon,
+                    "url": canon,
+                    "name": titulo,
+                    "inLanguage": "es-ES",
+                    "description": desc,
+                },
+                {
+                    "@type": "Dataset",
+                    "@id": canon + "#dataset",
+                    "name": "Obras e incidencias de la vía pública de Zaragoza",
+                    "description": (
+                        "Incidencias activas y programadas en la vía pública de Zaragoza: obras, cortes de tráfico, accidentes, retenciones y cortes de agua. "
+                        "Incluye ubicación, tipo, fechas de inicio y fin, y fuente (Ayuntamiento de Zaragoza o DGT). Se actualiza cada hora."
+                    ),
+                    "url": canon,
+                    "inLanguage": "es-ES",
+                    "isAccessibleForFree": True,
+                    "license": LICENCIA_URL,
+                    "creditText": ATRIBUCION,
+                    "keywords": [
+                        "Zaragoza",
+                        "obras",
+                        "incidencias",
+                        "cortes de tráfico",
+                        "cortes de agua",
+                        "movilidad",
+                        "datos abiertos",
+                    ],
+                    "spatialCoverage": {"@type": "Place", "name": "Zaragoza, España"},
+                    "creator": {"@type": "Organization", "name": "Obras e Incidencias Zaragoza", "url": BASE + "/"},
+                    "isBasedOn": FUENTES_DATASET,
+                    "distribution": [
+                        {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": url_json}
+                    ],
+                    **({"dateModified": act} if act else {}),
+                },
+                {
+                    "@type": "BreadcrumbList",
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": BASE + "/"},
+                        {"@type": "ListItem", "position": 2, "name": "Datos abiertos", "item": canon},
+                    ],
+                },
+            ],
+        }
+    )
+    extra = '<link rel="alternate" type="application/json" href="/data/incidencias.json" title="Incidencias en Zaragoza (JSON)">'
     return plantilla(titulo, desc, canon, cuerpo, "index,follow", extra, ld)
 
 
 def pie_html(primero=("Incidencias", "/vias/")):
     """Pie común a todas las páginas: primer enlace configurable (Incidencias → /vias/, o Mapa → / en el listado de vías)."""
-    items = [(primero[1], primero[0]), ("/cortes-de-agua-zaragoza.html", "Cortes de agua"), ("/datos.html", "Datos abiertos"), ("/acerca.html", "Acerca de"),
-             ("/avisolegal.html", "Aviso legal"), ("/privacidad.html", "Privacidad y cookies")]
+    items = [
+        (primero[1], primero[0]),
+        ("/cortes-de-agua-zaragoza.html", "Cortes de agua"),
+        ("/datos.html", "Datos abiertos"),
+        ("/acerca.html", "Acerca de"),
+        ("/avisolegal.html", "Aviso legal"),
+        ("/privacidad.html", "Privacidad y cookies"),
+    ]
     nav = " · ".join(f'<a href="{h}">{t}</a>' for h, t in items)
-    return (f'<footer><nav aria-label="Información legal">{nav}</nav>'
-            '<div>© 2026 Obras e Incidencias Zaragoza - TechECS_EU. Información orientativa, no oficial: obedece siempre la señalización.</div></footer>')
+    return (
+        f'<footer><nav aria-label="Información legal">{nav}</nav>'
+        '<div>© 2026 Obras e Incidencias Zaragoza - TechECS_EU. Información orientativa, no oficial: obedece siempre la señalización.</div></footer>'
+    )
 
 
-def plantilla(titulo, desc, canon, cuerpo, robots="index,follow", extra_head="", ld="", scripts="", footer_primero=("Incidencias", "/vias/")):
+def plantilla(
+    titulo,
+    desc,
+    canon,
+    cuerpo,
+    robots="index,follow",
+    extra_head="",
+    ld="",
+    scripts="",
+    footer_primero=("Incidencias", "/vias/"),
+):
     return f"""<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -544,11 +688,19 @@ def anuncio(tipo):
 
 
 def ld_json(obj):
-    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+    return (
+        '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+    )
 
 
-NOMBRE_TIPO = {"Corte": ("corte", "cortes"), "Obras": ("obra", "obras"), "Accidente": ("accidente", "accidentes"),
-               "Retención": ("retención", "retenciones"), "Suministro": ("corte de suministro", "cortes de suministro"), "Otros": ("otra incidencia", "otras incidencias")}
+NOMBRE_TIPO = {
+    "Corte": ("corte", "cortes"),
+    "Obras": ("obra", "obras"),
+    "Accidente": ("accidente", "accidentes"),
+    "Retención": ("retención", "retenciones"),
+    "Suministro": ("corte de suministro", "cortes de suministro"),
+    "Otros": ("otra incidencia", "otras incidencias"),
+}
 
 
 def n_tipo(t, n):
@@ -573,24 +725,41 @@ def pagina_via(sl, v, d, BASE, hermanas, actualizado, rec=(), hoy=None):
     res = resumen(nombre, incs)
     desc = f"{res} Cortes, obras, accidentes y retenciones en {nombre} (Zaragoza) con datos del Ayuntamiento y la DGT."
     tiene = bool(incs)
-    robots = "index,follow" if ((v["principal"] and (incs or rec)) or any(es_larga(i) for i in incs)) else "noindex,follow"
+    robots = (
+        "index,follow" if ((v["principal"] and (incs or rec)) or any(es_larga(i) for i in incs)) else "noindex,follow"
+    )
     texto = f"<p>{esc(d['texto'])}</p>" if d.get("texto") else ""
     items = ""
     for i in incs:
         e, c = visual(i)
-        aviso = {"calle": "Toda la calle o sin número exacto: ubicación orientativa", "aprox": "Ubicación aproximada"}.get(i.get("precision"), "")
+        aviso = {
+            "calle": "Toda la calle o sin número exacto: ubicación orientativa",
+            "aprox": "Ubicación aproximada",
+        }.get(i.get("precision"), "")
         linea = " · ".join(x for x in [esc(i["tipo"]), esc(i["fuente"]), esc(dur_texto(i)), esc(aviso)] if x)
         est = estado_html(i, hoy)
-        items += (f'<li><span class="ico" style="background:{c}" aria-hidden="true">{e}</span><div>'
-                  f'<div class="t">{esc(titulo_ficha(i, nombre))}</div>'
-                  + (f'<div class="s">{est}</div>' if est else "")
-                  + (f'<div class="s">{esc(i["via"])}</div>' if i.get("via") else "")
-                  + (f'<div class="s">{esc(i["detalle"])}</div>' if i.get("detalle") else "")
-                  + f'<div class="s">{linea}</div></div></li>')
+        items += (
+            f'<li><span class="ico" style="background:{c}" aria-hidden="true">{e}</span><div>'
+            f'<div class="t">{esc(titulo_ficha(i, nombre))}</div>'
+            + (f'<div class="s">{est}</div>' if est else "")
+            + (f'<div class="s">{esc(i["via"])}</div>' if i.get("via") else "")
+            + (f'<div class="s">{esc(i["detalle"])}</div>' if i.get("detalle") else "")
+            + f'<div class="s">{linea}</div></div></li>'
+        )
     mapa = ""
     scripts = extra = ""
     if tiene:
-        pts = [{"lat": i["lat"], "lon": i["lon"], "t": i["tipo"], "e": visual(i)[0], "n": i["titulo"], "tz": i.get("trazado")} for i in incs]
+        pts = [
+            {
+                "lat": i["lat"],
+                "lon": i["lon"],
+                "t": i["tipo"],
+                "e": visual(i)[0],
+                "n": i["titulo"],
+                "tz": i.get("trazado"),
+            }
+            for i in incs
+        ]
         datos = json.dumps(pts, ensure_ascii=False).replace("</", "<\\/")
         extra = '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">'
         mapa = '<div id="mapa" role="region" aria-label="Mapa de incidencias en esta vía"></div>'
@@ -611,12 +780,14 @@ map.fitBounds(g.getBounds().pad(.2),{{maxZoom:16}});
         for r in rec[:5]:
             e, c = visual(r)
             fechas = cuando(r)
-            fil += (f'<li class="pasada"><span class="ico" style="background:{c}" aria-hidden="true">{e}</span><div>'
-                    f'<div class="t">{esc(titulo_ficha(r, nombre))}</div>'
-                    + (f'<div class="s">{esc(r["via"])}</div>' if r.get("via") else "")
-                    + (f'<div class="s"><strong>{esc(r["detalle"])}</strong></div>' if r.get("detalle") else "")
-                    + f'<div class="s">{esc(r["tipo"])} · {esc(r["fuente"])}</div>'
-                    + f'<div class="s">{esc(fechas + " · ") if fechas else ""}visto por última vez el {esc(fecha(r["visto"]))}</div></div></li>')
+            fil += (
+                f'<li class="pasada"><span class="ico" style="background:{c}" aria-hidden="true">{e}</span><div>'
+                f'<div class="t">{esc(titulo_ficha(r, nombre))}</div>'
+                + (f'<div class="s">{esc(r["via"])}</div>' if r.get("via") else "")
+                + (f'<div class="s"><strong>{esc(r["detalle"])}</strong></div>' if r.get("detalle") else "")
+                + f'<div class="s">{esc(r["tipo"])} · {esc(r["fuente"])}</div>'
+                + f'<div class="s">{esc(fechas + " · ") if fechas else ""}visto por última vez el {esc(fecha(r["visto"]))}</div></div></li>'
+            )
         recientes_html = f'<h2>Incidencias recientes en {esc(nombre)}</h2><p class="mute">Avisos de los últimos {DIAS_HISTORIAL} días que ya no figuran como activos.</p><ul class="lista">{fil}</ul>'
     else:
         recientes_html = ""
@@ -633,26 +804,47 @@ map.fitBounds(g.getBounds().pad(.2),{{maxZoom:16}});
 <p class="mute">Actualizado: {esc(fecha_hora(actualizado))}. Datos del Ayuntamiento de Zaragoza y la DGT; información orientativa.</p>
 {rel}
 <p><a href="/">← Ver mapa completo de Zaragoza</a></p>"""
-    ld = ld_json({"@context": "https://schema.org", "@graph": [
-        {"@type": "WebPage", "@id": canon, "url": canon, "name": titulo, "inLanguage": "es-ES", "description": desc},
-        {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Inicio", "item": BASE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Vías", "item": BASE + "/vias/"},
-            {"@type": "ListItem", "position": 3, "name": nombre, "item": canon}]}]})
+    ld = ld_json(
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebPage",
+                    "@id": canon,
+                    "url": canon,
+                    "name": titulo,
+                    "inLanguage": "es-ES",
+                    "description": desc,
+                },
+                {
+                    "@type": "BreadcrumbList",
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": BASE + "/"},
+                        {"@type": "ListItem", "position": 2, "name": "Vías", "item": BASE + "/vias/"},
+                        {"@type": "ListItem", "position": 3, "name": nombre, "item": canon},
+                    ],
+                },
+            ],
+        }
+    )
     return plantilla(titulo, desc, canon, cuerpo, robots, extra, ld, scripts)
 
 
 def popup_aviso(i, nombre, hoy):
     """Ficha HTML (ya escapada) del popup del mapa de cortes de agua; compacta para que quepa en el mapa del móvil."""
     c = TIPOS["Suministro"][1]
-    nota = {"calle": "Toda la calle o sin número exacto: ubicación orientativa.", "aprox": "Ubicación aproximada."}.get(i.get("precision"), "")
+    nota = {"calle": "Toda la calle o sin número exacto: ubicación orientativa.", "aprox": "Ubicación aproximada."}.get(
+        i.get("precision"), ""
+    )
     mapa = f"https://www.google.com/maps/search/?api=1&query={i['lat']},{i['lon']}"
-    return (f'<div class="pu" style="--c:{c}"><h3 class="pu-h">{esc(titulo_ficha(i, nombre))}</h3>'
-            + (f'<p class="pu-via">{esc(i["via"])}</p>' if i.get("via") else "")
-            + (f'<p class="pu-d">{esc(i["detalle"])}</p>' if i.get("detalle") else "")
-            + (f'<p class="pu-st">{estado_html(i, hoy)}</p>' if estado_html(i, hoy) else "")
-            + (f'<p class="pu-nota">{esc(nota)}</p>' if nota else "")
-            + f'<a class="pu-b" href="{esc(mapa)}" target="_blank" rel="noopener">📍 Abrir en Maps<span class="sr"> (se abre en una pestaña nueva)</span></a></div>')
+    return (
+        f'<div class="pu" style="--c:{c}"><h3 class="pu-h">{esc(titulo_ficha(i, nombre))}</h3>'
+        + (f'<p class="pu-via">{esc(i["via"])}</p>' if i.get("via") else "")
+        + (f'<p class="pu-d">{esc(i["detalle"])}</p>' if i.get("detalle") else "")
+        + (f'<p class="pu-st">{estado_html(i, hoy)}</p>' if estado_html(i, hoy) else "")
+        + (f'<p class="pu-nota">{esc(nota)}</p>' if nota else "")
+        + f'<a class="pu-b" href="{esc(mapa)}" target="_blank" rel="noopener">📍 Abrir en Maps<span class="sr"> (se abre en una pestaña nueva)</span></a></div>'
+    )
 
 
 CSS_AGUA = """[hidden]{display:none!important}
@@ -756,56 +948,93 @@ def pagina_cortes_agua(incs, BASE, actualizado, hoy, nombres=None):
 
     def dia(i):
         return i.get("inicio") or hoy
+
     hoy_l = sorted((i for i in avisos if dia(i) <= hoy), key=lambda i: (nom(i), i["titulo"]))
     prox = sorted((i for i in avisos if dia(i) > hoy), key=lambda i: (dia(i), nom(i)))
     f_hoy = fecha(hoy)
 
     def li(i):
         e, c = TIPOS["Suministro"]
-        aviso = {"calle": "Toda la calle o sin número exacto: ubicación orientativa", "aprox": "Ubicación aproximada"}.get(i.get("precision"), "")
-        buscable = fold(" ".join(str(x or "") for x in (nom(i), i.get("titulo"), i.get("via"), i.get("detalle"), i.get("barrio"))))
-        return (f'<li id="aviso-{esc(slug(i["id"]))}" data-id="{esc(i["id"])}" data-t="{esc(buscable)}">'
-                f'<span class="ico" style="background:{c}" aria-hidden="true">{e}</span><div>'
-                f'<div class="t">{esc(titulo_ficha(i, nom(i)))}</div>'
-                + (f'<div class="s">{estado_html(i, hoy)}</div>' if estado_html(i, hoy) else "")
-                + (f'<div class="s">{esc(i["via"])}</div>' if i.get("via") else "")
-                + (f'<div class="s"><strong>{esc(i["detalle"])}</strong></div>' if i.get("detalle") else "")
-                + (f'<div class="s">{esc(aviso)}</div>' if aviso else "") + "</div></li>")
+        aviso = {
+            "calle": "Toda la calle o sin número exacto: ubicación orientativa",
+            "aprox": "Ubicación aproximada",
+        }.get(i.get("precision"), "")
+        buscable = fold(
+            " ".join(str(x or "") for x in (nom(i), i.get("titulo"), i.get("via"), i.get("detalle"), i.get("barrio")))
+        )
+        return (
+            f'<li id="aviso-{esc(slug(i["id"]))}" data-id="{esc(i["id"])}" data-t="{esc(buscable)}">'
+            f'<span class="ico" style="background:{c}" aria-hidden="true">{e}</span><div>'
+            f'<div class="t">{esc(titulo_ficha(i, nom(i)))}</div>'
+            + (f'<div class="s">{estado_html(i, hoy)}</div>' if estado_html(i, hoy) else "")
+            + (f'<div class="s">{esc(i["via"])}</div>' if i.get("via") else "")
+            + (f'<div class="s"><strong>{esc(i["detalle"])}</strong></div>' if i.get("detalle") else "")
+            + (f'<div class="s">{esc(aviso)}</div>' if aviso else "")
+            + "</div></li>"
+        )
 
     n = len(avisos)
     if n:
-        res = (f"Hoy, {f_hoy}, hay {len(hoy_l)} {'aviso' if len(hoy_l) == 1 else 'avisos'} de cortes de agua programados en Zaragoza"
-               + (f" y {len(prox)} {'previsto' if len(prox) == 1 else 'previstos'} para los próximos días." if prox else "."))
+        res = (
+            f"Hoy, {f_hoy}, hay {len(hoy_l)} {'aviso' if len(hoy_l) == 1 else 'avisos'} de cortes de agua programados en Zaragoza"
+            + (
+                f" y {len(prox)} {'previsto' if len(prox) == 1 else 'previstos'} para los próximos días."
+                if prox
+                else "."
+            )
+        )
     else:
         res = f"A {f_hoy} no hay cortes de agua programados en Zaragoza según los avisos del Ayuntamiento."
     titulo = "Cortes de agua en Zaragoza hoy: calles y horarios"
-    desc = f"{res} Calles afectadas, tramos y horarios, actualizado cada hora con los avisos del Ayuntamiento de Zaragoza."
+    desc = (
+        f"{res} Calles afectadas, tramos y horarios, actualizado cada hora con los avisos del Ayuntamiento de Zaragoza."
+    )
 
     bloques = ""
     if hoy_l:
-        bloques += (f'<section data-grupo aria-labelledby="g-hoy"><h2 id="g-hoy">Cortes de agua hoy, {esc(f_hoy)}</h2>'
-                    f'<ul class="lista">{"".join(li(i) for i in hoy_l)}</ul></section>')
+        bloques += (
+            f'<section data-grupo aria-labelledby="g-hoy"><h2 id="g-hoy">Cortes de agua hoy, {esc(f_hoy)}</h2>'
+            f'<ul class="lista">{"".join(li(i) for i in hoy_l)}</ul></section>'
+        )
     for d_ in sorted({dia(i) for i in prox}):
-        bloques += (f'<section data-grupo aria-labelledby="g-{esc(d_)}"><h2 id="g-{esc(d_)}">{esc(fecha(d_).capitalize())}</h2>'
-                    f'<ul class="lista">{"".join(li(i) for i in prox if dia(i) == d_)}</ul></section>')
+        bloques += (
+            f'<section data-grupo aria-labelledby="g-{esc(d_)}"><h2 id="g-{esc(d_)}">{esc(fecha(d_).capitalize())}</h2>'
+            f'<ul class="lista">{"".join(li(i) for i in prox if dia(i) == d_)}</ul></section>'
+        )
     if not n:
-        bloques = ('<p>Ahora mismo no hay cortes de agua programados. Los avisos se publican con antelación, así que vuelve a '
-                   'consultar esta página: se actualiza cada hora. Mientras tanto puedes ver <a href="/">todas las obras e incidencias de Zaragoza</a>.</p>')
+        bloques = (
+            '<p>Ahora mismo no hay cortes de agua programados. Los avisos se publican con antelación, así que vuelve a '
+            'consultar esta página: se actualiza cada hora. Mientras tanto puedes ver <a href="/">todas las obras e incidencias de Zaragoza</a>.</p>'
+        )
 
     extra = scripts = mapa = buscador = ""
     if n:
-        buscador = ('<form id="buscador" class="buscador" role="search" aria-label="Buscar cortes de agua por calle" hidden>'
-                    '<label class="lbl" for="q">Busca tu calle</label>'
-                    '<input id="q" type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder="Ej.: La Paz, Av. de la Jota">'
-                    '<p id="resultados" class="resultados" role="status" aria-live="polite"></p></form>'
-                    '<div id="sin-resultados" class="vacio" hidden><p>No hay avisos de corte de agua que coincidan con tu búsqueda. '
-                    'Prueba con otra calle. Esta web solo recoge los cortes programados que publica el Ayuntamiento.</p>'
-                    '<button type="button" id="borrar-busqueda">Borrar búsqueda</button></div>')
-        pts = [{"id": i["id"], "lat": i["lat"], "lon": i["lon"], "n": titulo_ficha(i, nom(i)) + (" · " + i["detalle"] if i.get("detalle") else ""),
-                "h": popup_aviso(i, nom(i), hoy), "tz": i.get("trazado")} for i in avisos if i.get("lat") is not None and i.get("lon") is not None]
+        buscador = (
+            '<form id="buscador" class="buscador" role="search" aria-label="Buscar cortes de agua por calle" hidden>'
+            '<label class="lbl" for="q">Busca tu calle</label>'
+            '<input id="q" type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder="Ej.: La Paz, Av. de la Jota">'
+            '<p id="resultados" class="resultados" role="status" aria-live="polite"></p></form>'
+            '<div id="sin-resultados" class="vacio" hidden><p>No hay avisos de corte de agua que coincidan con tu búsqueda. '
+            'Prueba con otra calle. Esta web solo recoge los cortes programados que publica el Ayuntamiento.</p>'
+            '<button type="button" id="borrar-busqueda">Borrar búsqueda</button></div>'
+        )
+        pts = [
+            {
+                "id": i["id"],
+                "lat": i["lat"],
+                "lon": i["lon"],
+                "n": titulo_ficha(i, nom(i)) + (" · " + i["detalle"] if i.get("detalle") else ""),
+                "h": popup_aviso(i, nom(i), hoy),
+                "tz": i.get("trazado"),
+            }
+            for i in avisos
+            if i.get("lat") is not None and i.get("lon") is not None
+        ]
         datos = json.dumps(pts, ensure_ascii=False).replace("</", "<\\/")
-        extra = ('<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">'
-                 f"<style>{CSS_AGUA}</style>")
+        extra = (
+            '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">'
+            f"<style>{CSS_AGUA}</style>"
+        )
         mapa = '<div id="mapa" role="region" aria-label="Mapa de cortes de agua en Zaragoza"></div>'
         scripts = JS_AGUA.replace("__PTS__", datos).replace("__COLOR__", TIPOS["Suministro"][1])
 
@@ -825,37 +1054,87 @@ def pagina_cortes_agua(incs, BASE, actualizado, hoy, nombres=None):
 <p>Esta web no es una fuente oficial y no recoge averías imprevistas. Consulta la <a href="https://www.zaragoza.es" target="_blank" rel="noopener">web del Ayuntamiento de Zaragoza</a> o contacta con tu administración de fincas.</p>
 <p class="mute">Actualizado: {esc(fecha_hora(actualizado))}. Datos del Ayuntamiento de Zaragoza; información orientativa.</p>
 <p><a href="/">← Ver mapa completo de Zaragoza</a></p>"""
-    ld = ld_json({"@context": "https://schema.org", "@graph": [
-        {"@type": "WebPage", "@id": canon, "url": canon, "name": titulo, "inLanguage": "es-ES", "description": desc},
-        {"@type": "FAQPage", "mainEntity": [
-            {"@type": "Question", "name": "¿Cómo sé si mi calle está afectada por un corte de agua en Zaragoza?",
-             "acceptedAnswer": {"@type": "Answer", "text": "Busca tu calle en la lista de avisos. Si el aviso indica números pares, impares o un tramo, solo afecta a esos portales."}},
-            {"@type": "Question", "name": "¿Qué hago si hay una avería que no figura en la lista?",
-             "acceptedAnswer": {"@type": "Answer", "text": "Esta web solo recoge cortes programados publicados por el Ayuntamiento. Consulta la web del Ayuntamiento de Zaragoza o a tu administración de fincas."}}]},
-        {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Inicio", "item": BASE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Cortes de agua", "item": canon}]}]})
+    ld = ld_json(
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebPage",
+                    "@id": canon,
+                    "url": canon,
+                    "name": titulo,
+                    "inLanguage": "es-ES",
+                    "description": desc,
+                },
+                {
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        {
+                            "@type": "Question",
+                            "name": "¿Cómo sé si mi calle está afectada por un corte de agua en Zaragoza?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Busca tu calle en la lista de avisos. Si el aviso indica números pares, impares o un tramo, solo afecta a esos portales.",
+                            },
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "¿Qué hago si hay una avería que no figura en la lista?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Esta web solo recoge cortes programados publicados por el Ayuntamiento. Consulta la web del Ayuntamiento de Zaragoza o a tu administración de fincas.",
+                            },
+                        },
+                    ],
+                },
+                {
+                    "@type": "BreadcrumbList",
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": BASE + "/"},
+                        {"@type": "ListItem", "position": 2, "name": "Cortes de agua", "item": canon},
+                    ],
+                },
+            ],
+        }
+    )
     extra += '<link rel="alternate" type="application/json" href="/data/incidencias.json" title="Incidencias en Zaragoza (JSON)">'
     return plantilla(titulo, desc, canon, cuerpo, "index,follow", extra, ld, scripts)
 
 
 def pagina_indice(vias, desc_p, BASE, actualizado):
     canon = f"{BASE}/vias/"
+
     def lista(items):
-        return '<ul class="enlaces">' + "".join(
-            f'<li><a href="/vias/{esc(s)}.html">{esc(v["nombre"])}' + (f' ({len(v["incidencias"])})' if v["incidencias"] else "") + "</a></li>"
-            for s, v in items) + "</ul>"
+        return (
+            '<ul class="enlaces">'
+            + "".join(
+                f'<li><a href="/vias/{esc(s)}.html">{esc(v["nombre"])}'
+                + (f' ({len(v["incidencias"])})' if v["incidencias"] else "")
+                + "</a></li>"
+                for s, v in items
+            )
+            + "</ul>"
+        )
+
     sec = ""
     for tipo in dict.fromkeys(d["tipo"] for d in desc_p.values()):
-        sec += f"<h2>{esc(tipo)}</h2>" + lista([(s, v) for s, v in vias.items() if v["principal"] and desc_p[s]["tipo"] == tipo])
-    otras = [(s, v) for s, v in sorted(vias.items(), key=lambda x: x[1]["nombre"]) if not v["principal"] and any(es_larga(i) for i in v["incidencias"])]
+        sec += f"<h2>{esc(tipo)}</h2>" + lista(
+            [(s, v) for s, v in vias.items() if v["principal"] and desc_p[s]["tipo"] == tipo]
+        )
+    otras = [
+        (s, v)
+        for s, v in sorted(vias.items(), key=lambda x: x[1]["nombre"])
+        if not v["principal"] and any(es_larga(i) for i in v["incidencias"])
+    ]
     if otras:
         sec += "<h2>Obras de larga duración en otras calles</h2>" + lista(otras)
     titulo = "Obras e incidencias por calle y vía en Zaragoza"
     desc = "Consulta las obras, cortes y demás incidencias de tráfico en las principales avenidas, paseos, rondas y calles de Zaragoza."
-    cuerpo = (f'<nav class="mig" aria-label="Migas de pan"><a href="/">Inicio</a> › Vías</nav><h1>{esc(titulo)}</h1>'
-              f'<p>Elige una vía para ver sus incidencias actuales. Entre paréntesis, las incidencias activas.</p>{sec}'
-              f'<p class="mute">Actualizado: {esc(fecha_hora(actualizado))}.</p><p><a href="/">← Ver mapa completo de Zaragoza</a></p>')
+    cuerpo = (
+        f'<nav class="mig" aria-label="Migas de pan"><a href="/">Inicio</a> › Vías</nav><h1>{esc(titulo)}</h1>'
+        f'<p>Elige una vía para ver sus incidencias actuales. Entre paréntesis, las incidencias activas.</p>{sec}'
+        f'<p class="mute">Actualizado: {esc(fecha_hora(actualizado))}.</p><p><a href="/">← Ver mapa completo de Zaragoza</a></p>'
+    )
     return plantilla(titulo, desc, canon, cuerpo, footer_primero=("Mapa", "/"))
 
 
@@ -895,35 +1174,93 @@ def main():
     carpeta = salida / "vias"
     carpeta.mkdir(parents=True, exist_ok=True)
     for s, v in vias.items():
-        (carpeta / f"{s}.html").write_text(pagina_via(s, v, desc_p.get(s, {}), BASE, hermanas, act, () if es_carretera(s) else recientes(hist.get(s, {}), v["incidencias"]), hoy), encoding="utf-8")
+        (carpeta / f"{s}.html").write_text(
+            pagina_via(
+                s,
+                v,
+                desc_p.get(s, {}),
+                BASE,
+                hermanas,
+                act,
+                () if es_carretera(s) else recientes(hist.get(s, {}), v["incidencias"]),
+                hoy,
+            ),
+            encoding="utf-8",
+        )
     (carpeta / "index.html").write_text(pagina_indice(vias, desc_p, BASE, act), encoding="utf-8")
-    (salida / "cortes-de-agua-zaragoza.html").write_text(pagina_cortes_agua(d.get("incidencias", []), BASE, act, hoy, nombres), encoding="utf-8")
+    (salida / "cortes-de-agua-zaragoza.html").write_text(
+        pagina_cortes_agua(d.get("incidencias", []), BASE, act, hoy, nombres), encoding="utf-8"
+    )
 
     def indexable(s, v):
         return any(es_larga(i) for i in v["incidencias"]) or (v["principal"] and (v["incidencias"] or hist.get(s)))
-    urls = [("/", "daily", "1.0"), ("/vias/", "daily", "0.8"), ("/acerca.html", "monthly", "0.4"), ("/cortes-de-agua-zaragoza.html", "hourly", "0.8"), ("/datos.html", "hourly", "0.6")]
-    urls += [(f"/vias/{s}.html", "daily", "0.7" if v["principal"] else "0.5") for s, v in vias.items() if indexable(s, v)]
+
+    urls = [
+        ("/", "daily", "1.0"),
+        ("/vias/", "daily", "0.8"),
+        ("/acerca.html", "monthly", "0.4"),
+        ("/cortes-de-agua-zaragoza.html", "hourly", "0.8"),
+        ("/datos.html", "hourly", "0.6"),
+    ]
+    urls += [
+        (f"/vias/{s}.html", "daily", "0.7" if v["principal"] else "0.5") for s, v in vias.items() if indexable(s, v)
+    ]
     lm = f"<lastmod>{lastmod}</lastmod>" if lastmod else ""
     # Aviso legal y privacidad llevan noindex: no van al sitemap.
-    (salida / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>{BASE}{u}</loc>{lm}<changefreq>{c}</changefreq><priority>{p}</priority></url>\n" for u, c, p in urls)
-        + "</urlset>\n", encoding="utf-8")
+    (salida / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(
+            f"  <url><loc>{BASE}{u}</loc>{lm}<changefreq>{c}</changefreq><priority>{p}</priority></url>\n"
+            for u, c, p in urls
+        )
+        + "</urlset>\n",
+        encoding="utf-8",
+    )
     # Portada: sustituye el bloque <!--VIAS--> de la copia publicada para que ninguna página quede huérfana
     portada = salida / "index.html"
     if portada.exists():
         h = portada.read_text(encoding="utf-8")
-        enl = lambda items: '<ul class="vias">' + "".join(f'<li><a href="/vias/{esc(s)}.html">{esc(n)}</a></li>' for s, n in items) + "</ul>"
-        largas = [(s, v["nombre"]) for s, v in sorted(vias.items(), key=lambda x: x[1]["nombre"]) if not v["principal"] and any(es_larga(i) for i in v["incidencias"])]
-        nuevo = ("<p>Incidencias de cada vía por separado. Vías principales:</p>" + enl(hermanas)
-                 + ("<p>Obras de larga duración en otras calles:</p>" + enl(largas) if largas else "")
-                 + '<p><a href="/vias/">Ver todas las vías</a></p>')
+        enl = lambda items: (
+            '<ul class="vias">'
+            + "".join(f'<li><a href="/vias/{esc(s)}.html">{esc(n)}</a></li>' for s, n in items)
+            + "</ul>"
+        )
+        largas = [
+            (s, v["nombre"])
+            for s, v in sorted(vias.items(), key=lambda x: x[1]["nombre"])
+            if not v["principal"] and any(es_larga(i) for i in v["incidencias"])
+        ]
+        nuevo = (
+            "<p>Incidencias de cada vía por separado. Vías principales:</p>"
+            + enl(hermanas)
+            + ("<p>Obras de larga duración en otras calles:</p>" + enl(largas) if largas else "")
+            + '<p><a href="/vias/">Ver todas las vías</a></p>'
+        )
         h2 = re.sub(r"<!--VIAS-->.*?<!--/VIAS-->", lambda m: "<!--VIAS-->" + nuevo + "<!--/VIAS-->", h, flags=re.S)
-        h2 = re.sub(r"<!--INC-->.*?<!--/INC-->", lambda m: "<!--INC-->" + bloque_portada(vias, hoy=hoy) + "<!--/INC-->", h2, flags=re.S)
+        h2 = re.sub(
+            r"<!--INC-->.*?<!--/INC-->",
+            lambda m: "<!--INC-->" + bloque_portada(vias, hoy=hoy) + "<!--/INC-->",
+            h2,
+            flags=re.S,
+        )
         todas = d.get("incidencias", [])
-        h2 = re.sub(r"<!--AGUA-->.*?<!--/AGUA-->", lambda m: "<!--AGUA-->" + bloque_agua(todas, nombres, hoy=hoy) + "<!--/AGUA-->", h2, flags=re.S)
-        h2 = re.sub(r'(<p id="resumen">).*?(</p>)', lambda m: m.group(1) + esc(resumen("Zaragoza", todas)) + m.group(2), h2, count=1, flags=re.S)
+        h2 = re.sub(
+            r"<!--AGUA-->.*?<!--/AGUA-->",
+            lambda m: "<!--AGUA-->" + bloque_agua(todas, nombres, hoy=hoy) + "<!--/AGUA-->",
+            h2,
+            flags=re.S,
+        )
+        h2 = re.sub(
+            r'(<p id="resumen">).*?(</p>)',
+            lambda m: m.group(1) + esc(resumen("Zaragoza", todas)) + m.group(2),
+            h2,
+            count=1,
+            flags=re.S,
+        )
         if act:
-            h2 = h2.replace('<span id="estado">Cargando…</span>', f'<span id="estado">Actualizado {esc(fecha_hora(act))}</span>', 1)
+            h2 = h2.replace(
+                '<span id="estado">Cargando…</span>', f'<span id="estado">Actualizado {esc(fecha_hora(act))}</span>', 1
+            )
         portada.write_text(h2, encoding="utf-8")
     # Datos abiertos para buscadores y agentes de IA: robots.txt (dominio del CNAME), llms.txt y datos.html
     n_inc = len(d.get("incidencias", []))
@@ -931,7 +1268,9 @@ def main():
     (salida / "llms.txt").write_text(llms_txt(BASE, act, n_inc), encoding="utf-8")
     (salida / "datos.html").write_text(pagina_datos(BASE, act, n_inc), encoding="utf-8")
     n_p = sum(v["principal"] for v in vias.values())
-    print(f"OK: {len(vias)} páginas de vía ({n_p} principales, {len(vias) - n_p} dinámicas), {len(urls)} URLs en sitemap")
+    print(
+        f"OK: {len(vias)} páginas de vía ({n_p} principales, {len(vias) - n_p} dinámicas), {len(urls)} URLs en sitemap"
+    )
 
 
 if __name__ == "__main__":

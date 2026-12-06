@@ -1,6 +1,9 @@
 """Tests sin red: Nominatim se sustituye por respuestas simuladas."""
-import sys, unittest
+
+import sys
+import unittest
 from pathlib import Path
+
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import actualizar_datos as a
 
@@ -10,23 +13,35 @@ def falso_buscar(params, ancha=False):
     if "Calle de la Paz" in q:  # OSM la llama "de la Paz": "Calle La Paz" no casa
         return [{"lat": "41.6426", "lon": "-0.8854", "address": {"city": "Zaragoza"}, "category": "building"}]
     if "Moncayo" in q:
-        return [{"lat": "41.7206", "lon": "-1.0264", "address": {"suburb": "Casetas"}},
-                {"lat": "41.6499", "lon": "-0.8954", "address": {"suburb": "Delicias"}}]
+        return [
+            {"lat": "41.7206", "lon": "-1.0264", "address": {"suburb": "Casetas"}},
+            {"lat": "41.6499", "lon": "-0.8954", "address": {"suburb": "Delicias"}},
+        ]
     if "Enmedio" in q:
-        return [{"lat": "41.7034", "lon": "-0.9679", "address": {"suburb": "Monzalbarba"}},
-                {"lat": "41.7615", "lon": "-0.7983", "address": {"village": "Peñaflor de Gállego"}}]
+        return [
+            {"lat": "41.7034", "lon": "-0.9679", "address": {"suburb": "Monzalbarba"}},
+            {"lat": "41.7615", "lon": "-0.7983", "address": {"village": "Peñaflor de Gállego"}},
+        ]
     if "San Juan de la Pe" in q:
-        return [{"lat": "41.5926", "lon": "-0.9332", "address": {"town": "Cuarte de Huerva"}},
-                {"lat": "41.6700", "lon": "-0.8800", "address": {"city": "Zaragoza", "suburb": "San José"}}]
+        return [
+            {"lat": "41.5926", "lon": "-0.9332", "address": {"town": "Cuarte de Huerva"}},
+            {"lat": "41.6700", "lon": "-0.8800", "address": {"city": "Zaragoza", "suburb": "San José"}},
+        ]
     if "Caspe" in q:
-        return [{"lat": "41.5747", "lon": "-1.0762", "address": {"town": "La Muela"}},
-                {"lat": "41.6499", "lon": "-0.8960", "address": {"city": "Zaragoza", "suburb": "Delicias"}}]
+        return [
+            {"lat": "41.5747", "lon": "-1.0762", "address": {"town": "La Muela"}},
+            {"lat": "41.6499", "lon": "-0.8960", "address": {"city": "Zaragoza", "suburb": "Delicias"}},
+        ]
     if "Ribaforada" in q:  # sin municipio declarado y fuera de VECINOS: solo lo frena el radio
-        return [{"lat": "41.9500", "lon": "-1.4000", "address": {}, "display_name": "Calle X, Ribaforada, Navarra, España"},
-                {"lat": "41.6500", "lon": "-0.8900", "address": {"city": "Zaragoza"}}]
+        return [
+            {"lat": "41.9500", "lon": "-1.4000", "address": {}, "display_name": "Calle X, Ribaforada, Navarra, España"},
+            {"lat": "41.6500", "lon": "-0.8900", "address": {"city": "Zaragoza"}},
+        ]
     if "Fueros de Arag" in q:
-        return [{"lat": "41.7581", "lon": "-1.0649", "address": {"village": "Torres de Berrellén"}},
-                {"lat": "41.6458", "lon": "-0.8947", "address": {"city": "Zaragoza", "suburb": "Delicias"}}]
+        return [
+            {"lat": "41.7581", "lon": "-1.0649", "address": {"village": "Torres de Berrellén"}},
+            {"lat": "41.6458", "lon": "-0.8947", "address": {"city": "Zaragoza", "suburb": "Delicias"}},
+        ]
     return []
 
 
@@ -56,17 +71,32 @@ class TestGeo(unittest.TestCase):
 
     def test_barrio_rural_sin_zaragoza_no_se_rechaza(self):
         # direcciones de barrios que Nominatim da con el nombre del barrio y sin 'Zaragoza'
-        for dire in ({"village": "Peñaflor"}, {"suburb": "Casetas"}, {"hamlet": "Juslibol"}, {"town": "Villamayor de Gállego"}):
+        for dire in (
+            {"village": "Peñaflor"},
+            {"suburb": "Casetas"},
+            {"hamlet": "Juslibol"},
+            {"town": "Villamayor de Gállego"},
+        ):
             self.assertFalse(a.en_otro_municipio({"address": dire, "display_name": "Calle X, Barrio, Aragón, España"}))
 
     def test_municipios_vecinos_y_calle_con_nombre_de_vecino(self):
         self.assertTrue(a.en_otro_municipio({"address": {"town": "Cuarte de Huerva"}}))
-        self.assertTrue(a.en_otro_municipio({"address": {}, "display_name": "Calle San Juan de la Peña, Cuarte de Huerva, Zaragoza, España"}))
-        self.assertFalse(a.en_otro_municipio({"address": {"city": "Zaragoza"}, "display_name": "Calle Utebo, Delicias, Zaragoza, España"}))
+        self.assertTrue(
+            a.en_otro_municipio(
+                {"address": {}, "display_name": "Calle San Juan de la Peña, Cuarte de Huerva, Zaragoza, España"}
+            )
+        )
+        self.assertFalse(
+            a.en_otro_municipio(
+                {"address": {"city": "Zaragoza"}, "display_name": "Calle Utebo, Delicias, Zaragoza, España"}
+            )
+        )
 
     def test_parentesis_es_inicio_del_nombre(self):
         self.assertEqual(a.norm_local("ARAGON (FUEROS DE), 15"), {"via": "Calle Fueros de Aragon", "numero": "15"})
-        self.assertEqual(a.norm_local("BLANCO CORDERO (DR.), 11"), {"via": "Calle Doctor Blanco Cordero", "numero": "11"})
+        self.assertEqual(
+            a.norm_local("BLANCO CORDERO (DR.), 11"), {"via": "Calle Doctor Blanco Cordero", "numero": "11"}
+        )
 
     def test_descarta_municipios_no_listados(self):
         self.assertTrue(a.en_otro_municipio({"address": {"town": "La Muela"}}))
@@ -88,10 +118,13 @@ class TestGeo(unittest.TestCase):
             self.assertIn(v, a.VECINOS)
 
     def test_tipo_de_via_al_final(self):
-        self.assertEqual(a.norm_local("SAN JUAN DE LA PEÑA AV, 35"), {"via": "Avenida San Juan de la Peña", "numero": "35"})
+        self.assertEqual(
+            a.norm_local("SAN JUAN DE LA PEÑA AV, 35"), {"via": "Avenida San Juan de la Peña", "numero": "35"}
+        )
 
     def test_todos_los_barrios_tienen_alias(self):
         self.assertEqual(set(a.ALIAS_ZONA), set(a.BARRIOS))
+
 
 class TestVariantesVia(unittest.TestCase):
     def test_articulo_inicial(self):
@@ -110,7 +143,6 @@ class TestVariantesVia(unittest.TestCase):
             a._buscar = orig
         self.assertIsNotNone(geo)
         self.assertAlmostEqual(geo["lat"], 41.6426, places=3)
-
 
 
 if __name__ == "__main__":

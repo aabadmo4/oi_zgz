@@ -1,12 +1,16 @@
 """Utilidades de generar_paginas.py (sin red ni dependencias externas)."""
-import sys, unittest
+
+import sys
+import unittest
 from pathlib import Path
+
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import generar_paginas as g
 
 
 def _cargar_datos():
     import json
+
     return json.loads((Path(__file__).resolve().parent.parent / "data/incidencias.json").read_text(encoding="utf-8"))
 
 
@@ -14,8 +18,12 @@ class TestPaginas(unittest.TestCase):
     def test_es_agua_sin_la_palabra_agua_en_el_motivo(self):
         """Regresión: el motivo del Ayuntamiento (\"Para reparar toma...\") no incluye \"agua\"; seguía siendo un corte de agua."""
         base = {"tipo": "Suministro", "titulo": "LA PAZ 19"}
-        for motivo in ("Para reparar toma de C/ La Paz, n.º 27. Vol: 14877", "Cambio llave de paso",
-                       "Para condenar boca de riego", "Para conectar tuberías. UTE Portillo."):
+        for motivo in (
+            "Para reparar toma de C/ La Paz, n.º 27. Vol: 14877",
+            "Cambio llave de paso",
+            "Para condenar boca de riego",
+            "Para conectar tuberías. UTE Portillo.",
+        ):
             with self.subTest(motivo=motivo):
                 self.assertTrue(g.es_agua({**base, "detalle": motivo}))
         self.assertFalse(g.es_agua({**base, "detalle": "Corte de luz programado"}))
@@ -26,10 +34,6 @@ class TestPaginas(unittest.TestCase):
         incs = _cargar_datos()["incidencias"]
         suministros = [i for i in incs if i["tipo"] == "Suministro"]
         self.assertTrue(all(g.es_agua(i) for i in suministros))
-
-
-
-
 
     def test_pagina_cortes_agua_tiene_buscador_y_popup_compacto(self):
         d = _cargar_datos()
@@ -50,8 +54,18 @@ class TestPaginas(unittest.TestCase):
         self.assertIn("no hay cortes de agua programados", vacia)
 
     def test_popup_aviso_compacto_sin_duplicar_fechas(self):
-        i = {"id": "zgz-1", "tipo": "Suministro", "titulo": "LA PAZ 19", "detalle": "Cambio llave de paso", "inicio": "2026-11-24", "fin": "2026-11-24",
-             "lat": 41.6, "lon": -0.88, "precision": "aprox", "nombre": "Calle la Paz 19"}
+        i = {
+            "id": "zgz-1",
+            "tipo": "Suministro",
+            "titulo": "LA PAZ 19",
+            "detalle": "Cambio llave de paso",
+            "inicio": "2026-11-24",
+            "fin": "2026-11-24",
+            "lat": 41.6,
+            "lon": -0.88,
+            "precision": "aprox",
+            "nombre": "Calle la Paz 19",
+        }
         h = g.popup_aviso(i, "Calle la Paz 19", "2026-11-23")
         self.assertIn("Próxima", h)
         self.assertEqual(h.count("24 de noviembre"), 1)  # la fecha sale solo en la etiqueta de estado
@@ -59,8 +73,18 @@ class TestPaginas(unittest.TestCase):
         self.assertIn('rel="noopener"', h)
 
     def test_busqueda_sin_tildes_en_texto_buscable(self):
-        i = {"id": "zgz-1", "tipo": "Suministro", "titulo": "LA PAZ 19", "detalle": "Cambio de válvulas", "inicio": "2026-11-23", "fin": "2026-11-23",
-             "lat": 41.6, "lon": -0.88, "precision": "portal", "nombre": "Calle la Paz 19"}
+        i = {
+            "id": "zgz-1",
+            "tipo": "Suministro",
+            "titulo": "LA PAZ 19",
+            "detalle": "Cambio de válvulas",
+            "inicio": "2026-11-23",
+            "fin": "2026-11-23",
+            "lat": 41.6,
+            "lon": -0.88,
+            "precision": "portal",
+            "nombre": "Calle la Paz 19",
+        }
         html = g.pagina_cortes_agua([i], "https://ejemplo.es", "2026-11-23T09:01+01:00", "2026-11-23")
         self.assertIn("valvulas", html.split('data-t="')[1].split('"')[0])
 
@@ -97,14 +121,22 @@ class TestPaginas(unittest.TestCase):
         prox = {"inicio": "2026-11-09", "fin": "2026-11-09"}
         self.assertEqual(g.cuando(prox, hoy), "Próxima · Empieza mañana · 9 de noviembre de 2026")
         rango = {"inicio": "2026-11-12", "fin": "2026-12-20"}
-        self.assertEqual(g.cuando(rango, hoy), "Próxima · Empieza en 4 días · Del 12 de noviembre al 20 de diciembre de 2026")
-        self.assertEqual(g.cuando({"inicio": "2026-11-09", "fin": "2026-11-20"}, hoy), "Próxima · Empieza mañana · Del 9 al 20 de noviembre de 2026")
+        self.assertEqual(
+            g.cuando(rango, hoy), "Próxima · Empieza en 4 días · Del 12 de noviembre al 20 de diciembre de 2026"
+        )
+        self.assertEqual(
+            g.cuando({"inicio": "2026-11-09", "fin": "2026-11-20"}, hoy),
+            "Próxima · Empieza mañana · Del 9 al 20 de noviembre de 2026",
+        )
         curso = {"inicio": "2026-11-01", "fin": "2026-12-31"}
         self.assertEqual(g.cuando(curso, hoy), "En curso · Del 1 de noviembre al 31 de diciembre de 2026")
         self.assertEqual(g.cuando({"fin": "2026-12-31"}, hoy), "En curso · Hasta el 31 de diciembre de 2026")
         self.assertEqual(g.cuando({"inicio": "2026-11-08", "fin": "2026-11-08"}, hoy), "Solo hoy")
         self.assertEqual(g.cuando({"inicio": "2026-11-01", "fin": "2026-11-08"}, hoy), "Termina hoy")
-        self.assertEqual(g.cuando({"inicio": "2026-10-01", "fin": "2026-11-02"}, hoy), "Finalizada · Terminó el 2 de noviembre de 2026")
+        self.assertEqual(
+            g.cuando({"inicio": "2026-10-01", "fin": "2026-11-02"}, hoy),
+            "Finalizada · Terminó el 2 de noviembre de 2026",
+        )
         self.assertEqual(g.cuando({}, hoy), "Activa")
         # estado_html: píldora para próxima/finalizada/hoy y negrita para en curso
         self.assertIn('class="est est-prox">Próxima</span> Empieza mañana', g.estado_html(prox, hoy))
@@ -123,13 +155,19 @@ class TestPaginas(unittest.TestCase):
     def test_llms_txt(self):
         t = g.llms_txt("https://ejemplo.es", "2026-11-09T02:01+01:00", 67)
         self.assertTrue(t.startswith("# Obras e Incidencias Zaragoza"))
-        for url in ("https://ejemplo.es/data/incidencias.json", "https://ejemplo.es/datos.html", "https://ejemplo.es/cortes-de-agua-zaragoza.html"):
+        for url in (
+            "https://ejemplo.es/data/incidencias.json",
+            "https://ejemplo.es/datos.html",
+            "https://ejemplo.es/cortes-de-agua-zaragoza.html",
+        ):
             self.assertIn(url, t)
         self.assertIn(g.ATRIBUCION, t)
         self.assertIn("67", t)
 
     def test_pagina_datos(self):
-        import json as _json, re as _re
+        import json as _json
+        import re as _re
+
         h = g.pagina_datos("https://ejemplo.es", "2026-11-09T02:01+01:00", 67)
         ld = _json.loads(_re.search(r'<script type="application/ld\+json">(.*?)</script>', h, _re.S).group(1))
         ds = next(x for x in ld["@graph"] if x["@type"] == "Dataset")
@@ -153,6 +191,7 @@ class TestPaginas(unittest.TestCase):
 
     def test_licencia_igual_en_datos_y_web(self):
         import actualizar_datos as a
+
         self.assertEqual(a.LICENCIA_DATOS["licencia"], g.LICENCIA)
         self.assertEqual(a.LICENCIA_DATOS["licencia_url"], g.LICENCIA_URL)
         self.assertEqual(a.LICENCIA_DATOS["atribucion"], g.ATRIBUCION)
