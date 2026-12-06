@@ -1,0 +1,23 @@
+# Sitio generado en local (lo crea generar_paginas.py; en CI/CD se genera al desplegar)
+_site/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+
+# Entorno local y secretos
+.env
+.env.*
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Copias temporales de otros repositorios (p. ej. workflows de la organización)
+temp-central-repo/
