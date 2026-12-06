@@ -1,4 +1,4 @@
-"""Contrato de data/incidencias.json: lo que la web (index.html) da por hecho. Sin red."""
+"""Contrato de data/incidencias.json: lo que la web (web/index.html) da por hecho. Sin red."""
 
 import datetime
 import json
@@ -62,8 +62,8 @@ class TestContratoDatos(unittest.TestCase):
                     self.assertEqual(i["precision"], "calle")
 
     def test_tipos_coinciden_con_la_web(self):
-        """Todo tipo que pueda producir tipo_desde_texto debe tener icono en TIPOS de index.html."""
-        html = (RAIZ / "index.html").read_text(encoding="utf-8")
+        """Todo tipo que pueda producir tipo_desde_texto debe tener icono en TIPOS de web/index.html."""
+        html = (RAIZ / "web/index.html").read_text(encoding="utf-8")
         bloque = re.search(r"const TIPOS=\{(.*?)\};", html, re.S).group(1)
         en_web = set(re.findall(r"(?:^|,)\s*'?([A-Za-zñÑóÓ]+)'?\s*:\s*\[", bloque))
         self.assertEqual(en_web, TIPOS)

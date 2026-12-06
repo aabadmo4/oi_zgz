@@ -23,7 +23,7 @@ Abajo a la derecha no se coloca nada: ahí va la atribución de Leaflet y OpenSt
 
 - **Canal de Telegram** con publicación automática de las incidencias nuevas y las que terminan (gratis, encaja con el cron externo). También serviría para avisos sin montar servidor.
 - **Publicar la PWA** (manifest, `sw.js`, iconos, aviso de instalación), ya preparada. Con la app instalada la web funciona con mala cobertura, pero no avisa por sí sola.
-- **Avisos push reales:** necesitan guardar la suscripción de cada persona (dato personal: actualizar `privacidad.html` y pedir permiso) y un servidor mínimo que envíe los avisos. En iPhone solo funcionan con la web instalada como PWA.
+- **Avisos push reales:** necesitan guardar la suscripción de cada persona (dato personal: actualizar `web/privacidad.html` y pedir permiso) y un servidor mínimo que envíe los avisos. En iPhone solo funcionan con la web instalada como PWA.
 
 ## Descartadas
 
