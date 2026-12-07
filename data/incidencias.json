@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T14:01+01:00",
+ "actualizado": "2026-12-07T15:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 54,
-   "ultima_ok": "2026-12-07T14:01+01:00"
+   "ultima_ok": "2026-12-07T15:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 2,
-   "ultima_ok": "2026-12-07T14:01+01:00"
+   "ultima_ok": "2026-12-07T15:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -897,17 +897,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30778719",
+   "id": "dgt-30789849",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 312.0–312.3 · sentido decreciente · orientación suroeste",
+   "titulo": "VS-A-2-C",
+   "via": "pk 322.65 · sentido creciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-07",
    "fin": null,
-   "lat": 41.633717,
-   "lon": -0.975728,
+   "lat": 41.6796,
+   "lon": -0.87766504,
    "precision": "exacta"
   }
  ]
