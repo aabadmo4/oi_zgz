@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T21:01+01:00",
+ "actualizado": "2026-12-07T22:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 54,
-   "ultima_ok": "2026-12-07T21:01+01:00"
+   "ultima_ok": "2026-12-07T22:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 2,
-   "ultima_ok": "2026-12-07T21:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-12-07T22:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -883,31 +883,45 @@
    "nombre": "Avenida de Valencia"
   },
   {
-   "id": "dgt-30797835",
+   "id": "dgt-30798868",
    "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 306.015 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
+   "tipo": "Obras",
+   "titulo": "N-232",
+   "via": "pk 247.6–247.7 · sentido creciente · orientación noroeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
    "inicio": "2026-12-07",
    "fin": null,
-   "lat": 41.617924,
-   "lon": -1.043046,
+   "lat": 41.686222,
+   "lon": -0.97269744,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30798280",
+   "id": "dgt-30799241",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 230.13 · sentido creciente · orientación oeste",
+   "titulo": "A-2",
+   "via": "pk 305.9–306.0 · sentido creciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-07",
    "fin": null,
-   "lat": 41.6052,
-   "lon": -0.82724,
+   "lat": 41.618084,
+   "lon": -1.0432049,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30799420",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 502.285 · sentido decreciente · orientación sur",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-07",
+   "fin": null,
+   "lat": 41.67457,
+   "lon": -0.88072,
    "precision": "exacta"
   }
  ]
