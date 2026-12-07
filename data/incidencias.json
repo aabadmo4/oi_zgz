@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T22:01+01:00",
+ "actualizado": "2026-12-07T22:57+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 54,
-   "ultima_ok": "2026-12-07T22:01+01:00"
+   "ultima_ok": "2026-12-07T22:56+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 3,
-   "ultima_ok": "2026-12-07T22:01+01:00"
+   "ultima_ok": "2026-12-07T22:56+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -897,7 +897,7 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30799241",
+   "id": "dgt-30799525",
    "fuente": "DGT",
    "tipo": "Otros",
    "titulo": "A-2",
@@ -911,17 +911,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30799420",
+   "id": "dgt-30800109",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "N-330",
-   "via": "pk 502.285 · sentido decreciente · orientación sur",
+   "titulo": "A-68",
+   "via": "pk 256.98 · sentido creciente · orientación oeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-07",
    "fin": null,
-   "lat": 41.67457,
-   "lon": -0.88072,
+   "lat": 41.73449,
+   "lon": -1.06281,
    "precision": "exacta"
   }
  ]
