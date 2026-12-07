@@ -6203,6 +6203,28 @@
    "titulo": "VS-A-2-C",
    "via": "pk 322.65 · sentido creciente · orientación este",
    "visto": "2026-12-07"
+  },
+  "dgt-30796643": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30796643",
+   "inicio": "2026-12-07",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 320.0–320.7 · sentido creciente · orientación este",
+   "visto": "2026-12-07"
+  },
+  "dgt-30796904": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30796904",
+   "inicio": "2026-12-07",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 319.0–320.0 · sentido creciente · orientación este",
+   "visto": "2026-12-07"
   }
  },
  "alvarado-pedro-de": {
