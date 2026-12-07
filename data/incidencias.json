@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-07T23:01+01:00",
+ "actualizado": "2026-12-08T00:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 54,
-   "ultima_ok": "2026-12-07T23:01+01:00"
+   "n": 58,
+   "ultima_ok": "2026-12-08T00:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 2,
-   "ultima_ok": "2026-12-07T23:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-12-08T00:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -418,6 +418,20 @@
    "nombre": "Calle de San Alberto Magno"
   },
   {
+   "id": "zgz-31953",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "VILLAHERMOSA(DUQUESA), 121",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 10 hasta las 14 horas.",
+   "inicio": "2026-12-09",
+   "fin": "2026-12-09",
+   "lat": 41.6455103,
+   "lon": -0.9099449,
+   "precision": "portal",
+   "nombre": "Calle de la Duquesa de Villahermosa"
+  },
+  {
    "id": "zgz-31780",
    "fuente": "Ayuntamiento",
    "tipo": "Obras",
@@ -444,6 +458,21 @@
    "lon": -0.8944128,
    "precision": "portal",
    "nombre": "Calle Jerónimo Borao"
+  },
+  {
+   "id": "zgz-31952",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "ESPAÑA PLAZA DE PÑF, 2",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
+   "inicio": "2026-12-09",
+   "fin": "2026-12-09",
+   "lat": 41.7614286,
+   "lon": -0.7962405,
+   "precision": "portal",
+   "barrio": "Peñaflor",
+   "nombre": "Plaza de España"
   },
   {
    "id": "zgz-31901",
@@ -474,6 +503,20 @@
    "nombre": "Calle Pedro Villacampa"
   },
   {
+   "id": "zgz-31951",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "GRAN VIA, 29",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
+   "inicio": "2026-12-09",
+   "fin": "2026-12-09",
+   "lat": 41.6472162791982,
+   "lon": -0.8880738961479174,
+   "precision": "aprox",
+   "nombre": "Calle Gran Via"
+  },
+  {
    "id": "zgz-31660",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -486,6 +529,20 @@
    "lon": -0.930317,
    "precision": "portal",
    "nombre": "Calle Centauro"
+  },
+  {
+   "id": "zgz-31923",
+   "fuente": "Ayuntamiento",
+   "tipo": "Corte",
+   "titulo": "COSO, 11",
+   "via": "",
+   "detalle": "Reforma integral",
+   "inicio": "2026-12-09",
+   "fin": "2026-12-10",
+   "lat": 41.653407,
+   "lon": -0.882609,
+   "precision": "portal",
+   "nombre": "Calle del Coso"
   },
   {
    "id": "zgz-31722",
@@ -908,6 +965,20 @@
    "fin": null,
    "lat": 41.618084,
    "lon": -1.0432049,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30800689",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 504.621 · sentido creciente · orientación norte",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-07",
+   "fin": null,
+   "lat": 41.69189,
+   "lon": -0.87027,
    "precision": "exacta"
   }
  ]
