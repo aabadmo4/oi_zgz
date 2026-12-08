@@ -6234,7 +6234,29 @@
    "inicio": "2026-12-08",
    "tipo": "Otros",
    "titulo": "A-2",
-   "via": "pk 320.2–320.4 · sentido creciente · orientación este",
+   "via": "pk 320.2–320.538 · sentido creciente · orientación este",
+   "visto": "2026-12-08"
+  },
+  "dgt-30820500": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30820500",
+   "inicio": "2026-12-08",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 320.2–320.538 · sentido creciente · orientación este",
+   "visto": "2026-12-08"
+  },
+  "dgt-30820547": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30820547",
+   "inicio": "2026-12-08",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 303.3–303.4 · sentido decreciente · orientación oeste",
    "visto": "2026-12-08"
   }
  },
