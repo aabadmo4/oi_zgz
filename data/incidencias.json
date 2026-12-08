@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-08T23:01+01:00",
+ "actualizado": "2026-12-09T00:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 58,
-   "ultima_ok": "2026-12-08T23:01+01:00"
+   "n": 64,
+   "ultima_ok": "2026-12-09T00:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 4,
-   "ultima_ok": "2026-12-08T23:01+01:00"
+   "n": 5,
+   "ultima_ok": "2026-12-09T00:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -172,6 +172,20 @@
    "nombre": "Calle de Biarritz"
   },
   {
+   "id": "zgz-31959",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "VILLAHERMOSA(DUQUESA), 139",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 16 horas",
+   "inicio": "2026-12-10",
+   "fin": "2026-12-10",
+   "lat": 41.6445858,
+   "lon": -0.9126947,
+   "precision": "portal",
+   "nombre": "Calle de la Duquesa de Villahermosa"
+  },
+  {
    "id": "zgz-31932",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -227,6 +241,20 @@
    "precision": "portal",
    "barrio": "Garrapinillos",
    "nombre": "Calle La Sagrada"
+  },
+  {
+   "id": "zgz-31957",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "ARAGON (CORONA DE), 16",
+   "via": "Entre Avda. Valencia y C/ Concepción Arenal",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
+   "inicio": "2026-12-10",
+   "fin": "2026-12-10",
+   "lat": 41.6438358,
+   "lon": -0.8974616,
+   "precision": "calle",
+   "nombre": "Calle Corona de Aragón"
   },
   {
    "id": "zgz-31591",
@@ -430,6 +458,48 @@
    "lon": -0.9099449,
    "precision": "portal",
    "nombre": "Calle de la Duquesa de Villahermosa"
+  },
+  {
+   "id": "zgz-31956",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "ORO GIRAL LUIS A. , 11",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
+   "inicio": "2026-12-10",
+   "fin": "2026-12-10",
+   "lat": 41.6447778,
+   "lon": -0.8978879,
+   "precision": "calle",
+   "trazado": [
+    [
+     [
+      41.645314,
+      -0.897395
+     ],
+     [
+      41.645252,
+      -0.897453
+     ],
+     [
+      41.644886,
+      -0.897788
+     ],
+     [
+      41.644322,
+      -0.898307
+     ],
+     [
+      41.644294,
+      -0.898332
+     ],
+     [
+      41.64424,
+      -0.898379
+     ]
+    ]
+   ],
+   "nombre": "Calle de Luis Antonio Oro Giral"
   },
   {
    "id": "zgz-31780",
@@ -665,6 +735,48 @@
    "lon": -0.922707,
    "precision": "portal",
    "nombre": "Calle Ángela Bravo Ortega"
+  },
+  {
+   "id": "zgz-31954",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "SERRANO JOSE(MAESTRO), 8",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
+   "inicio": "2026-12-10",
+   "fin": "2026-12-10",
+   "lat": 41.646954697447455,
+   "lon": -0.8975107008363078,
+   "precision": "aprox",
+   "nombre": "Calle Maestro José Serrano"
+  },
+  {
+   "id": "zgz-31955",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "VALENCIA AVENIDA DE, 55",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
+   "inicio": "2026-12-10",
+   "fin": "2026-12-10",
+   "lat": 41.645632,
+   "lon": -0.898399,
+   "precision": "portal",
+   "nombre": "Avenida de Valencia"
+  },
+  {
+   "id": "zgz-31958",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "BRETON TOMAS(MAESTRO), 14",
+   "via": "Entre Avda. Valencia y C/ Juan José Lorente",
+   "detalle": "Cortes de Agua. Desde las 10 hasta las 18 horas",
+   "inicio": "2026-12-10",
+   "fin": "2026-12-10",
+   "lat": 41.6440133,
+   "lon": -0.8944865,
+   "precision": "portal",
+   "nombre": "Calle Maestro Tomás Bretón"
   },
   {
    "id": "zgz-31451",
@@ -954,20 +1066,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30820255",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 320.5–320.8 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-08",
-   "fin": null,
-   "lat": 41.680153,
-   "lon": -0.89805704,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30821806",
    "fuente": "DGT",
    "tipo": "Otros",
@@ -993,6 +1091,34 @@
    "fin": null,
    "lat": 41.67963,
    "lon": -0.88244885,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30822579",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-68",
+   "via": "pk 248.349 · sentido decreciente · orientación sureste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-08",
+   "fin": null,
+   "lat": 41.695553,
+   "lon": -0.981302,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30822665",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-129",
+   "via": "pk 1.146 · sentido decreciente · orientación noroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-08",
+   "fin": null,
+   "lat": 41.67081,
+   "lon": -0.81328,
    "precision": "exacta"
   }
  ]
