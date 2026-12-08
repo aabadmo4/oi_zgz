@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T00:02+01:00",
+ "actualizado": "2026-12-08T01:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 58,
-   "ultima_ok": "2026-12-08T00:01+01:00"
+   "ultima_ok": "2026-12-08T01:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 3,
-   "ultima_ok": "2026-12-08T00:01+01:00"
+   "ultima_ok": "2026-12-08T01:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -514,7 +514,7 @@
    "lat": 41.6472162791982,
    "lon": -0.8880738961479174,
    "precision": "aprox",
-   "nombre": "Calle Gran Via"
+   "nombre": "Calle Gran Vía"
   },
   {
    "id": "zgz-31660",
@@ -968,17 +968,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30800689",
+   "id": "dgt-30800956",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "N-330",
-   "via": "pk 504.621 · sentido creciente · orientación norte",
+   "titulo": "N-2",
+   "via": "pk 326.913 · sentido decreciente · orientación oeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
-   "inicio": "2026-12-07",
+   "inicio": "2026-12-08",
    "fin": null,
-   "lat": 41.69189,
-   "lon": -0.87027,
+   "lat": 41.665543,
+   "lon": -0.83683,
    "precision": "exacta"
   }
  ]
