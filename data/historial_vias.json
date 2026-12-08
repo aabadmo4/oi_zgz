@@ -6234,7 +6234,7 @@
    "inicio": "2026-12-08",
    "tipo": "Otros",
    "titulo": "A-2",
-   "via": "pk 320.2–320.538 · sentido creciente · orientación este",
+   "via": "pk 320.5–320.8 · sentido creciente · orientación este",
    "visto": "2026-12-08"
   },
   "dgt-30820500": {
@@ -6268,6 +6268,17 @@
    "tipo": "Otros",
    "titulo": "A-2",
    "via": "pk 322.5–322.6 · sentido creciente · orientación este",
+   "visto": "2026-12-08"
+  },
+  "dgt-30822061": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30822061",
+   "inicio": "2026-12-08",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 322.1–323.2 · sentido decreciente · orientación oeste",
    "visto": "2026-12-08"
   }
  },
