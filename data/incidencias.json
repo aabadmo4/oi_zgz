@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T22:01+01:00",
+ "actualizado": "2026-12-09T23:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 64,
-   "ultima_ok": "2026-12-09T22:00+01:00"
+   "ultima_ok": "2026-12-09T23:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 6,
-   "ultima_ok": "2026-12-09T22:00+01:00"
+   "ultima_ok": "2026-12-09T23:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1052,6 +1052,20 @@
    "nombre": "Avenida de Valencia"
   },
   {
+   "id": "dgt-30684411",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 18.0–18.7 · sentido decreciente · orientación noreste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-09",
+   "fin": "2026-12-10",
+   "lat": 41.638493,
+   "lon": -0.8314978,
+   "precision": "exacta"
+  },
+  {
    "id": "dgt-30798868",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1119,20 +1133,6 @@
    "fin": null,
    "lat": 41.67962,
    "lon": -0.88124794,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30850260",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 319.846 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-09",
-   "fin": null,
-   "lat": 41.68141,
-   "lon": -0.90943,
    "precision": "exacta"
   }
  ]
