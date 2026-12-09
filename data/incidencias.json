@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T12:02+01:00",
+ "actualizado": "2026-12-09T13:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 64,
-   "ultima_ok": "2026-12-09T12:01+01:00"
+   "ultima_ok": "2026-12-09T13:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 10,
-   "ultima_ok": "2026-12-09T12:01+01:00"
+   "n": 6,
+   "ultima_ok": "2026-12-09T13:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1052,20 +1052,6 @@
    "nombre": "Avenida de Valencia"
   },
   {
-   "id": "dgt-30701972",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-23",
-   "via": "pk 292.4–292.7 · sentido creciente · orientación norte",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-09",
-   "fin": "2026-12-09",
-   "lat": 41.688263,
-   "lon": -0.8326586,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30829494",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1122,34 +1108,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30827096",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 17.4–18.5 · sentido creciente · orientación sur",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-09",
-   "fin": null,
-   "lat": 41.63449,
-   "lon": -0.8343696,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30833586",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 16.0–18.0 · sentido creciente · orientación sureste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-09",
-   "fin": "2026-12-09",
-   "lat": 41.638504,
-   "lon": -0.83167124,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30831557",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1164,31 +1122,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30834150",
+   "id": "dgt-30833586",
    "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-129",
-   "via": "pk 1.742 · sentido decreciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 16.0–18.0 · sentido creciente · orientación sureste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
    "inicio": "2026-12-09",
-   "fin": null,
-   "lat": 41.67375,
-   "lon": -0.80734,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30835340",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 251.718 · sentido creciente · orientación noroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-09",
-   "fin": null,
-   "lat": 41.70389,
-   "lon": -1.014593,
+   "fin": "2026-12-09",
+   "lat": 41.638504,
+   "lon": -0.83167124,
    "precision": "exacta"
   }
  ]
