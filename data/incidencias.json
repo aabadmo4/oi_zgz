@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T06:01+01:00",
+ "actualizado": "2026-12-09T06:48+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 64,
-   "ultima_ok": "2026-12-09T06:01+01:00"
+   "ultima_ok": "2026-12-09T06:48+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 2,
-   "ultima_ok": "2026-12-09T06:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-09T06:48+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1077,6 +1077,34 @@
    "fin": null,
    "lat": 41.62304,
    "lon": -0.8556753,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30824219",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-09",
+   "fin": null,
+   "lat": 41.624924,
+   "lon": -0.8490524,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30824559",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 14.75–15.2 · sentido decreciente · orientación noreste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-09",
+   "fin": null,
+   "lat": 41.665405,
+   "lon": -0.83814114,
    "precision": "exacta"
   }
  ]
