@@ -6269,6 +6269,28 @@
    "titulo": "A-2",
    "via": "pk 329.6–330.0 · sentido creciente · orientación sureste",
    "visto": "2026-12-09"
+  },
+  "dgt-30830694": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30830694",
+   "inicio": "2026-12-09",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 311.928 · sentido decreciente · orientación sur",
+   "visto": "2026-12-09"
+  },
+  "dgt-30831990": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30831990",
+   "inicio": "2026-12-09",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 314.556 · sentido creciente · orientación noreste",
+   "visto": "2026-12-09"
   }
  },
  "alvarado-pedro-de": {
@@ -7158,6 +7180,17 @@
    "inicio": "2026-12-09",
    "tipo": "Corte",
    "titulo": "COSO, 11",
+   "via": "",
+   "visto": "2026-12-09"
+  },
+  "zgz-31960": {
+   "detalle": "Hasta 26-02-2027 . Continuando las obras de la reforma integral de Coso Alto y Plaza San Miguel.",
+   "fin": "2027-02-26",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-31960",
+   "inicio": "2026-05-25",
+   "tipo": "Corte",
+   "titulo": "COSO, 94",
    "via": "",
    "visto": "2026-12-09"
   }
@@ -11262,6 +11295,17 @@
    "tipo": "Obras",
    "titulo": "Z-40",
    "via": "pk 17.4–18.5 · sentido creciente · orientación sur",
+   "visto": "2026-12-09"
+  },
+  "dgt-30830553": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30830553",
+   "inicio": "2026-12-09",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 33.939 · sentido creciente · orientación noreste",
    "visto": "2026-12-09"
   }
  }

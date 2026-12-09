@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T09:01+01:00",
+ "actualizado": "2026-12-09T10:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 64,
-   "ultima_ok": "2026-12-09T09:01+01:00"
+   "ultima_ok": "2026-12-09T10:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 10,
-   "ultima_ok": "2026-12-09T09:01+01:00"
+   "n": 12,
+   "ultima_ok": "2026-12-09T10:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -58,20 +58,6 @@
    "lon": -0.8935064,
    "precision": "calle",
    "nombre": "Calle José Anselmo Clavé"
-  },
-  {
-   "id": "zgz-29395",
-   "fuente": "Ayuntamiento",
-   "tipo": "Corte",
-   "titulo": "COSO, 94",
-   "via": "",
-   "detalle": "Hasta el 26-02-2027 . Continuando las obras de la reforma integral de Coso Alto y Plaza San Miguel.",
-   "inicio": "2026-05-25",
-   "fin": "2027-02-26",
-   "lat": 41.650979,
-   "lon": -0.8772879,
-   "precision": "calle",
-   "nombre": "Calle del Coso"
   },
   {
    "id": "zgz-28867",
@@ -571,6 +557,20 @@
    "lon": -0.8743492,
    "precision": "portal",
    "nombre": "Calle Pedro Villacampa"
+  },
+  {
+   "id": "zgz-31960",
+   "fuente": "Ayuntamiento",
+   "tipo": "Corte",
+   "titulo": "COSO, 94",
+   "via": "",
+   "detalle": "Hasta 26-02-2027 . Continuando las obras de la reforma integral de Coso Alto y Plaza San Miguel.",
+   "inicio": "2026-05-25",
+   "fin": "2027-02-26",
+   "lat": 41.650979,
+   "lon": -0.8772879,
+   "precision": "calle",
+   "nombre": "Calle del Coso"
   },
   {
    "id": "zgz-31951",
@@ -1108,20 +1108,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30825101",
-   "fuente": "DGT",
-   "tipo": "Retención",
-   "titulo": "A-2",
-   "via": "pk 322.0–322.6 · sentido decreciente · orientación oeste",
-   "detalle": "Tráfico lento",
-   "causa": "Tráfico lento",
-   "inicio": "2026-12-09",
-   "fin": null,
-   "lat": 41.67964,
-   "lon": -0.8836497,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30825908",
    "fuente": "DGT",
    "tipo": "Accidente",
@@ -1150,20 +1136,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30828220",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "AP-68",
-   "via": "pk 285.714 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-09",
-   "fin": null,
-   "lat": 41.721607,
-   "lon": -1.008377,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30828293",
    "fuente": "DGT",
    "tipo": "Otros",
@@ -1189,6 +1161,62 @@
    "fin": null,
    "lat": 41.691017,
    "lon": -0.96243906,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30830694",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 311.928 · sentido decreciente · orientación sur",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-09",
+   "fin": null,
+   "lat": 41.634983,
+   "lon": -0.977707,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30830553",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 33.939 · sentido creciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-09",
+   "fin": null,
+   "lat": 41.641975,
+   "lon": -0.970689,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30830902",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-23",
+   "via": "pk 299.165 · sentido decreciente · orientación sur",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-09",
+   "fin": null,
+   "lat": 41.742004,
+   "lon": -0.844091,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30831990",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 314.556 · sentido creciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-09",
+   "fin": null,
+   "lat": 41.65331,
+   "lon": -0.95811,
    "precision": "exacta"
   }
  ]
