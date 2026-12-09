@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T14:02+01:00",
+ "actualizado": "2026-12-09T15:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 64,
-   "ultima_ok": "2026-12-09T14:01+01:00"
+   "ultima_ok": "2026-12-09T15:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 6,
-   "ultima_ok": "2026-12-09T14:01+01:00"
+   "ultima_ok": "2026-12-09T15:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1094,45 +1094,45 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30833586",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 16.0–18.0 · sentido creciente · orientación sureste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-09",
-   "fin": "2026-12-09",
-   "lat": 41.638504,
-   "lon": -0.83167124,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30831557",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 15.0–34.0 · sentido decreciente · orientación suroeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-09",
-   "fin": "2026-12-09",
-   "lat": 41.663124,
-   "lon": -0.83910537,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30837561",
+   "id": "dgt-30839924",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 23.44 · sentido decreciente · orientación este",
+   "titulo": "A-68",
+   "via": "pk 232.811 · sentido creciente · orientación noroeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-09",
    "fin": null,
-   "lat": 41.607643,
-   "lon": -0.878959,
+   "lat": 41.622776,
+   "lon": -0.845556,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30840413",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 20.283 · sentido creciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-09",
+   "fin": null,
+   "lat": 41.62496,
+   "lon": -0.850343,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30840574",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-68",
+   "via": "pk 246.482 · sentido creciente · orientación noroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-09",
+   "fin": null,
+   "lat": 41.68954,
+   "lon": -0.959795,
    "precision": "exacta"
   }
  ]
