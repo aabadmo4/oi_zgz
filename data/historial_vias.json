@@ -11003,10 +11003,10 @@
    "fin": null,
    "fuente": "DGT",
    "id": "dgt-30823237",
-   "inicio": "2026-12-09",
+   "inicio": "2026-12-10",
    "tipo": "Obras",
    "titulo": "Z-40",
-   "via": "pk 20.17–20.77 · sentido creciente · orientación oeste",
+   "via": "pk 20.17–20.3 · sentido creciente · orientación oeste",
    "visto": "2026-12-10"
   },
   "dgt-30824219": {
@@ -11139,6 +11139,17 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 15.528 · sentido creciente · orientación sur",
+   "visto": "2026-12-10"
+  },
+  "dgt-30852031": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30852031",
+   "inicio": "2026-12-10",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 16.3–16.5 · sentido decreciente · orientación noroeste",
    "visto": "2026-12-10"
   }
  }
