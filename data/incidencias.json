@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T22:01+01:00",
+ "actualizado": "2026-12-10T23:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 70,
-   "ultima_ok": "2026-12-10T22:01+01:00"
+   "ultima_ok": "2026-12-10T23:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-10T22:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-10T23:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1272,31 +1272,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30877214",
+   "id": "dgt-30878773",
    "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 22.64–23.0 · sentido creciente · orientación suroeste",
-   "detalle": "Obstáculo en la vía",
-   "causa": "Obstáculo en la vía",
+   "tipo": "Accidente",
+   "titulo": "VS-A-2-C",
+   "via": "pk 315.154 · sentido creciente · orientación noreste",
+   "detalle": "Accidente",
+   "causa": "Accidente",
    "inicio": "2026-12-10",
    "fin": null,
-   "lat": 41.61006,
-   "lon": -0.87491804,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30878182",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 232.96 · sentido decreciente · orientación sureste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.623787,
-   "lon": -0.846793,
+   "lat": 41.65774,
+   "lon": -0.952345,
    "precision": "exacta"
   }
  ]
