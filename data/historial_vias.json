@@ -11251,6 +11251,28 @@
    "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
    "visto": "2026-12-10"
   },
+  "dgt-30854698": {
+   "detalle": "Obras en la vía",
+   "fin": "2026-12-10",
+   "fuente": "DGT",
+   "id": "dgt-30854698",
+   "inicio": "2026-12-10",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 17.0–18.0 · sentido creciente · orientación sureste",
+   "visto": "2026-12-10"
+  },
+  "dgt-30854745": {
+   "detalle": "Obras en la vía",
+   "fin": "2026-12-10",
+   "fuente": "DGT",
+   "id": "dgt-30854745",
+   "inicio": "2026-12-10",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 15.0–28.0 · sentido decreciente · orientación este",
+   "visto": "2026-12-10"
+  },
   "dgt-30855492": {
    "detalle": "Vehículo detenido",
    "fin": null,
@@ -11260,6 +11282,17 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 13.888 · sentido creciente · orientación sur",
+   "visto": "2026-12-10"
+  },
+  "dgt-30861222": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30861222",
+   "inicio": "2026-12-10",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 17.0–18.0 · sentido creciente · orientación sureste",
    "visto": "2026-12-10"
   }
  }
