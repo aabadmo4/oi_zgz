@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T09:01+01:00",
+ "actualizado": "2026-12-10T10:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 68,
-   "ultima_ok": "2026-12-10T09:01+01:00"
+   "ultima_ok": "2026-12-10T10:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 10,
-   "ultima_ok": "2026-12-10T09:01+01:00"
+   "n": 5,
+   "ultima_ok": "2026-12-10T10:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1018,7 +1018,7 @@
    "tipo": "Corte",
    "titulo": "CELORRIO SIXTO, 11",
    "via": "",
-   "detalle": "Hasta el 27-11-2026. Continuando con las obras del proyecto de renovación del Parque Tío Jorge y como segunda fase para renovar el ramal de saneamiento que cruza la vía a la altura de Valle de Zuriza",
+   "detalle": "Hasta el 11-12-2026. Continuando con las obras del proyecto de renovación del Parque Tío Jorge y como segunda fase para renovar el ramal de saneamiento que cruza la vía a la altura de Valle de Zuriza",
    "inicio": "2026-11-16",
    "fin": "2026-12-11",
    "lat": 41.6592754,
@@ -1230,20 +1230,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30853549",
-   "fuente": "DGT",
-   "tipo": "Retención",
-   "titulo": "Z-40",
-   "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
-   "detalle": "Tráfico lento",
-   "causa": "Tráfico lento",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.624924,
-   "lon": -0.8490524,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30854737",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1255,34 +1241,6 @@
    "fin": "2026-12-10",
    "lat": 41.720272,
    "lon": -0.8488818,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30855492",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 13.888 · sentido creciente · orientación sur",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.67353,
-   "lon": -0.835783,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30855751",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-23",
-   "via": "pk 269.0 · sentido decreciente · orientación oeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-10",
-   "fin": "2026-12-10",
-   "lat": 41.555477,
-   "lon": -0.98261076,
    "precision": "exacta"
   },
   {
@@ -1300,45 +1258,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30857464",
+   "id": "dgt-30855751",
    "fuente": "DGT",
-   "tipo": "Otros",
+   "tipo": "Obras",
    "titulo": "A-23",
-   "via": "pk 275.754 · sentido decreciente · orientación sur",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
+   "via": "pk 269.0 · sentido decreciente · orientación oeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
    "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.60313,
-   "lon": -0.93686,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30857833",
-   "fuente": "DGT",
-   "tipo": "Retención",
-   "titulo": "A-2",
-   "via": "pk 316.5–318.2 · sentido decreciente · orientación oeste",
-   "detalle": "Tráfico lento",
-   "causa": "Tráfico lento",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.664104,
-   "lon": -0.9398144,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30857925",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "CHE-0101",
-   "via": "pk 1.201 · sentido creciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.6364,
-   "lon": -0.93566,
+   "fin": "2026-12-10",
+   "lat": 41.555477,
+   "lon": -0.98261076,
    "precision": "exacta"
   }
  ]
