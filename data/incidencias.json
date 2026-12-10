@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T18:02+01:00",
+ "actualizado": "2026-12-10T19:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 70,
-   "ultima_ok": "2026-12-10T18:01+01:00"
+   "ultima_ok": "2026-12-10T19:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-10T18:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-12-10T19:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1258,45 +1258,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30872386",
+   "id": "dgt-30874447",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "ZP-2101",
-   "via": "pk 2.72 · sentido decreciente · orientación noroeste",
+   "titulo": "N-330",
+   "via": "pk 504.3–504.32 · sentido decreciente · orientación suroeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-10",
    "fin": null,
-   "lat": 41.64736,
-   "lon": -0.818714,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30873149",
-   "fuente": "DGT",
-   "tipo": "Retención",
-   "titulo": "A-2",
-   "via": "pk 320.5–321.28 · sentido creciente · orientación este",
-   "detalle": "Tráfico lento",
-   "causa": "Tráfico lento",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.67971,
-   "lon": -0.89224625,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30873253",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-2a",
-   "via": "pk 326.251 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.670834,
-   "lon": -0.841571,
+   "lat": 41.689262,
+   "lon": -0.8711889,
    "precision": "exacta"
   }
  ]
