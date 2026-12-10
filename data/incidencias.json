@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T07:01+01:00",
+ "actualizado": "2026-12-10T08:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 68,
-   "ultima_ok": "2026-12-10T07:01+01:00"
+   "ultima_ok": "2026-12-10T08:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-10T07:01+01:00"
+   "n": 8,
+   "ultima_ok": "2026-12-10T08:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -422,6 +422,20 @@
    "nombre": "Calle de Santo Domingo de Silos"
   },
   {
+   "id": "zgz-31974",
+   "fuente": "Ayuntamiento",
+   "tipo": "Corte",
+   "titulo": "COSO, 11",
+   "via": "",
+   "detalle": "Reforma integral",
+   "inicio": "2026-12-10",
+   "fin": "2026-12-10",
+   "lat": 41.653407,
+   "lon": -0.882609,
+   "precision": "portal",
+   "nombre": "Calle del Coso"
+  },
+  {
    "id": "zgz-31425",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -723,14 +737,14 @@
    "nombre": "Calle Pedro Villacampa"
   },
   {
-   "id": "zgz-31960",
+   "id": "zgz-31975",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
    "titulo": "COSO, 94",
    "via": "",
-   "detalle": "Hasta 26-02-2027 . Continuando las obras de la reforma integral de Coso Alto y Plaza San Miguel.",
+   "detalle": "Hasta el 04-03-2027. Continuando las obras de la reforma integral de Coso Alto",
    "inicio": "2026-05-25",
-   "fin": "2027-02-26",
+   "fin": "2027-03-04",
    "lat": 41.650979,
    "lon": -0.8772879,
    "precision": "calle",
@@ -749,20 +763,6 @@
    "lon": -0.930317,
    "precision": "portal",
    "nombre": "Calle Centauro"
-  },
-  {
-   "id": "zgz-31923",
-   "fuente": "Ayuntamiento",
-   "tipo": "Corte",
-   "titulo": "COSO, 11",
-   "via": "",
-   "detalle": "Reforma integral",
-   "inicio": "2026-12-10",
-   "fin": "2026-12-10",
-   "lat": 41.653407,
-   "lon": -0.882609,
-   "precision": "portal",
-   "nombre": "Calle del Coso"
   },
   {
    "id": "zgz-31722",
@@ -1230,34 +1230,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30853114",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 17.9–17.964 · sentido decreciente · orientación norte",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.639393,
-   "lon": -0.8314178,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30853213",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 18.23 · sentido creciente · orientación suroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.63651,
-   "lon": -0.83254,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30853549",
    "fuente": "DGT",
    "tipo": "Retención",
@@ -1269,6 +1241,76 @@
    "fin": null,
    "lat": 41.624924,
    "lon": -0.8490524,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30853883",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-23",
+   "via": "pk 298.239 · sentido creciente · orientación norte",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-10",
+   "fin": null,
+   "lat": 41.73377,
+   "lon": -0.846842,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30854181",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 322.0–322.6 · sentido decreciente · orientación oeste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-10",
+   "fin": null,
+   "lat": 41.67964,
+   "lon": -0.8836497,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30854934",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "A-68",
+   "via": "pk 230.0 · sentido decreciente · orientación sureste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-10",
+   "fin": null,
+   "lat": 41.604263,
+   "lon": -0.8264776,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30855492",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 13.888 · sentido creciente · orientación sur",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-10",
+   "fin": null,
+   "lat": 41.67353,
+   "lon": -0.835783,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30855508",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 506.645 · sentido creciente · orientación norte",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-10",
+   "fin": null,
+   "lat": 41.70873,
+   "lon": -0.86266,
    "precision": "exacta"
   }
  ]

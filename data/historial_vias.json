@@ -6236,6 +6236,17 @@
    "titulo": "A-2",
    "via": "pk 315.6–315.7 · sentido creciente · orientación noreste",
    "visto": "2026-12-10"
+  },
+  "dgt-30854181": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30854181",
+   "inicio": "2026-12-10",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 322.0–322.6 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-10"
   }
  },
  "alvarado-pedro-de": {
@@ -7102,6 +7113,28 @@
    "tipo": "Otros",
    "titulo": "COSO, 121",
    "via": "A la altura del nº 121",
+   "visto": "2026-12-10"
+  },
+  "zgz-31974": {
+   "detalle": "Reforma integral",
+   "fin": "2026-12-10",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-31974",
+   "inicio": "2026-12-10",
+   "tipo": "Corte",
+   "titulo": "COSO, 11",
+   "via": "",
+   "visto": "2026-12-10"
+  },
+  "zgz-31975": {
+   "detalle": "Hasta el 04-03-2027. Continuando las obras de la reforma integral de Coso Alto",
+   "fin": "2027-03-04",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-31975",
+   "inicio": "2026-05-25",
+   "tipo": "Corte",
+   "titulo": "COSO, 94",
+   "via": "",
    "visto": "2026-12-10"
   }
  },
@@ -11205,6 +11238,17 @@
    "tipo": "Retención",
    "titulo": "Z-40",
    "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
+   "visto": "2026-12-10"
+  },
+  "dgt-30855492": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30855492",
+   "inicio": "2026-12-10",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 13.888 · sentido creciente · orientación sur",
    "visto": "2026-12-10"
   }
  }
