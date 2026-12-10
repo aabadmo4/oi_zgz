@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T16:02+01:00",
+ "actualizado": "2026-12-10T17:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 70,
-   "ultima_ok": "2026-12-10T16:01+01:00"
+   "ultima_ok": "2026-12-10T17:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-10T16:01+01:00"
+   "n": 1,
+   "ultima_ok": "2026-12-10T17:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1241,62 +1241,6 @@
    "fin": null,
    "lat": 41.686222,
    "lon": -0.97269744,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30854777",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-68",
-   "via": "pk 246.0–260.0 · sentido decreciente · orientación sureste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-10",
-   "fin": "2026-12-10",
-   "lat": 41.686012,
-   "lon": -0.95413303,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30868867",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 27.881 · sentido decreciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.61234,
-   "lon": -0.93008,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30869605",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 300.419 · sentido decreciente · orientación sur",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.75227,
-   "lon": -0.838389,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30870327",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 320.36 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.680664,
-   "lon": -0.90335,
    "precision": "exacta"
   }
  ]
