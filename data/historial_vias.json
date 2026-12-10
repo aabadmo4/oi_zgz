@@ -11017,7 +11017,7 @@
    "inicio": "2026-12-10",
    "tipo": "Obras",
    "titulo": "Z-40",
-   "via": "pk 20.17–20.3 · sentido creciente · orientación oeste",
+   "via": "pk 20.0–20.95 · sentido creciente · orientación oeste",
    "visto": "2026-12-10"
   },
   "dgt-30824219": {
@@ -11172,6 +11172,39 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 17.964 · sentido decreciente · orientación norte",
+   "visto": "2026-12-10"
+  },
+  "dgt-30853114": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30853114",
+   "inicio": "2026-12-10",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 17.9–17.964 · sentido decreciente · orientación norte",
+   "visto": "2026-12-10"
+  },
+  "dgt-30853213": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30853213",
+   "inicio": "2026-12-10",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 18.23 · sentido creciente · orientación suroeste",
+   "visto": "2026-12-10"
+  },
+  "dgt-30853549": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30853549",
+   "inicio": "2026-12-10",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
    "visto": "2026-12-10"
   }
  }
