@@ -1,22 +1,79 @@
 {
- "actualizado": "2026-12-10T23:01+01:00",
+ "actualizado": "2026-12-11T00:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
-   "ok": true,
-   "n": 70,
-   "ultima_ok": "2026-12-10T23:01+01:00"
+   "ok": false,
+   "n": 59,
+   "ultima_ok": "2026-12-10T23:01+01:00",
+   "conservados": true
   },
   "dgt": {
    "ok": true,
    "n": 4,
-   "ultima_ok": "2026-12-10T23:01+01:00"
+   "ultima_ok": "2026-12-11T00:01+01:00"
   }
  },
- "sin_ubicar": 3,
+ "sin_ubicar": 0,
  "incidencias": [
+  {
+   "id": "dgt-30798868",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "N-232",
+   "via": "pk 247.6–247.7 · sentido creciente · orientación noroeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-07",
+   "fin": null,
+   "lat": 41.686222,
+   "lon": -0.97269744,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30876805",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 322.2–322.8 · sentido decreciente · orientación oeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-10",
+   "fin": null,
+   "lat": 41.67962,
+   "lon": -0.88124794,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30876775",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 322.2–323.2 · sentido decreciente · orientación oeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-10",
+   "fin": null,
+   "lat": 41.67962,
+   "lon": -0.88124794,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30879321",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 320.35–320.4 · sentido decreciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-10",
+   "fin": null,
+   "lat": 41.68078,
+   "lon": -0.90346324,
+   "precision": "exacta"
+  },
   {
    "id": "zgz-25688",
    "fuente": "Ayuntamiento",
@@ -282,20 +339,6 @@
    "nombre": "Calle de Biarritz"
   },
   {
-   "id": "zgz-31959",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "VILLAHERMOSA(DUQUESA), 139",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 16 horas",
-   "inicio": "2026-12-10",
-   "fin": "2026-12-10",
-   "lat": 41.6445858,
-   "lon": -0.9126947,
-   "precision": "portal",
-   "nombre": "Calle de la Duquesa de Villahermosa"
-  },
-  {
    "id": "zgz-31932",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -350,20 +393,6 @@
    "lon": -0.873678,
    "precision": "portal",
    "nombre": "Calle del Heroísmo"
-  },
-  {
-   "id": "zgz-31957",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ARAGON (CORONA DE), 16",
-   "via": "Entre Avda. Valencia y C/ Concepción Arenal",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
-   "inicio": "2026-12-10",
-   "fin": "2026-12-10",
-   "lat": 41.6438358,
-   "lon": -0.8974616,
-   "precision": "calle",
-   "nombre": "Calle Corona de Aragón"
   },
   {
    "id": "zgz-31591",
@@ -434,20 +463,6 @@
    "lon": -0.861083,
    "precision": "portal",
    "nombre": "Calle de Santo Domingo de Silos"
-  },
-  {
-   "id": "zgz-31974",
-   "fuente": "Ayuntamiento",
-   "tipo": "Corte",
-   "titulo": "COSO, 11",
-   "via": "",
-   "detalle": "Reforma integral",
-   "inicio": "2026-12-10",
-   "fin": "2026-12-10",
-   "lat": 41.653407,
-   "lon": -0.882609,
-   "precision": "portal",
-   "nombre": "Calle del Coso"
   },
   {
    "id": "zgz-31425",
@@ -653,48 +668,6 @@
    "nombre": "Calle de San Alberto Magno"
   },
   {
-   "id": "zgz-31956",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ORO GIRAL LUIS A. , 11",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
-   "inicio": "2026-12-10",
-   "fin": "2026-12-10",
-   "lat": 41.6447778,
-   "lon": -0.8978879,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.645314,
-      -0.897395
-     ],
-     [
-      41.645252,
-      -0.897453
-     ],
-     [
-      41.644886,
-      -0.897788
-     ],
-     [
-      41.644322,
-      -0.898307
-     ],
-     [
-      41.644294,
-      -0.898332
-     ],
-     [
-      41.64424,
-      -0.898379
-     ]
-    ]
-   ],
-   "nombre": "Calle de Luis Antonio Oro Giral"
-  },
-  {
    "id": "zgz-31780",
    "fuente": "Ayuntamiento",
    "tipo": "Obras",
@@ -885,62 +858,6 @@
     ]
    ],
    "nombre": "Calle de Luis Ram de Viú"
-  },
-  {
-   "id": "zgz-31938",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "BRAVO ORTEGA ANGELA , 15",
-   "via": "",
-   "detalle": "Para realizar la reposición de la señalización horizontal a la altura del n.o 15",
-   "inicio": "2026-12-10",
-   "fin": "2026-12-10",
-   "lat": 41.652756,
-   "lon": -0.922707,
-   "precision": "portal",
-   "nombre": "Calle Ángela Bravo Ortega"
-  },
-  {
-   "id": "zgz-31954",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "SERRANO JOSE(MAESTRO), 8",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
-   "inicio": "2026-12-10",
-   "fin": "2026-12-10",
-   "lat": 41.646954697447455,
-   "lon": -0.8975107008363078,
-   "precision": "aprox",
-   "nombre": "Calle Maestro José Serrano"
-  },
-  {
-   "id": "zgz-31955",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "VALENCIA AVENIDA DE, 55",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
-   "inicio": "2026-12-10",
-   "fin": "2026-12-10",
-   "lat": 41.645632,
-   "lon": -0.898399,
-   "precision": "portal",
-   "nombre": "Avenida de Valencia"
-  },
-  {
-   "id": "zgz-31958",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "BRETON TOMAS(MAESTRO), 14",
-   "via": "Entre Avda. Valencia y C/ Juan José Lorente",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 18 horas",
-   "inicio": "2026-12-10",
-   "fin": "2026-12-10",
-   "lat": 41.6440133,
-   "lon": -0.8944865,
-   "precision": "portal",
-   "nombre": "Calle Maestro Tomás Bretón"
   },
   {
    "id": "zgz-31451",
@@ -1228,62 +1145,6 @@
    "lon": -0.8742479,
    "precision": "portal",
    "nombre": "Calle de Policarpo Romea"
-  },
-  {
-   "id": "dgt-30798868",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "N-232",
-   "via": "pk 247.6–247.7 · sentido creciente · orientación noroeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-07",
-   "fin": null,
-   "lat": 41.686222,
-   "lon": -0.97269744,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30876775",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 322.2–323.2 · sentido decreciente · orientación oeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.67962,
-   "lon": -0.88124794,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30876805",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 322.2–323.8 · sentido decreciente · orientación oeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.67962,
-   "lon": -0.88124794,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30878773",
-   "fuente": "DGT",
-   "tipo": "Accidente",
-   "titulo": "VS-A-2-C",
-   "via": "pk 315.154 · sentido creciente · orientación noreste",
-   "detalle": "Accidente",
-   "causa": "Accidente",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.65774,
-   "lon": -0.952345,
-   "precision": "exacta"
   }
  ]
 }
