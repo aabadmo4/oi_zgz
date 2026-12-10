@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-10T12:01+01:00",
+ "actualizado": "2026-12-10T13:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 68,
-   "ultima_ok": "2026-12-10T12:01+01:00"
+   "n": 70,
+   "ultima_ok": "2026-12-10T13:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 8,
-   "ultima_ok": "2026-12-10T12:01+01:00"
+   "n": 6,
+   "ultima_ok": "2026-12-10T13:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -336,6 +336,20 @@
    "lon": -0.8946502,
    "precision": "portal",
    "nombre": "Calle Maestro Tomás Bretón"
+  },
+  {
+   "id": "zgz-31984",
+   "fuente": "Ayuntamiento",
+   "tipo": "Corte",
+   "titulo": "HEROISMO, 1",
+   "via": "",
+   "detalle": "Para la reparación del firme",
+   "inicio": "2026-12-11",
+   "fin": "2026-12-12",
+   "lat": 41.651362,
+   "lon": -0.873678,
+   "precision": "portal",
+   "nombre": "Calle del Heroísmo"
   },
   {
    "id": "zgz-31957",
@@ -772,7 +786,7 @@
    "via": "",
    "detalle": "Continuando la canalización eléctrica entre Calle la Torre y el no 10",
    "inicio": "2026-11-20",
-   "fin": "2026-12-11",
+   "fin": "2026-12-23",
    "lat": 41.649986,
    "lon": -0.872402,
    "precision": "portal",
@@ -992,7 +1006,7 @@
    "via": "",
    "detalle": "Continuando con la canalización eléctrica",
    "inicio": "2026-11-27",
-   "fin": "2026-12-11",
+   "fin": "2026-12-23",
    "lat": 41.650294,
    "lon": -0.873747,
    "precision": "portal",
@@ -1202,6 +1216,20 @@
    "nombre": "Avenida de Valencia"
   },
   {
+   "id": "zgz-31651",
+   "fuente": "Ayuntamiento",
+   "tipo": "Corte",
+   "titulo": "ROMEA POLICARPO, 8",
+   "via": "",
+   "detalle": "Hasta el 24-11-2026. Continuando la canalización eléctrica entre las calles Antonio Agustín y Heroismo",
+   "inicio": "2026-11-13",
+   "fin": "2026-12-23",
+   "lat": 41.6506564,
+   "lon": -0.8742479,
+   "precision": "portal",
+   "nombre": "Calle de Policarpo Romea"
+  },
+  {
    "id": "dgt-30798868",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1258,20 +1286,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30854737",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-23",
-   "via": "pk 296.7–297.1 · sentido decreciente · orientación suroeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-10",
-   "fin": "2026-12-10",
-   "lat": 41.720272,
-   "lon": -0.8488818,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30854777",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1286,31 +1300,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30862072",
+   "id": "dgt-30854737",
    "fuente": "DGT",
-   "tipo": "Otros",
+   "tipo": "Obras",
    "titulo": "A-23",
-   "via": "pk 295.871 · sentido creciente · orientación noroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
+   "via": "pk 296.7–297.1 · sentido decreciente · orientación suroeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
    "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.71311,
-   "lon": -0.849245,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30864351",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "ZP-2105",
-   "via": "pk 0.02 · sentido creciente · orientación suroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-10",
-   "fin": null,
-   "lat": 41.60492,
-   "lon": -0.82818,
+   "fin": "2026-12-10",
+   "lat": 41.720272,
+   "lon": -0.8488818,
    "precision": "exacta"
   }
  ]
