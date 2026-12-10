@@ -11294,6 +11294,17 @@
    "titulo": "Z-40",
    "via": "pk 17.0–18.0 · sentido creciente · orientación sureste",
    "visto": "2026-12-10"
+  },
+  "dgt-30868867": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30868867",
+   "inicio": "2026-12-10",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 27.881 · sentido decreciente · orientación este",
+   "visto": "2026-12-10"
   }
  }
 }
