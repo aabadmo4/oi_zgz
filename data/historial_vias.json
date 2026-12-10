@@ -6247,6 +6247,17 @@
    "titulo": "A-2",
    "via": "pk 322.0–322.6 · sentido decreciente · orientación oeste",
    "visto": "2026-12-10"
+  },
+  "dgt-30857833": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30857833",
+   "inicio": "2026-12-10",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 316.5–318.2 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-10"
   }
  },
  "alvarado-pedro-de": {
