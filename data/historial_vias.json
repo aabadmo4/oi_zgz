@@ -11162,6 +11162,17 @@
    "titulo": "Z-40",
    "via": "pk 16.3–16.5 · sentido decreciente · orientación noroeste",
    "visto": "2026-12-10"
+  },
+  "dgt-30852975": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30852975",
+   "inicio": "2026-12-10",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 17.964 · sentido decreciente · orientación norte",
+   "visto": "2026-12-10"
   }
  }
 }
