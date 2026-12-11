@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T13:01+01:00",
+ "actualizado": "2026-12-11T14:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 62,
-   "ultima_ok": "2026-12-11T13:01+01:00"
+   "ultima_ok": "2026-12-11T14:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-11T13:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-11T14:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1118,34 +1118,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30882537",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 16.0–18.0 · sentido creciente · orientación sureste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-11",
-   "fin": "2026-12-11",
-   "lat": 41.638504,
-   "lon": -0.83167124,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30882600",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 15.0–27.0 · sentido decreciente · orientación este",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-11",
-   "fin": "2026-12-11",
-   "lat": 41.663124,
-   "lon": -0.83910537,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30883971",
    "fuente": "DGT",
    "tipo": "Otros",
@@ -1157,6 +1129,20 @@
    "fin": null,
    "lat": 41.663612,
    "lon": -0.79752886,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30895042",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 17.462–17.5 · sentido creciente · orientación sur",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-11",
+   "fin": null,
+   "lat": 41.64301,
+   "lon": -0.8314931,
    "precision": "exacta"
   }
  ]
