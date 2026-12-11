@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T11:01+01:00",
+ "actualizado": "2026-12-11T12:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 62,
-   "ultima_ok": "2026-12-11T11:01+01:00"
+   "ultima_ok": "2026-12-11T12:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 7,
-   "ultima_ok": "2026-12-11T11:01+01:00"
+   "ultima_ok": "2026-12-11T12:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1104,6 +1104,20 @@
    "precision": "exacta"
   },
   {
+   "id": "dgt-30698879",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "N-125",
+   "via": "pk 8.3–8.7 · sentido decreciente · orientación oeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-11",
+   "fin": "2026-12-11",
+   "lat": 41.660164,
+   "lon": -0.95251197,
+   "precision": "exacta"
+  },
+  {
    "id": "dgt-30798868",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1115,20 +1129,6 @@
    "fin": null,
    "lat": 41.686222,
    "lon": -0.97269744,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30882600",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 15.0–27.0 · sentido decreciente · orientación este",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-11",
-   "fin": "2026-12-11",
-   "lat": 41.663124,
-   "lon": -0.83910537,
    "precision": "exacta"
   },
   {
@@ -1146,6 +1146,20 @@
    "precision": "exacta"
   },
   {
+   "id": "dgt-30882600",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 15.0–27.0 · sentido decreciente · orientación este",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-11",
+   "fin": "2026-12-11",
+   "lat": 41.663124,
+   "lon": -0.83910537,
+   "precision": "exacta"
+  },
+  {
    "id": "dgt-30883971",
    "fuente": "DGT",
    "tipo": "Otros",
@@ -1160,31 +1174,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30889124",
+   "id": "dgt-30891527",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 300.811 · sentido decreciente · orientación sur",
+   "titulo": "N-330",
+   "via": "pk 510.142 · sentido creciente · orientación noroeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-11",
    "fin": null,
-   "lat": 41.75549,
-   "lon": -0.83663,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30889610",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-232",
-   "via": "pk 249.019 · sentido decreciente · orientación sureste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-11",
-   "fin": null,
-   "lat": 41.69294,
-   "lon": -0.98597,
+   "lat": 41.7372,
+   "lon": -0.8455381,
    "precision": "exacta"
   }
  ]
