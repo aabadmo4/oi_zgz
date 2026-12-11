@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T10:01+01:00",
+ "actualizado": "2026-12-11T11:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 62,
-   "ultima_ok": "2026-12-11T10:01+01:00"
+   "ultima_ok": "2026-12-11T11:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 6,
-   "ultima_ok": "2026-12-11T10:01+01:00"
+   "n": 7,
+   "ultima_ok": "2026-12-11T11:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -205,7 +205,7 @@
    "via": "",
    "detalle": "Hasta el 12-12-2026. Para realizar obras de urbanización en el ámbito del Área de Intervención G-56-13.",
    "inicio": "2026-04-29",
-   "fin": "2026-12-12",
+   "fin": "2027-01-29",
    "lat": 41.652847,
    "lon": -0.927444,
    "precision": "portal",
@@ -604,7 +604,7 @@
    "via": "",
    "detalle": "Continuando con la canalización eléctrica por dicha calle",
    "inicio": "2026-12-09",
-   "fin": "2026-12-11",
+   "fin": "2026-12-18",
    "lat": 41.650904,
    "lon": -0.930188,
    "precision": "portal",
@@ -937,7 +937,7 @@
    "via": "",
    "detalle": "Para efectuar la reposición de pavimentos sobre dos reparaciones de tubería de abastecimiento efectuadas por las brigadas municipales",
    "inicio": "2026-11-23",
-   "fin": "2026-12-11",
+   "fin": "2026-12-22",
    "lat": 41.6531941,
    "lon": -0.9080364,
    "precision": "portal",
@@ -1160,17 +1160,31 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30887392",
+   "id": "dgt-30889124",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "N-232",
-   "via": "pk 251.219 · sentido decreciente · orientación este",
+   "titulo": "A-23",
+   "via": "pk 300.811 · sentido decreciente · orientación sur",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-11",
    "fin": null,
-   "lat": 41.704807,
-   "lon": -1.0065267,
+   "lat": 41.75549,
+   "lon": -0.83663,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30889610",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-232",
+   "via": "pk 249.019 · sentido decreciente · orientación sureste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-11",
+   "fin": null,
+   "lat": 41.69294,
+   "lon": -0.98597,
    "precision": "exacta"
   }
  ]
