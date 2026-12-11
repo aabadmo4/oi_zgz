@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T19:01+01:00",
+ "actualizado": "2026-12-11T20:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 62,
-   "ultima_ok": "2026-12-11T19:01+01:00"
+   "ultima_ok": "2026-12-11T20:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 2,
-   "ultima_ok": "2026-12-11T19:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-12-11T20:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -1115,6 +1115,20 @@
    "fin": null,
    "lat": 41.663612,
    "lon": -0.7975285,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30903626",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 287.455 · sentido decreciente · orientación noroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-11",
+   "fin": null,
+   "lat": 41.71619,
+   "lon": -0.98848,
    "precision": "exacta"
   }
  ]
