@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-11T23:01+01:00",
+ "actualizado": "2026-12-12T00:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 62,
-   "ultima_ok": "2026-12-11T23:01+01:00"
+   "n": 45,
+   "ultima_ok": "2026-12-12T00:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 4,
-   "ultima_ok": "2026-12-11T23:01+01:00"
+   "n": 2,
+   "ultima_ok": "2026-12-12T00:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -58,130 +58,6 @@
    "lon": -0.8935064,
    "precision": "calle",
    "nombre": "Calle José Anselmo Clavé"
-  },
-  {
-   "id": "zgz-31961",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "COSO, 121",
-   "via": "A la altura del nº 121",
-   "detalle": "Para tender el cable tras realizar la canalización eléctrica",
-   "inicio": "2026-12-11",
-   "fin": "2026-12-11",
-   "lat": 41.6535158,
-   "lon": -0.883028,
-   "precision": "calle",
-   "nombre": "Calle del Coso"
-  },
-  {
-   "id": "zgz-31962",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ARAGON JUAN DE (DON), 16",
-   "via": "Entre C/ Torrejón y C/ Martín Carrillo",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas.",
-   "inicio": "2026-12-11",
-   "fin": "2026-12-11",
-   "lat": 41.6535285,
-   "lon": -0.8752669,
-   "precision": "portal",
-   "nombre": "Calle de Don Juan de Aragón"
-  },
-  {
-   "id": "zgz-31964",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ASTURIAS",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
-   "inicio": "2026-12-11",
-   "fin": "2026-12-11",
-   "lat": 41.6494332,
-   "lon": -0.8957492,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.649926,
-      -0.895636
-     ],
-     [
-      41.649853,
-      -0.895653
-     ],
-     [
-      41.649632,
-      -0.895706
-     ],
-     [
-      41.649403,
-      -0.895756
-     ],
-     [
-      41.649347,
-      -0.895768
-     ],
-     [
-      41.649025,
-      -0.895839
-     ],
-     [
-      41.648947,
-      -0.89588
-     ]
-    ]
-   ],
-   "nombre": "Calle de Asturias"
-  },
-  {
-   "id": "zgz-31967",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "REBOLLEDO RODRIGO DE, 11",
-   "via": "",
-   "detalle": "Números impares, entre C/ Santo Domingo de Silos y C/ Salvador Minguijón",
-   "inicio": "2026-12-11",
-   "fin": "2026-12-11",
-   "lat": 41.6459811,
-   "lon": -0.8626608,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.645831,
-      -0.86115
-     ],
-     [
-      41.645872,
-      -0.861536
-     ],
-     [
-      41.645901,
-      -0.861835
-     ],
-     [
-      41.64591,
-      -0.861949
-     ],
-     [
-      41.645919,
-      -0.862046
-     ],
-     [
-      41.646021,
-      -0.863055
-     ],
-     [
-      41.64612,
-      -0.864067
-     ],
-     [
-      41.646131,
-      -0.864172
-     ]
-    ]
-   ],
-   "nombre": "Calle Rodrigo Rebolledo"
   },
   {
    "id": "zgz-28867",
@@ -366,48 +242,6 @@
    "nombre": "Calle Doctor Iranzo"
   },
   {
-   "id": "zgz-31963",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "SAN PEDRO ARBUES, 10",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
-   "inicio": "2026-12-11",
-   "fin": "2026-12-11",
-   "lat": 41.6510688,
-   "lon": -0.8958517,
-   "precision": "calle",
-   "nombre": "Calle de San Pedro Arbués"
-  },
-  {
-   "id": "zgz-31965",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "MONCAYO, 8",
-   "via": "Números pares, del n.º 2 al n.º 8",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
-   "inicio": "2026-12-11",
-   "fin": "2026-12-11",
-   "lat": 41.6499255,
-   "lon": -0.8954156,
-   "precision": "portal",
-   "nombre": "Calle Moncayo"
-  },
-  {
-   "id": "zgz-31968",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "SANTO DOMINGO SILOS, 6",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas.",
-   "inicio": "2026-12-11",
-   "fin": "2026-12-11",
-   "lat": 41.646303,
-   "lon": -0.861083,
-   "precision": "portal",
-   "nombre": "Calle de Santo Domingo de Silos"
-  },
-  {
    "id": "zgz-31425",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -464,48 +298,6 @@
    "nombre": "Calle de Vicente López Abadía"
   },
   {
-   "id": "zgz-31966",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ESCORIAZA Y FABRO M., 55",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
-   "inicio": "2026-12-11",
-   "fin": "2026-12-11",
-   "lat": 41.6530928,
-   "lon": -0.8966344,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.65367,
-      -0.897037
-     ],
-     [
-      41.653362,
-      -0.89685
-     ],
-     [
-      41.653285,
-      -0.896774
-     ],
-     [
-      41.653238,
-      -0.896727
-     ],
-     [
-      41.652739,
-      -0.896408
-     ],
-     [
-      41.652495,
-      -0.896257
-     ]
-    ]
-   ],
-   "nombre": "Calle de Manuel Escoriaza y Fabro"
-  },
-  {
    "id": "zgz-31933",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -520,83 +312,6 @@
    "nombre": "Calle de Manuel Lasala"
   },
   {
-   "id": "zgz-31934",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "JESUS Y MARIA SGR, 1",
-   "via": "",
-   "detalle": "Para la reparación urgente de una avería en la red de agua potable",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-11",
-   "lat": 41.6938126,
-   "lon": -0.8667867,
-   "precision": "portal",
-   "barrio": "San Gregorio",
-   "nombre": "Calle de Jesús y María"
-  },
-  {
-   "id": "zgz-31936",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "ESCORIAZA Y FABRO M., 3",
-   "via": "",
-   "detalle": "Para ejecutar el cruce de calzada de una canalización eléctrica próximo al cruce con la calle San Pedro Arbues",
-   "inicio": "2026-12-09",
-   "fin": "2026-12-11",
-   "lat": 41.6494452,
-   "lon": -0.8944666,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.649244,
-      -0.894433
-     ],
-     [
-      41.649262,
-      -0.894416
-     ],
-     [
-      41.649271,
-      -0.894409
-     ],
-     [
-      41.649282,
-      -0.894403
-     ],
-     [
-      41.649292,
-      -0.8944
-     ],
-     [
-      41.649302,
-      -0.894401
-     ],
-     [
-      41.649622,
-      -0.894548
-     ],
-     [
-      41.64963,
-      -0.894553
-     ],
-     [
-      41.649636,
-      -0.894557
-     ],
-     [
-      41.64964,
-      -0.894563
-     ],
-     [
-      41.649649,
-      -0.894565
-     ]
-    ]
-   ],
-   "nombre": "Calle de Manuel Escoriaza y Fabro"
-  },
-  {
    "id": "zgz-31937",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -609,34 +324,6 @@
    "lon": -0.930188,
    "precision": "portal",
    "nombre": "Calle de San Alberto Magno"
-  },
-  {
-   "id": "zgz-31780",
-   "fuente": "Ayuntamiento",
-   "tipo": "Obras",
-   "titulo": "SAN ALBERTO MAGNO, 25",
-   "via": "",
-   "detalle": "Continuando con las obras de urbanización en el ámbito del Área de Intervención G-56-13",
-   "inicio": "2026-11-26",
-   "fin": "2026-12-11",
-   "lat": 41.651832,
-   "lon": -0.930123,
-   "precision": "portal",
-   "nombre": "Calle de San Alberto Magno"
-  },
-  {
-   "id": "zgz-31939",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "BORAO JERONIMO, 4",
-   "via": "",
-   "detalle": "Para sustituir un aro y tapa de registro a la altura del n.o 4",
-   "inicio": "2026-12-11",
-   "fin": "2026-12-11",
-   "lat": 41.6548125,
-   "lon": -0.8944128,
-   "precision": "portal",
-   "nombre": "Calle Jerónimo Borao"
   },
   {
    "id": "zgz-31901",
@@ -737,72 +424,6 @@
    "nombre": "Calle de Don Juan de Aragón"
   },
   {
-   "id": "zgz-31922",
-   "fuente": "Ayuntamiento",
-   "tipo": "Corte",
-   "titulo": "RAM DE VIU LUIS, 34",
-   "via": "",
-   "detalle": "Hasta el 11-12-2026. Continuando con la reparación de la red de abastecimiento con caracter de urgencia",
-   "inicio": "2026-12-03",
-   "fin": "2026-12-11",
-   "lat": 41.6399043,
-   "lon": -0.8928915,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.639057,
-      -0.894038
-     ],
-     [
-      41.639096,
-      -0.893938
-     ],
-     [
-      41.639127,
-      -0.893874
-     ],
-     [
-      41.639536,
-      -0.893304
-     ],
-     [
-      41.639583,
-      -0.893238
-     ],
-     [
-      41.639876,
-      -0.892915
-     ],
-     [
-      41.640072,
-      -0.892753
-     ],
-     [
-      41.640274,
-      -0.892594
-     ],
-     [
-      41.640556,
-      -0.892432
-     ],
-     [
-      41.640907,
-      -0.892262
-     ],
-     [
-      41.641047,
-      -0.892205
-     ],
-     [
-      41.641133,
-      -0.89217
-     ]
-    ]
-   ],
-   "nombre": "Calle de Luis Ram de Viú"
-  },
-  {
    "id": "zgz-31451",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -871,34 +492,6 @@
    "lon": -0.873747,
    "precision": "portal",
    "nombre": "Calle Los Viejos"
-  },
-  {
-   "id": "zgz-31827",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "SIMS LOS , 0",
-   "via": "",
-   "detalle": "Para realizar una canalización eléctrica a la altura de la Calle Gran Turismo",
-   "inicio": "2026-11-30",
-   "fin": "2026-12-11",
-   "lat": 41.6392439,
-   "lon": -0.9524805,
-   "precision": "calle",
-   "nombre": "Calle Los Sims"
-  },
-  {
-   "id": "zgz-31658",
-   "fuente": "Ayuntamiento",
-   "tipo": "Corte",
-   "titulo": "CELORRIO SIXTO, 11",
-   "via": "",
-   "detalle": "Hasta el 11-12-2026. Continuando con las obras del proyecto de renovación del Parque Tío Jorge y como segunda fase para renovar el ramal de saneamiento que cruza la vía a la altura de Valle de Zuriza",
-   "inicio": "2026-11-16",
-   "fin": "2026-12-11",
-   "lat": 41.6592754,
-   "lon": -0.8757241,
-   "precision": "portal",
-   "nombre": "Calle Sixto Celorrio"
   },
   {
    "id": "zgz-31003",
@@ -1020,34 +613,6 @@
    "nombre": "Calle Río Huerva"
   },
   {
-   "id": "zgz-31675",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "ORENSANZ BALBINO, 1",
-   "via": "",
-   "detalle": "Para realizar la ampliación de aceras e instalación de pasos de peatones inteligentes en la confluencia con la Calle Numancia y con Felisa Galé,",
-   "inicio": "2026-11-16",
-   "fin": "2026-12-11",
-   "lat": 41.6599786,
-   "lon": -0.8589319,
-   "precision": "calle",
-   "nombre": "Calle de Balbino Orensanz"
-  },
-  {
-   "id": "zgz-31748",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "CASABLANCA AV., 40",
-   "via": "",
-   "detalle": "Para ejecutar una acometida de vertido próxima a la calle El Mago de Oz (sentido esta última)",
-   "inicio": "2026-11-23",
-   "fin": "2026-12-11",
-   "lat": 41.620537,
-   "lon": -0.932582,
-   "precision": "portal",
-   "nombre": "Avenida de Casablanca"
-  },
-  {
    "id": "zgz-31706",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -1115,34 +680,6 @@
    "fin": null,
    "lat": 41.663612,
    "lon": -0.7975285,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30907111",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-330",
-   "via": "pk 503.844 · sentido creciente · orientación noreste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-11",
-   "fin": null,
-   "lat": 41.68625,
-   "lon": -0.873107,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30907193",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-330",
-   "via": "pk 504.392 · sentido creciente · orientación noroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-11",
-   "fin": null,
-   "lat": 41.68991,
-   "lon": -0.87051,
    "precision": "exacta"
   }
  ]
