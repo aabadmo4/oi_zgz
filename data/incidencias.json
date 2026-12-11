@@ -1,22 +1,65 @@
 {
- "actualizado": "2026-12-11T20:02+01:00",
+ "actualizado": "2026-12-11T21:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
-   "ok": true,
-   "n": 62,
-   "ultima_ok": "2026-12-11T20:01+01:00"
+   "ok": false,
+   "n": 59,
+   "ultima_ok": "2026-12-11T20:01+01:00",
+   "conservados": true
   },
   "dgt": {
    "ok": true,
    "n": 3,
-   "ultima_ok": "2026-12-11T20:01+01:00"
+   "ultima_ok": "2026-12-11T21:01+01:00"
   }
  },
- "sin_ubicar": 3,
+ "sin_ubicar": 0,
  "incidencias": [
+  {
+   "id": "dgt-30798868",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "N-232",
+   "via": "pk 247.6–247.7 · sentido creciente · orientación noroeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-07",
+   "fin": null,
+   "lat": 41.686222,
+   "lon": -0.97269744,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30897884",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 329.5 · sentido creciente · orientación este",
+   "detalle": "Objeto en la calzada",
+   "causa": "Objeto en la calzada",
+   "inicio": "2026-12-11",
+   "fin": null,
+   "lat": 41.663612,
+   "lon": -0.7975285,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30905215",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 33.159 · sentido decreciente · orientación sureste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-11",
+   "fin": null,
+   "lat": 41.63531,
+   "lon": -0.97541,
+   "precision": "exacta"
+  },
   {
    "id": "zgz-25688",
    "fuente": "Ayuntamiento",
@@ -1088,48 +1131,6 @@
    "lon": -0.8742479,
    "precision": "portal",
    "nombre": "Calle de Policarpo Romea"
-  },
-  {
-   "id": "dgt-30798868",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "N-232",
-   "via": "pk 247.6–247.7 · sentido creciente · orientación noroeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-07",
-   "fin": null,
-   "lat": 41.686222,
-   "lon": -0.97269744,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30897884",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 329.5 · sentido creciente · orientación este",
-   "detalle": "Objeto en la calzada",
-   "causa": "Objeto en la calzada",
-   "inicio": "2026-12-11",
-   "fin": null,
-   "lat": 41.663612,
-   "lon": -0.7975285,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30903626",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "AP-68",
-   "via": "pk 287.455 · sentido decreciente · orientación noroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-11",
-   "fin": null,
-   "lat": 41.71619,
-   "lon": -0.98848,
-   "precision": "exacta"
   }
  ]
 }
