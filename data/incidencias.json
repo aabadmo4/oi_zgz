@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T08:01+01:00",
+ "actualizado": "2026-12-12T09:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 45,
-   "ultima_ok": "2026-12-12T08:01+01:00"
+   "ultima_ok": "2026-12-12T09:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 3,
-   "ultima_ok": "2026-12-12T08:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-12T09:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -669,6 +669,20 @@
    "precision": "exacta"
   },
   {
+   "id": "dgt-30909501",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 328.7–329.6 · sentido creciente · orientación este",
+   "detalle": "Objeto en la calzada",
+   "causa": "Objeto en la calzada",
+   "inicio": "2026-12-12",
+   "fin": null,
+   "lat": 41.663338,
+   "lon": -0.79638857,
+   "precision": "exacta"
+  },
+  {
    "id": "dgt-30897884",
    "fuente": "DGT",
    "tipo": "Otros",
@@ -683,17 +697,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30909501",
+   "id": "dgt-30910470",
    "fuente": "DGT",
    "tipo": "Otros",
    "titulo": "A-2",
-   "via": "pk 328.7–329.6 · sentido creciente · orientación este",
-   "detalle": "Objeto en la calzada",
-   "causa": "Objeto en la calzada",
+   "via": "pk 324.759 · sentido decreciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
    "inicio": "2026-12-12",
    "fin": null,
-   "lat": 41.663338,
-   "lon": -0.79638857,
+   "lat": 41.67845,
+   "lon": -0.85046,
    "precision": "exacta"
   }
  ]
