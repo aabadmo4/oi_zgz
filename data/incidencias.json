@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-13T23:01+01:00",
+ "actualizado": "2026-12-14T00:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 57,
-   "ultima_ok": "2026-12-13T23:01+01:00"
+   "n": 61,
+   "ultima_ok": "2026-12-14T00:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-13T23:01+01:00"
+   "n": 6,
+   "ultima_ok": "2026-12-14T00:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -312,6 +312,20 @@
    "nombre": "Calle Maestro Tomás Bretón"
   },
   {
+   "id": "zgz-32000",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "ANCHETA JOSE DE, 5",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
+   "inicio": "2026-12-15",
+   "fin": "2026-12-15",
+   "lat": 41.6522834,
+   "lon": -0.8666564,
+   "precision": "portal",
+   "nombre": "Calle José de Ancheta"
+  },
+  {
    "id": "zgz-31985",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -324,6 +338,20 @@
    "lon": -0.8775313,
    "precision": "calle",
    "nombre": "Calle Tte.cnel Leon Moyano"
+  },
+  {
+   "id": "zgz-31989",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "VIVALDI ANTONIO, 2",
+   "via": "Entre la calle Arkanoid y Joaquin Rodrigo (antes del badén del CPEI Zaragoza Sur)",
+   "detalle": "Para la reparación de la acometida de vertido",
+   "inicio": "2026-12-15",
+   "fin": "2026-12-18",
+   "lat": 41.6344303,
+   "lon": -0.9469228,
+   "precision": "portal",
+   "nombre": "Calle de Antonio Vivaldi"
   },
   {
    "id": "zgz-31591",
@@ -526,6 +554,68 @@
    "nombre": "Calle de Asturias"
   },
   {
+   "id": "zgz-32002",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "ARAGON PEDRO I DE, 11",
+   "via": "Números pares, entre C/ Reina Felicia y C/ Juan Bautista del Mazo",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
+   "inicio": "2026-12-15",
+   "fin": "2026-12-15",
+   "lat": 41.6583976,
+   "lon": -0.9000959,
+   "precision": "calle",
+   "trazado": [
+    [
+     [
+      41.658802,
+      -0.901291
+     ],
+     [
+      41.658777,
+      -0.90122
+     ],
+     [
+      41.658606,
+      -0.900719
+     ],
+     [
+      41.658583,
+      -0.900652
+     ],
+     [
+      41.658556,
+      -0.900574
+     ],
+     [
+      41.65839,
+      -0.900072
+     ],
+     [
+      41.658364,
+      -0.900008
+     ],
+     [
+      41.658335,
+      -0.899922
+     ],
+     [
+      41.658176,
+      -0.899455
+     ],
+     [
+      41.658012,
+      -0.898973
+     ],
+     [
+      41.657988,
+      -0.898902
+     ]
+    ]
+   ],
+   "nombre": "Calle de Pedro I de Aragón"
+  },
+  {
    "id": "zgz-31901",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -580,6 +670,20 @@
    "lon": -0.8954156,
    "precision": "portal",
    "nombre": "Calle Moncayo"
+  },
+  {
+   "id": "zgz-32001",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "GRACIAN BALTASAR, 5",
+   "via": "Entre C/ Tomás Bretón y C/ Corona de Aragón",
+   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas.",
+   "inicio": "2026-12-15",
+   "fin": "2026-12-15",
+   "lat": 41.6439832,
+   "lon": -0.8930456,
+   "precision": "portal",
+   "nombre": "Calle Baltasar Gracián"
   },
   {
    "id": "zgz-31660",
@@ -883,20 +987,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30949101",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 329.0–329.4 · sentido decreciente · orientación noroeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-13",
-   "fin": null,
-   "lat": 41.664707,
-   "lon": -0.8033406,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30949100",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -925,17 +1015,45 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30949214",
+   "id": "dgt-30949101",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 329.0–329.4 · sentido decreciente · orientación noroeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-13",
+   "fin": null,
+   "lat": 41.664707,
+   "lon": -0.8033406,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30949522",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-123",
-   "via": "pk 0.367 · sentido creciente · orientación este",
+   "titulo": "A-23",
+   "via": "pk 300.719 · sentido creciente · orientación norte",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-13",
    "fin": null,
-   "lat": 41.67192,
-   "lon": -0.8362,
+   "lat": 41.75464,
+   "lon": -0.83676,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30949683",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 327.9–328.2 · sentido creciente · orientación sureste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-13",
+   "fin": null,
+   "lat": 41.667206,
+   "lon": -0.8124138,
    "precision": "exacta"
   }
  ]
