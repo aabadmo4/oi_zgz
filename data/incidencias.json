@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T09:01+01:00",
+ "actualizado": "2026-12-14T10:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 61,
-   "ultima_ok": "2026-12-14T09:01+01:00"
+   "ultima_ok": "2026-12-14T10:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 7,
-   "ultima_ok": "2026-12-14T09:01+01:00"
+   "n": 6,
+   "ultima_ok": "2026-12-14T10:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -987,76 +987,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30952146",
-   "fuente": "DGT",
-   "tipo": "Retención",
-   "titulo": "A-2",
-   "via": "pk 322.0–322.6 · sentido decreciente · orientación oeste",
-   "detalle": "Tráfico lento",
-   "causa": "Tráfico lento",
-   "inicio": "2026-12-14",
-   "fin": null,
-   "lat": 41.67964,
-   "lon": -0.8836497,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30954205",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 30.674 · sentido decreciente · orientación noreste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-14",
-   "fin": null,
-   "lat": 41.618374,
-   "lon": -0.961358,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30956011",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-120",
-   "via": "pk 2.353 · sentido decreciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-14",
-   "fin": null,
-   "lat": 41.63981,
-   "lon": -0.991657,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30956497",
-   "fuente": "DGT",
-   "tipo": "Retención",
-   "titulo": "A-2",
-   "via": "pk 316.5–318.2 · sentido decreciente · orientación oeste",
-   "detalle": "Tráfico lento",
-   "causa": "Tráfico lento",
-   "inicio": "2026-12-14",
-   "fin": null,
-   "lat": 41.664104,
-   "lon": -0.9398144,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30956105",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-23",
-   "via": "pk 298.0–298.7 · sentido creciente · orientación norte",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-14",
-   "fin": null,
-   "lat": 41.737953,
-   "lon": -0.8459492,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30955963",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1068,6 +998,62 @@
    "fin": null,
    "lat": 41.737087,
    "lon": -0.8464046,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30958016",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 15.0–20.0 · sentido decreciente · orientación este",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-14",
+   "fin": "2026-12-14",
+   "lat": 41.663124,
+   "lon": -0.83910537,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30958637",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 20.8–21.1 · sentido creciente · orientación suroeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-14",
+   "fin": "2026-12-14",
+   "lat": 41.621765,
+   "lon": -0.8591349,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30958770",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-23",
+   "via": "pk 274.631 · sentido decreciente · orientación sur",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-14",
+   "fin": null,
+   "lat": 41.594566,
+   "lon": -0.9434269,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30959004",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 22.103 · sentido creciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-14",
+   "fin": null,
+   "lat": 41.61687,
+   "lon": -0.86859,
    "precision": "exacta"
   }
  ]
