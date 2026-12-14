@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T21:02+01:00",
+ "actualizado": "2026-12-14T22:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 61,
-   "ultima_ok": "2026-12-14T21:01+01:00"
+   "ultima_ok": "2026-12-14T22:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 3,
-   "ultima_ok": "2026-12-14T21:01+01:00"
+   "n": 5,
+   "ultima_ok": "2026-12-14T22:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -1001,17 +1001,45 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30982547",
+   "id": "dgt-30983160",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 329.0–329.4 · sentido decreciente · orientación noroeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-14",
+   "fin": null,
+   "lat": 41.664707,
+   "lon": -0.8033406,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30983159",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 329.0–329.8 · sentido decreciente · orientación oeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-14",
+   "fin": null,
+   "lat": 41.664707,
+   "lon": -0.8033406,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30983908",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 250.1 · sentido creciente · orientación oeste",
+   "titulo": "Z-40",
+   "via": "pk 14.997 · sentido creciente · orientación sur",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-14",
    "fin": null,
-   "lat": 41.69688,
-   "lon": -0.99826,
+   "lat": 41.66319,
+   "lon": -0.83931,
    "precision": "exacta"
   }
  ]
