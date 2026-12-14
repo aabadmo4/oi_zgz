@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T06:01+01:00",
+ "actualizado": "2026-12-14T07:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 61,
-   "ultima_ok": "2026-12-14T06:01+01:00"
+   "ultima_ok": "2026-12-14T07:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 2,
-   "ultima_ok": "2026-12-14T06:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-12-14T07:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -998,6 +998,20 @@
    "fin": null,
    "lat": 41.741016,
    "lon": -0.844205,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30951208",
+   "fuente": "DGT",
+   "tipo": "Accidente",
+   "titulo": "A-23",
+   "via": "pk 299.0 · sentido creciente · orientación noreste",
+   "detalle": "Accidente",
+   "causa": "Accidente",
+   "inicio": "2026-12-14",
+   "fin": null,
+   "lat": 41.7406,
+   "lon": -0.8447514,
    "precision": "exacta"
   }
  ]
