@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T07:01+01:00",
+ "actualizado": "2026-12-14T08:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 61,
-   "ultima_ok": "2026-12-14T07:01+01:00"
+   "ultima_ok": "2026-12-14T08:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 3,
-   "ultima_ok": "2026-12-14T07:01+01:00"
+   "n": 10,
+   "ultima_ok": "2026-12-14T08:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -987,31 +987,129 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30950848",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 299.061 · sentido creciente · orientación norte",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-14",
-   "fin": null,
-   "lat": 41.741016,
-   "lon": -0.844205,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30951208",
    "fuente": "DGT",
    "tipo": "Accidente",
    "titulo": "A-23",
-   "via": "pk 299.0 · sentido creciente · orientación noreste",
+   "via": "pk 298.3–298.5 · sentido creciente · orientación noreste",
    "detalle": "Accidente",
    "causa": "Accidente",
    "inicio": "2026-12-14",
    "fin": null,
-   "lat": 41.7406,
-   "lon": -0.8447514,
+   "lat": 41.736187,
+   "lon": -0.8467347,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30952662",
+   "fuente": "DGT",
+   "tipo": "Accidente",
+   "titulo": "N-330",
+   "via": "pk 509.65–509.87 · sentido creciente · orientación noreste",
+   "detalle": "Accidente",
+   "causa": "Accidente",
+   "inicio": "2026-12-14",
+   "fin": null,
+   "lat": 41.735016,
+   "lon": -0.8470683,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30952244",
+   "fuente": "DGT",
+   "tipo": "Accidente",
+   "titulo": "A-23",
+   "via": "pk 298.0–299.0 · sentido creciente · orientación norte",
+   "detalle": "Accidente",
+   "causa": "Accidente",
+   "inicio": "2026-12-14",
+   "fin": null,
+   "lat": 41.740547,
+   "lon": -0.8445403,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30951713",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 33.269 · sentido creciente · orientación norte",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-14",
+   "fin": null,
+   "lat": 41.636402,
+   "lon": -0.973725,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30952146",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 322.0–322.6 · sentido decreciente · orientación oeste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-14",
+   "fin": null,
+   "lat": 41.67964,
+   "lon": -0.8836497,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30952664",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 14.75–15.2 · sentido decreciente · orientación noreste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-14",
+   "fin": null,
+   "lat": 41.665405,
+   "lon": -0.83814114,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30952709",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 316.5–318.2 · sentido decreciente · orientación oeste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-14",
+   "fin": null,
+   "lat": 41.664104,
+   "lon": -0.9398144,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30952783",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-14",
+   "fin": null,
+   "lat": 41.624924,
+   "lon": -0.8490524,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30952918",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 488.087 · sentido creciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-14",
+   "fin": null,
+   "lat": 41.59403,
+   "lon": -0.94117665,
    "precision": "exacta"
   }
  ]
