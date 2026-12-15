@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T20:02+01:00",
+ "actualizado": "2026-12-15T21:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 68,
-   "ultima_ok": "2026-12-15T20:01+01:00"
+   "ultima_ok": "2026-12-15T21:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 6,
-   "ultima_ok": "2026-12-15T20:01+01:00"
+   "ultima_ok": "2026-12-15T21:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -1070,45 +1070,45 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31012831",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-D",
-   "via": "pk 322.184 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-15",
-   "fin": null,
-   "lat": 41.68012,
-   "lon": -0.882428,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31014661",
+   "id": "dgt-31015612",
    "fuente": "DGT",
    "tipo": "Otros",
    "titulo": "N-232",
-   "via": "pk 251.257 · sentido decreciente · orientación este",
+   "via": "pk 250.288 · sentido decreciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-15",
    "fin": null,
-   "lat": 41.70493,
-   "lon": -1.00695,
+   "lat": 41.69997,
+   "lon": -0.99718,
    "precision": "exacta"
   },
   {
-   "id": "dgt-31014689",
+   "id": "dgt-31016010",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "N-125",
-   "via": "pk 8.187 · sentido decreciente · orientación oeste",
+   "titulo": "A-23",
+   "via": "pk 297.757 · sentido decreciente · orientación sur",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-15",
    "fin": null,
-   "lat": 41.66112,
-   "lon": -0.95321,
+   "lat": 41.72938,
+   "lon": -0.84622,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31016195",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 504.479 · sentido creciente · orientación norte",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-15",
+   "fin": null,
+   "lat": 41.69067,
+   "lon": -0.87048,
    "precision": "exacta"
   }
  ]
