@@ -6025,7 +6025,7 @@
    "inicio": "2026-12-15",
    "tipo": "Accidente",
    "titulo": "VS-A-2-C",
-   "via": "pk 314.8–315.8 · sentido creciente · orientación noreste",
+   "via": "pk 315.3–315.8 · sentido creciente · orientación noreste",
    "visto": "2026-12-15"
   },
   "dgt-30991067": {
@@ -6037,6 +6037,28 @@
    "tipo": "Accidente",
    "titulo": "A-2",
    "via": "pk 313.5–314.8 · sentido creciente · orientación noreste",
+   "visto": "2026-12-15"
+  },
+  "dgt-30993536": {
+   "detalle": "Accidente",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30993536",
+   "inicio": "2026-12-15",
+   "tipo": "Accidente",
+   "titulo": "A-2",
+   "via": "pk 320.0 · sentido creciente · orientación este",
+   "visto": "2026-12-15"
+  },
+  "dgt-30993537": {
+   "detalle": "Accidente",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30993537",
+   "inicio": "2026-12-15",
+   "tipo": "Accidente",
+   "titulo": "A-2",
+   "via": "pk 318.0–320.0 · sentido creciente · orientación este",
    "visto": "2026-12-15"
   }
  },
