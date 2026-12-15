@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T23:01+01:00",
+ "actualizado": "2026-12-16T00:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 68,
-   "ultima_ok": "2026-12-15T23:01+01:00"
+   "ultima_ok": "2026-12-16T00:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 4,
-   "ultima_ok": "2026-12-15T23:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-12-16T00:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -298,20 +298,6 @@
    "nombre": "Calle Jean Paul Sartre"
   },
   {
-   "id": "zgz-32000",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ANCHETA JOSE DE, 5",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
-   "inicio": "2026-12-15",
-   "fin": "2026-12-15",
-   "lat": 41.6522834,
-   "lon": -0.8666564,
-   "precision": "portal",
-   "nombre": "Calle José de Ancheta"
-  },
-  {
    "id": "zgz-31985",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -338,6 +324,34 @@
    "lon": -0.9469228,
    "precision": "portal",
    "nombre": "Calle de Antonio Vivaldi"
+  },
+  {
+   "id": "zgz-32049",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "FLETA (TENOR) AVDA., 1",
+   "via": "Lado impares, entre C/ Uncastillo y C/ Domingo Lobera",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas.",
+   "inicio": "2026-12-17",
+   "fin": "2026-12-17",
+   "lat": 41.642204,
+   "lon": -0.885848,
+   "precision": "portal",
+   "nombre": "Avenida de Tenor Fleta"
+  },
+  {
+   "id": "zgz-32050",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "BAILEN, 16",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas.",
+   "inicio": "2026-12-17",
+   "fin": "2026-12-17",
+   "lat": 41.638179,
+   "lon": -0.877375,
+   "precision": "portal",
+   "nombre": "Calle de Bailén"
   },
   {
    "id": "zgz-32031",
@@ -494,68 +508,6 @@
    "nombre": "Calle Júpiter"
   },
   {
-   "id": "zgz-32002",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ARAGON PEDRO I DE, 11",
-   "via": "Números pares, entre C/ Reina Felicia y C/ Juan Bautista del Mazo",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
-   "inicio": "2026-12-15",
-   "fin": "2026-12-15",
-   "lat": 41.6583976,
-   "lon": -0.9000959,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.658802,
-      -0.901291
-     ],
-     [
-      41.658777,
-      -0.90122
-     ],
-     [
-      41.658606,
-      -0.900719
-     ],
-     [
-      41.658583,
-      -0.900652
-     ],
-     [
-      41.658556,
-      -0.900574
-     ],
-     [
-      41.65839,
-      -0.900072
-     ],
-     [
-      41.658364,
-      -0.900008
-     ],
-     [
-      41.658335,
-      -0.899922
-     ],
-     [
-      41.658176,
-      -0.899455
-     ],
-     [
-      41.658012,
-      -0.898973
-     ],
-     [
-      41.657988,
-      -0.898902
-     ]
-    ]
-   ],
-   "nombre": "Calle de Pedro I de Aragón"
-  },
-  {
    "id": "zgz-32014",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -568,6 +520,52 @@
    "lon": -0.927444,
    "precision": "portal",
    "nombre": "Calle Jerónimo Cáncer"
+  },
+  {
+   "id": "zgz-32016",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "AVENIDA ACADEMIA GENERAL MILITAR",
+   "via": "A la altura de la Calle Luis Pinilla Soliveres",
+   "detalle": "Para revisar el caudalímetro de la arqueta",
+   "inicio": "2026-12-17",
+   "fin": "2026-12-17",
+   "lat": 41.6775513,
+   "lon": -0.8708956,
+   "precision": "calle",
+   "trazado": [
+    [
+     [
+      41.677448,
+      -0.870902
+     ],
+     [
+      41.677493,
+      -0.870897
+     ],
+     [
+      41.677546,
+      -0.870895
+     ],
+     [
+      41.677583,
+      -0.870898
+     ],
+     [
+      41.677612,
+      -0.870904
+     ],
+     [
+      41.677628,
+      -0.870911
+     ],
+     [
+      41.67765,
+      -0.870921
+     ]
+    ]
+   ],
+   "nombre": "Avenida de la Academia General Militar"
   },
   {
    "id": "zgz-32037",
@@ -612,6 +610,20 @@
    "nombre": "Calle Pedro Villacampa"
   },
   {
+   "id": "zgz-32047",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "LOSTAL MARIA, 9",
+   "via": "Entre C/ San Vicente Martir y Cº de las Torres",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
+   "inicio": "2026-12-17",
+   "fin": "2026-12-17",
+   "lat": 41.6456269,
+   "lon": -0.8805691,
+   "precision": "portal",
+   "nombre": "Calle de María Lostal"
+  },
+  {
    "id": "zgz-31975",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -624,20 +636,6 @@
    "lon": -0.8772879,
    "precision": "calle",
    "nombre": "Calle del Coso"
-  },
-  {
-   "id": "zgz-32001",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "GRACIAN BALTASAR, 5",
-   "via": "Entre C/ Tomás Bretón y C/ Corona de Aragón",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas.",
-   "inicio": "2026-12-15",
-   "fin": "2026-12-15",
-   "lat": 41.6439832,
-   "lon": -0.8930456,
-   "precision": "portal",
-   "nombre": "Calle Baltasar Gracián"
   },
   {
    "id": "zgz-32026",
@@ -682,20 +680,6 @@
    "nombre": "Calle de Asia"
   },
   {
-   "id": "zgz-31660",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "CENTAURO, 2",
-   "via": "",
-   "detalle": "Para realizar una acometida de vertido entre las Calles Argos y Cruz del Sur",
-   "inicio": "2026-11-16",
-   "fin": "2026-12-15",
-   "lat": 41.63724,
-   "lon": -0.930317,
-   "precision": "portal",
-   "nombre": "Calle Centauro"
-  },
-  {
    "id": "zgz-31722",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -722,20 +706,6 @@
    "lon": -0.8975107008363078,
    "precision": "aprox",
    "nombre": "Calle Maestro José Serrano"
-  },
-  {
-   "id": "zgz-31837",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "BELCHITE, 1",
-   "via": "",
-   "detalle": "Para realizar una canalización eléctrica entre el no 33 y la Calle Sol",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-15",
-   "lat": 41.64333371120025,
-   "lon": -0.8659612672027316,
-   "precision": "aprox",
-   "nombre": "Calle Belchite"
   },
   {
    "id": "zgz-31839",
@@ -795,6 +765,21 @@
     ]
    ],
    "nombre": "Gran Vía de Santiago Ramón y Cajal"
+  },
+  {
+   "id": "zgz-32048",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "PILON CN. EL MRL, 19",
+   "via": "Lado impares, entre C/ Enrique Val y C/ Sergio López Saz",
+   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas.",
+   "inicio": "2026-12-17",
+   "fin": "2026-12-17",
+   "lat": 41.6604355837128,
+   "lon": -0.9241359581755832,
+   "precision": "aprox",
+   "barrio": "Miralbueno",
+   "nombre": "Camino del Pilón"
   },
   {
    "id": "zgz-31536",
@@ -1067,20 +1052,6 @@
    "fin": null,
    "lat": 41.680153,
    "lon": -0.89805704,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31018058",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 22.164 · sentido creciente · orientación suroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-15",
-   "fin": null,
-   "lat": 41.61642,
-   "lon": -0.86904,
    "precision": "exacta"
   }
  ]
