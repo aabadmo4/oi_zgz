@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T04:02+01:00",
+ "actualizado": "2026-12-15T05:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 65,
-   "ultima_ok": "2026-12-15T04:01+01:00"
+   "ultima_ok": "2026-12-15T05:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 6,
-   "ultima_ok": "2026-12-15T04:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-15T05:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -984,34 +984,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30983160",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 329.0–329.4 · sentido decreciente · orientación noroeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-14",
-   "fin": null,
-   "lat": 41.664707,
-   "lon": -0.8033406,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30983159",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 329.0–329.8 · sentido decreciente · orientación oeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-14",
-   "fin": null,
-   "lat": 41.664707,
-   "lon": -0.8033406,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30984438",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1040,17 +1012,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30985959",
+   "id": "dgt-30986302",
    "fuente": "DGT",
    "tipo": "Otros",
    "titulo": "N-232",
-   "via": "pk 243.337 · sentido decreciente · orientación este",
+   "via": "pk 243.344 · sentido creciente · orientación oeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-15",
    "fin": null,
-   "lat": 41.66294,
-   "lon": -0.93074,
+   "lat": 41.66327,
+   "lon": -0.93062,
    "precision": "exacta"
   }
  ]
