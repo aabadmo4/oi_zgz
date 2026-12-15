@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T00:03+01:00",
+ "actualizado": "2026-12-15T01:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 65,
-   "ultima_ok": "2026-12-15T00:01+01:00"
+   "ultima_ok": "2026-12-15T01:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 8,
-   "ultima_ok": "2026-12-15T00:01+01:00"
+   "n": 7,
+   "ultima_ok": "2026-12-15T01:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -998,20 +998,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30983159",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 329.0–329.8 · sentido decreciente · orientación oeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-14",
-   "fin": null,
-   "lat": 41.664707,
-   "lon": -0.8033406,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-30983160",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1026,17 +1012,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30984470",
+   "id": "dgt-30983159",
    "fuente": "DGT",
    "tipo": "Obras",
    "titulo": "A-2",
-   "via": "pk 328.6–329.2 · sentido creciente · orientación este",
+   "via": "pk 329.0–329.8 · sentido decreciente · orientación oeste",
    "detalle": "Obras en la vía",
    "causa": "Obras en la vía",
    "inicio": "2026-12-14",
    "fin": null,
-   "lat": 41.6643,
-   "lon": -0.801006,
+   "lat": 41.664707,
+   "lon": -0.8033406,
    "precision": "exacta"
   },
   {
@@ -1054,31 +1040,31 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30985227",
+   "id": "dgt-30984470",
    "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 13.934 · sentido creciente · orientación sur",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 328.6–329.2 · sentido creciente · orientación este",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
    "inicio": "2026-12-14",
    "fin": null,
-   "lat": 41.67308,
-   "lon": -0.83583,
+   "lat": 41.6643,
+   "lon": -0.801006,
    "precision": "exacta"
   },
   {
-   "id": "dgt-30985237",
+   "id": "dgt-30985507",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 14.784 · sentido creciente · orientación suroeste",
+   "titulo": "N-330",
+   "via": "pk 507.396 · sentido decreciente · orientación suroeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
-   "inicio": "2026-12-14",
+   "inicio": "2026-12-15",
    "fin": null,
-   "lat": 41.66512,
-   "lon": -0.83834,
+   "lat": 41.71476,
+   "lon": -0.858996,
    "precision": "exacta"
   }
  ]
