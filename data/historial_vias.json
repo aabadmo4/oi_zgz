@@ -5950,6 +5950,94 @@
    "titulo": "A-2",
    "via": "pk 316.5–318.2 · sentido decreciente · orientación oeste",
    "visto": "2026-12-15"
+  },
+  "dgt-30989517": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30989517",
+   "inicio": "2026-12-15",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 319.1 · sentido creciente · orientación este",
+   "visto": "2026-12-15"
+  },
+  "dgt-30989520": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30989520",
+   "inicio": "2026-12-15",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 319.32 · sentido creciente · orientación este",
+   "visto": "2026-12-15"
+  },
+  "dgt-30990246": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30990246",
+   "inicio": "2026-12-15",
+   "tipo": "Otros",
+   "titulo": "VS-A-2-C",
+   "via": "pk 315.888 · sentido creciente · orientación este",
+   "visto": "2026-12-15"
+  },
+  "dgt-30990464": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30990464",
+   "inicio": "2026-12-15",
+   "tipo": "Otros",
+   "titulo": "VS-A-2-C",
+   "via": "pk 326.424 · sentido creciente · orientación este",
+   "visto": "2026-12-15"
+  },
+  "dgt-30990660": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30990660",
+   "inicio": "2026-12-15",
+   "tipo": "Otros",
+   "titulo": "VS-A-2-D",
+   "via": "pk 323.605 · sentido creciente · orientación este",
+   "visto": "2026-12-15"
+  },
+  "dgt-30990846": {
+   "detalle": "Accidente",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30990846",
+   "inicio": "2026-12-15",
+   "tipo": "Accidente",
+   "titulo": "VS-A-2-C",
+   "via": "pk 315.8 · sentido creciente · orientación noreste",
+   "visto": "2026-12-15"
+  },
+  "dgt-30991066": {
+   "detalle": "Accidente",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30991066",
+   "inicio": "2026-12-15",
+   "tipo": "Accidente",
+   "titulo": "VS-A-2-C",
+   "via": "pk 314.8–315.8 · sentido creciente · orientación noreste",
+   "visto": "2026-12-15"
+  },
+  "dgt-30991067": {
+   "detalle": "Accidente",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30991067",
+   "inicio": "2026-12-15",
+   "tipo": "Accidente",
+   "titulo": "A-2",
+   "via": "pk 313.5–314.8 · sentido creciente · orientación noreste",
+   "visto": "2026-12-15"
   }
  },
  "alvarado-pedro-de": {
@@ -10781,6 +10869,17 @@
    "tipo": "Retención",
    "titulo": "Z-40",
    "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
+   "visto": "2026-12-15"
+  },
+  "dgt-30991359": {
+   "detalle": "",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30991359",
+   "inicio": "2026-12-15",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 14.0–33.0 · ambos sentidos",
    "visto": "2026-12-15"
   }
  }
