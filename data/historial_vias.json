@@ -6058,7 +6058,40 @@
    "inicio": "2026-12-15",
    "tipo": "Accidente",
    "titulo": "A-2",
-   "via": "pk 318.0–320.0 · sentido creciente · orientación este",
+   "via": "pk 317.0–320.0 · sentido creciente · orientación este",
+   "visto": "2026-12-15"
+  },
+  "dgt-30994881": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30994881",
+   "inicio": "2026-12-15",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 328.618 · sentido creciente · orientación este",
+   "visto": "2026-12-15"
+  },
+  "dgt-30994957": {
+   "detalle": "Accidente",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30994957",
+   "inicio": "2026-12-15",
+   "tipo": "Accidente",
+   "titulo": "A-2",
+   "via": "pk 320.0 · sentido creciente · orientación este",
+   "visto": "2026-12-15"
+  },
+  "dgt-30996309": {
+   "detalle": "Objeto en la calzada",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30996309",
+   "inicio": "2026-12-15",
+   "tipo": "Otros",
+   "titulo": "VS-A-2-C",
+   "via": "pk 315.806 · sentido creciente · orientación este",
    "visto": "2026-12-15"
   }
  },
@@ -6962,6 +6995,17 @@
    "titulo": "GRAN VIA, 29",
    "via": "",
    "visto": "2026-12-09"
+  },
+  "zgz-32038": {
+   "detalle": "Continuando con las obras del Río Huerva (Lote 1) y para realizar el vertido de mortero",
+   "fin": "2026-12-16",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-32038",
+   "inicio": "2026-12-16",
+   "tipo": "Corte",
+   "titulo": "GRAN VIA, 33",
+   "via": "Entre los números 33 y 37",
+   "visto": "2026-12-15"
   }
  },
  "lasala-manuel": {
@@ -10902,6 +10946,17 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 14.0–33.0 · ambos sentidos",
+   "visto": "2026-12-15"
+  },
+  "dgt-30996042": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30996042",
+   "inicio": "2026-12-15",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 17.218 · sentido decreciente · orientación noroeste",
    "visto": "2026-12-15"
   }
  }

@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-15T10:01+01:00",
+ "actualizado": "2026-12-15T11:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 65,
-   "ultima_ok": "2026-12-15T10:01+01:00"
+   "n": 68,
+   "ultima_ok": "2026-12-15T11:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 9,
-   "ultima_ok": "2026-12-15T10:01+01:00"
+   "n": 11,
+   "ultima_ok": "2026-12-15T11:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -570,6 +570,20 @@
    "nombre": "Calle Jerónimo Cáncer"
   },
   {
+   "id": "zgz-32037",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "MOLINOS CN. DE LOS, 32",
+   "via": "",
+   "detalle": "Para podar un árbol ubicado a unos 100 metros del Camino de los Molinos",
+   "inicio": "2026-12-16",
+   "fin": "2026-12-16",
+   "lat": 41.675294,
+   "lon": -0.869333,
+   "precision": "portal",
+   "nombre": "Camino de los Molinos"
+  },
+  {
    "id": "zgz-31901",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -753,6 +767,36 @@
    "nombre": "Calle Almud del San Juan"
   },
   {
+   "id": "zgz-32038",
+   "fuente": "Ayuntamiento",
+   "tipo": "Corte",
+   "titulo": "GRAN VIA, 33",
+   "via": "Entre los números 33 y 37",
+   "detalle": "Continuando con las obras del Río Huerva (Lote 1) y para realizar el vertido de mortero",
+   "inicio": "2026-12-16",
+   "fin": "2026-12-16",
+   "lat": 41.646891,
+   "lon": -0.8860228,
+   "precision": "calle",
+   "trazado": [
+    [
+     [
+      41.646942,
+      -0.886057
+     ],
+     [
+      41.646905,
+      -0.886032
+     ],
+     [
+      41.64684,
+      -0.885989
+     ]
+    ]
+   ],
+   "nombre": "Gran Vía de Santiago Ramón y Cajal"
+  },
+  {
    "id": "zgz-31536",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -928,6 +972,20 @@
    "nombre": "Calle Río Huerva"
   },
   {
+   "id": "zgz-31675",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "ORENSANZ BALBINO, 1",
+   "via": "",
+   "detalle": "Para realizar la ampliación de aceras e instalación de pasos de peatones inteligentes en la confluencia con la Calle Numancia y con Felisa Galé,",
+   "inicio": "2026-11-16",
+   "fin": "2027-01-14",
+   "lat": 41.6599786,
+   "lon": -0.8589319,
+   "precision": "calle",
+   "nombre": "Calle de Balbino Orensanz"
+  },
+  {
    "id": "zgz-31706",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -1012,45 +1070,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30990246",
+   "id": "dgt-30996309",
    "fuente": "DGT",
    "tipo": "Otros",
    "titulo": "VS-A-2-C",
-   "via": "pk 315.888 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
+   "via": "pk 315.806 · sentido creciente · orientación este",
+   "detalle": "Objeto en la calzada",
+   "causa": "Objeto en la calzada",
    "inicio": "2026-12-15",
    "fin": null,
-   "lat": 41.661186,
-   "lon": -0.944949,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30990846",
-   "fuente": "DGT",
-   "tipo": "Accidente",
-   "titulo": "VS-A-2-C",
-   "via": "pk 315.8 · sentido creciente · orientación noreste",
-   "detalle": "Accidente",
-   "causa": "Accidente",
-   "inicio": "2026-12-15",
-   "fin": null,
-   "lat": 41.660812,
-   "lon": -0.94586897,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-30991066",
-   "fuente": "DGT",
-   "tipo": "Accidente",
-   "titulo": "VS-A-2-C",
-   "via": "pk 315.3–315.8 · sentido creciente · orientación noreste",
-   "detalle": "Accidente",
-   "causa": "Accidente",
-   "inicio": "2026-12-15",
-   "fin": null,
-   "lat": 41.660812,
-   "lon": -0.94586897,
+   "lat": 41.660847,
+   "lon": -0.94581,
    "precision": "exacta"
   },
   {
@@ -1068,11 +1098,11 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-30993537",
+   "id": "dgt-30994957",
    "fuente": "DGT",
    "tipo": "Accidente",
    "titulo": "A-2",
-   "via": "pk 318.0–320.0 · sentido creciente · orientación este",
+   "via": "pk 320.0 · sentido creciente · orientación este",
    "detalle": "Accidente",
    "causa": "Accidente",
    "inicio": "2026-12-15",
@@ -1093,6 +1123,62 @@
    "fin": null,
    "lat": 41.681263,
    "lon": -0.90766805,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30993537",
+   "fuente": "DGT",
+   "tipo": "Accidente",
+   "titulo": "A-2",
+   "via": "pk 317.0–320.0 · sentido creciente · orientación este",
+   "detalle": "Accidente",
+   "causa": "Accidente",
+   "inicio": "2026-12-15",
+   "fin": null,
+   "lat": 41.681263,
+   "lon": -0.90766805,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30994881",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 328.618 · sentido creciente · orientación este",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-15",
+   "fin": null,
+   "lat": 41.665653,
+   "lon": -0.807773,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30995837",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-232",
+   "via": "pk 251.23 · sentido decreciente · orientación este",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-15",
+   "fin": null,
+   "lat": 41.70477,
+   "lon": -1.0066934,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-30996042",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 17.218 · sentido decreciente · orientación noroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-15",
+   "fin": null,
+   "lat": 41.64549,
+   "lon": -0.83236,
    "precision": "exacta"
   }
  ]
