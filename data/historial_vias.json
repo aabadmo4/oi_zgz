@@ -10738,6 +10738,28 @@
    "titulo": "Z-40",
    "via": "pk 14.784 · sentido creciente · orientación suroeste",
    "visto": "2026-12-15"
+  },
+  "dgt-30986938": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30986938",
+   "inicio": "2026-12-15",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 14.75–15.2 · sentido decreciente · orientación noreste",
+   "visto": "2026-12-15"
+  },
+  "dgt-30987033": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-30987033",
+   "inicio": "2026-12-15",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
+   "visto": "2026-12-15"
   }
  }
 }
