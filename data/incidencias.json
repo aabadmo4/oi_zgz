@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T15:01+01:00",
+ "actualizado": "2026-12-15T16:03+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 68,
-   "ultima_ok": "2026-12-15T15:01+01:00"
+   "ultima_ok": "2026-12-15T16:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-15T15:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-12-15T16:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -1056,45 +1056,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31003256",
-   "fuente": "DGT",
-   "tipo": "Retención",
-   "titulo": "A-68",
-   "via": "pk 232.0–233.25 · sentido creciente · orientación noroeste",
-   "detalle": "Tráfico lento",
-   "causa": "Tráfico lento",
-   "inicio": "2026-12-15",
-   "fin": null,
-   "lat": 41.625713,
-   "lon": -0.84891886,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31003325",
+   "id": "dgt-31005609",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 20.058 · sentido decreciente · orientación noreste",
+   "titulo": "VS-A-2-D",
+   "via": "pk 322.003 · sentido creciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-15",
    "fin": null,
-   "lat": 41.62528,
-   "lon": -0.847607,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31003906",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 16.152 · sentido decreciente · orientación noroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-15",
-   "fin": null,
-   "lat": 41.65305,
-   "lon": -0.8399178,
+   "lat": 41.68006,
+   "lon": -0.88445,
    "precision": "exacta"
   }
  ]
