@@ -6170,6 +6170,17 @@
    "titulo": "VS-A-2-D",
    "via": "pk 322.184 · sentido creciente · orientación este",
    "visto": "2026-12-15"
+  },
+  "dgt-31016906": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31016906",
+   "inicio": "2026-12-15",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 320.3–320.8 · sentido creciente · orientación sureste",
+   "visto": "2026-12-15"
   }
  },
  "alvarado-pedro-de": {
