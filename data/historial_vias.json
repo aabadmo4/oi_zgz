@@ -6302,6 +6302,28 @@
    "titulo": "A-2",
    "via": "pk 319.824 · sentido decreciente · orientación noroeste",
    "visto": "2026-12-16"
+  },
+  "dgt-31049897": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31049897",
+   "inicio": "2026-12-16",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 325.1–325.8 · sentido creciente · orientación este",
+   "visto": "2026-12-16"
+  },
+  "dgt-31049963": {
+   "detalle": "",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31049963",
+   "inicio": "2026-12-16",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 302.0–330.0 · ambos sentidos",
+   "visto": "2026-12-16"
   }
  },
  "alvarado-pedro-de": {
@@ -11311,6 +11333,17 @@
    "tipo": "Retención",
    "titulo": "Z-40",
    "via": "pk 23.5–24.0 · sentido decreciente · orientación este",
+   "visto": "2026-12-16"
+  },
+  "dgt-31050016": {
+   "detalle": "",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31050016",
+   "inicio": "2026-12-16",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 14.0–33.0 · ambos sentidos",
    "visto": "2026-12-16"
   }
  }
