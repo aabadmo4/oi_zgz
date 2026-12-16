@@ -6170,6 +6170,17 @@
    "titulo": "A-2",
    "via": "pk 328.931 · sentido creciente · orientación este",
    "visto": "2026-12-16"
+  },
+  "dgt-31034512": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31034512",
+   "inicio": "2026-12-16",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 329.232 · sentido creciente · orientación este",
+   "visto": "2026-12-16"
   }
  },
  "alvarado-pedro-de": {
@@ -7096,6 +7107,19 @@
    "inicio": "2026-06-08",
    "tipo": "Corte",
    "titulo": "MIRAL DOMINGO, 1",
+   "via": "",
+   "visto": "2026-12-16"
+  }
+ },
+ "palencia": {
+  "zgz-31568": {
+   "detalle": "Para instalar una planta solar fotovoltaica (lote 4)",
+   "fin": "2027-02-05",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-31568",
+   "inicio": "2026-11-12",
+   "tipo": "Otros",
+   "titulo": "PALENCIA, 8",
    "via": "",
    "visto": "2026-12-16"
   }

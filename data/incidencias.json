@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-16T12:01+01:00",
+ "actualizado": "2026-12-16T13:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 68,
-   "ultima_ok": "2026-12-16T12:01+01:00"
+   "n": 69,
+   "ultima_ok": "2026-12-16T13:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 6,
-   "ultima_ok": "2026-12-16T12:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-16T13:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -445,7 +445,7 @@
    "via": "",
    "detalle": "Para instalar una planta solar fotovoltaica (lote 4)",
    "inicio": "2026-11-12",
-   "fin": "2026-12-18",
+   "fin": "2027-02-05",
    "lat": 41.6611986,
    "lon": -0.8794143,
    "precision": "portal",
@@ -582,6 +582,20 @@
    "nombre": "Camino de los Molinos"
   },
   {
+   "id": "zgz-32060",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "RODRIGO JOAQUIN, 4",
+   "via": "",
+   "detalle": "Para reparar una avería de riego a la altura de la Calle Maurice Ravel",
+   "inicio": "2026-12-17",
+   "fin": "2026-12-24",
+   "lat": 41.6386408,
+   "lon": -0.9453343,
+   "precision": "portal",
+   "nombre": "Calle Joaquín Rodrigo"
+  },
+  {
    "id": "zgz-31901",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -589,7 +603,7 @@
    "via": "",
    "detalle": "Para realizar una canalización eléctrica",
    "inicio": "2026-12-03",
-   "fin": "2026-12-17",
+   "fin": "2026-12-24",
    "lat": 41.640234,
    "lon": -0.872502,
    "precision": "portal",
@@ -1027,73 +1041,45 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31022663",
+   "id": "dgt-31033426",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 13.6–34.0 · ambos sentidos",
-   "detalle": "",
-   "causa": null,
-   "inicio": "2026-12-16",
-   "fin": null,
-   "lat": 41.676273,
-   "lon": -0.835096,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31029017",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 13.6–13.7 · sentido creciente · orientación sur",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-16",
-   "lat": 41.67532,
-   "lon": -0.83532065,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31030136",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 328.931 · sentido creciente · orientación este",
+   "titulo": "N-232",
+   "via": "pk 245.37 · sentido creciente · orientación oeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-16",
    "fin": null,
-   "lat": 41.66482,
-   "lon": -0.80416,
+   "lat": 41.6735,
+   "lon": -0.950785,
    "precision": "exacta"
   },
   {
-   "id": "dgt-31030418",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 19.141 · sentido decreciente · orientación noreste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-16",
-   "fin": null,
-   "lat": 41.631084,
-   "lon": -0.840545,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31031598",
+   "id": "dgt-31033647",
    "fuente": "DGT",
    "tipo": "Otros",
    "titulo": "N-330",
-   "via": "pk 502.264 · sentido creciente · orientación noroeste",
+   "via": "pk 487.501 · sentido creciente · orientación norte",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-16",
    "fin": null,
-   "lat": 41.67441,
-   "lon": -0.88011,
+   "lat": 41.58987,
+   "lon": -0.94564,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31034512",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 329.232 · sentido creciente · orientación este",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-16",
+   "fin": null,
+   "lat": 41.66423,
+   "lon": -0.80063,
    "precision": "exacta"
   }
  ]
