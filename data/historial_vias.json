@@ -6159,6 +6159,17 @@
    "titulo": "VS-A-2-D",
    "via": "pk 326.285 · sentido creciente · orientación este",
    "visto": "2026-12-16"
+  },
+  "dgt-31030136": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31030136",
+   "inicio": "2026-12-16",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 328.931 · sentido creciente · orientación este",
+   "visto": "2026-12-16"
   }
  },
  "alvarado-pedro-de": {
@@ -11111,6 +11122,17 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 21.472 · sentido decreciente · orientación noreste",
+   "visto": "2026-12-16"
+  },
+  "dgt-31029017": {
+   "detalle": "Obras en la vía",
+   "fin": "2026-12-16",
+   "fuente": "DGT",
+   "id": "dgt-31029017",
+   "inicio": "2026-12-16",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 13.6–13.7 · sentido creciente · orientación sur",
    "visto": "2026-12-16"
   }
  }
