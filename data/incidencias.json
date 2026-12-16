@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T21:02+01:00",
+ "actualizado": "2026-12-16T22:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 69,
-   "ultima_ok": "2026-12-16T21:01+01:00"
+   "ultima_ok": "2026-12-16T22:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 7,
-   "ultima_ok": "2026-12-16T21:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-16T22:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -1041,34 +1041,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31048929",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-330",
-   "via": "pk 482.992 · sentido decreciente · orientación suroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-16",
-   "fin": null,
-   "lat": 41.555714,
-   "lon": -0.974506,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31049301",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-232",
-   "via": "pk 251.225 · sentido decreciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-16",
-   "fin": null,
-   "lat": 41.70478,
-   "lon": -1.00662,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-31049897",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -1108,20 +1080,6 @@
    "fin": null,
    "lat": 41.661945,
    "lon": -0.79196954,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31049982",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "ZP-2105",
-   "via": "pk 2.197 · sentido decreciente · orientación noroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-16",
-   "fin": null,
-   "lat": 41.58981,
-   "lon": -0.83078,
    "precision": "exacta"
   }
  ]
