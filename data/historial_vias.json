@@ -1,335 +1,5 @@
 {
  "a-2": {
-  "dgt-30063598": {
-   "detalle": "Obras en la vía",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30063598",
-   "inicio": "2026-11-15",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 324.6–325.6 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30063599": {
-   "detalle": "Obras en la vía",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30063599",
-   "inicio": "2026-11-15",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 325.0–325.6 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30064913": {
-   "detalle": "Obras en la vía",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30064913",
-   "inicio": "2026-11-16",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 313.0–330.0 · sentido creciente · orientación noreste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30066971": {
-   "detalle": "Tráfico lento",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30066971",
-   "inicio": "2026-11-16",
-   "tipo": "Retención",
-   "titulo": "A-2",
-   "via": "pk 322.0–322.6 · sentido decreciente · orientación oeste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30067069": {
-   "detalle": "Tráfico lento",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30067069",
-   "inicio": "2026-11-16",
-   "tipo": "Retención",
-   "titulo": "A-2",
-   "via": "pk 316.5–318.2 · sentido decreciente · orientación oeste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30067232": {
-   "detalle": "Accidente",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30067232",
-   "inicio": "2026-11-16",
-   "tipo": "Accidente",
-   "titulo": "A-2",
-   "via": "pk 317.4–317.5 · sentido decreciente · orientación suroeste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30067395": {
-   "detalle": "Accidente",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30067395",
-   "inicio": "2026-11-16",
-   "tipo": "Accidente",
-   "titulo": "A-2",
-   "via": "pk 317.4–317.5 · sentido decreciente · orientación suroeste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30067802": {
-   "detalle": "Tráfico lento",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30067802",
-   "inicio": "2026-11-16",
-   "tipo": "Retención",
-   "titulo": "A-2",
-   "via": "pk 319.0–320.0 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30070786": {
-   "detalle": "Tráfico lento",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30070786",
-   "inicio": "2026-11-16",
-   "tipo": "Retención",
-   "titulo": "A-2",
-   "via": "pk 316.5–318.2 · sentido decreciente · orientación oeste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30071098": {
-   "detalle": "Obras en la vía",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30071098",
-   "inicio": "2026-11-16",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 312.7–312.8 · sentido creciente · orientación sureste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30077930": {
-   "detalle": "Obras en la vía",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30077930",
-   "inicio": "2026-11-16",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 300.9–302.6 · sentido creciente · orientación noreste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30078657": {
-   "detalle": "Obras en la vía",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30078657",
-   "inicio": "2026-11-16",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 313.0–313.1 · sentido creciente · orientación noreste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30079609": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30079609",
-   "inicio": "2026-11-16",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 315.199 · sentido decreciente · orientación suroeste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30080229": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30080229",
-   "inicio": "2026-11-16",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 328.727 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30084747": {
-   "detalle": "Accidente",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30084747",
-   "inicio": "2026-11-16",
-   "tipo": "Accidente",
-   "titulo": "A-2",
-   "via": "pk 323.3–323.4 · sentido decreciente · orientación oeste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30088096": {
-   "detalle": "Accidente",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30088096",
-   "inicio": "2026-11-16",
-   "tipo": "Accidente",
-   "titulo": "VS-A-2-C",
-   "via": "pk 321.5–321.7 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30088097": {
-   "detalle": "Accidente",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30088097",
-   "inicio": "2026-11-16",
-   "tipo": "Accidente",
-   "titulo": "VS-A-2-C",
-   "via": "pk 321.0–321.5 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30088398": {
-   "detalle": "Accidente",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30088398",
-   "inicio": "2026-11-16",
-   "tipo": "Accidente",
-   "titulo": "VS-A-2-D",
-   "via": "pk 322.0–323.0 · sentido decreciente",
-   "visto": "2026-11-16"
-  },
-  "dgt-30089250": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30089250",
-   "inicio": "2026-11-16",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 322.154 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30089510": {
-   "detalle": "Accidente",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30089510",
-   "inicio": "2026-11-16",
-   "tipo": "Accidente",
-   "titulo": "A-2",
-   "via": "pk 326.0–326.2 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30089647": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30089647",
-   "inicio": "2026-11-16",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 326.161 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30089774": {
-   "detalle": "Accidente",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30089774",
-   "inicio": "2026-11-16",
-   "tipo": "Accidente",
-   "titulo": "A-2",
-   "via": "pk 326.0–326.2 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30090198": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30090198",
-   "inicio": "2026-11-16",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-C",
-   "via": "pk 315.998 · sentido creciente · orientación noreste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30090243": {
-   "detalle": "Accidente",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30090243",
-   "inicio": "2026-11-16",
-   "tipo": "Accidente",
-   "titulo": "A-2",
-   "via": "pk 325.5–326.2 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30090692": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30090692",
-   "inicio": "2026-11-16",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 326.1 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30090791": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30090791",
-   "inicio": "2026-11-16",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 313.056 · sentido decreciente · orientación suroeste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30092392": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30092392",
-   "inicio": "2026-11-16",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-D",
-   "via": "pk 317.462 · sentido decreciente",
-   "visto": "2026-11-16"
-  },
-  "dgt-30092393": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30092393",
-   "inicio": "2026-11-16",
-   "tipo": "Retención",
-   "titulo": "VS-A-2-D",
-   "via": "pk 317.462–317.81 · sentido decreciente",
-   "visto": "2026-11-16"
-  },
-  "dgt-30098893": {
-   "detalle": "Accidente",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30098893",
-   "inicio": "2026-11-16",
-   "tipo": "Accidente",
-   "titulo": "A-2",
-   "via": "pk 320.4–320.7 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30098897": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30098897",
-   "inicio": "2026-11-16",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 320.598 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
-  },
   "dgt-30100052": {
    "detalle": "Obras en la vía",
    "fin": null,
@@ -340,17 +10,6 @@
    "titulo": "A-2",
    "via": "pk 324.2–325.1 · sentido decreciente · orientación oeste",
    "visto": "2026-11-17"
-  },
-  "dgt-30100110": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30100110",
-   "inicio": "2026-11-16",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-D",
-   "via": "pk 322.197 · sentido creciente · orientación este",
-   "visto": "2026-11-16"
   },
   "dgt-30100359": {
    "detalle": "Obras en la vía",
@@ -6323,7 +5982,7 @@
    "tipo": "Otros",
    "titulo": "A-2",
    "via": "pk 302.0–330.0 · ambos sentidos",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "dgt-31052680": {
    "detalle": "Vehículo detenido",
@@ -6347,7 +6006,7 @@
    "tipo": "Corte",
    "titulo": "ALVARADO PEDRO DE, 1",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   }
  },
  "ap-68": {
@@ -6694,7 +6353,7 @@
    "tipo": "Corte",
    "titulo": "VALENCIA AVENIDA DE, 9",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "zgz-29675": {
    "detalle": "Continuando con la renovación integral de la Avenida (fecha de finalización prevista enero de 2027).",
@@ -6705,7 +6364,7 @@
    "tipo": "Otros",
    "titulo": "VALENCIA AVENIDA DE, 41",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "zgz-31093": {
    "detalle": "Hasta el 31-12-2026. Continuando con las obras de la Avenida",
@@ -6716,7 +6375,7 @@
    "tipo": "Corte",
    "titulo": "VALENCIA AVENIDA DE, 9",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "zgz-31670": {
    "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
@@ -6784,20 +6443,7 @@
    "tipo": "Obras",
    "titulo": "BONET JUAN PABLO, 16",
    "via": "",
-   "visto": "2026-12-16"
-  }
- },
- "caballero-fco-alcalde": {
-  "zgz-30944": {
-   "detalle": "Para ejecutar los pilares de las marquesinas donde se instalarán las placas fotovoltaicas (Planta solar lote 3) entre la Calle Pedro Lázaro y la Avenida de la Jota",
-   "fin": "2026-11-18",
-   "fuente": "Ayuntamiento",
-   "id": "zgz-30944",
-   "inicio": "2026-09-19",
-   "tipo": "Otros",
-   "titulo": "CABALLERO FCO(ALCALDE, 52",
-   "via": "",
-   "visto": "2026-11-16"
+   "visto": "2026-12-17"
   }
  },
  "calle-agustin-de-quinto": {
@@ -6810,7 +6456,7 @@
    "tipo": "Obras",
    "titulo": "QUINTO AGUSTIN DE, 7",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   }
  },
  "calle-desiderio-escosura": {
@@ -6836,7 +6482,7 @@
    "tipo": "Corte",
    "titulo": "BLANCO CORDERO (DR.), 11",
    "via": "Dr. Blanco Cordero se corta en el tramo comprendido entre el n.o 14 y la calle López Abadía",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "zgz-31003": {
    "detalle": "Continuando con la rehabilitación del grupo de viviendas Aloy Salas y para realizar una canalización eléctrica entre las calles López Abadía y Félix Rodriguez de la Fuente",
@@ -6847,7 +6493,7 @@
    "tipo": "Otros",
    "titulo": "BLANCO CORDERO (DR.), 11",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   }
  },
  "calle-doctor-iranzo": {
@@ -6860,7 +6506,7 @@
    "tipo": "Obras",
    "titulo": "IRANZO (DOCTOR), 43",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "zgz-32030": {
    "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas.",
@@ -6908,7 +6554,7 @@
    "tipo": "Corte",
    "titulo": "CANCER JERONIMO, 8",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "zgz-32014": {
    "detalle": "Para realizar el asfaltado tras la actuación de Brigadas en el cruce con la Calle Alfonso Villalpando",
@@ -6919,7 +6565,7 @@
    "tipo": "Otros",
    "titulo": "CANCER JERONIMO, 8",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   }
  },
  "calle-jose-anselmo-clave": {
@@ -6932,7 +6578,7 @@
    "tipo": "Otros",
    "titulo": "CLAVE JOSE ANSELMO, 11",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "zgz-31425": {
    "detalle": "Hasta el 28-12-2026. Continuando con las obras del Proyecto de Urbanización G-19-1 (entorno antigua Estación del Portillo)",
@@ -6943,7 +6589,7 @@
    "tipo": "Corte",
    "titulo": "CLAVE JOSE ANSELMO, 5",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "zgz-31754": {
    "detalle": "Para conectar tuberías. UTE Portillo.",
@@ -6955,30 +6601,6 @@
    "titulo": "CLAVE JOSE ANSELMO, 27",
    "via": "",
    "visto": "2026-11-24"
-  }
- },
- "calle-jose-atares": {
-  "zgz-29864": {
-   "detalle": "Para la instalación de placas fotovoltaicas (Planta solar lote 1) en el estacionamiento situado entre el CDM Siglo XXI y el IES Miguel Molinos",
-   "fin": "2026-11-16",
-   "fuente": "Ayuntamiento",
-   "id": "zgz-29864",
-   "inicio": "2026-06-27",
-   "tipo": "Otros",
-   "titulo": "JOSÉ ATARÉS, 105",
-   "via": "",
-   "visto": "2026-11-16"
-  },
-  "zgz-31567": {
-   "detalle": "Para la instalación de placas fotovoltaicas (Planta solar lote 1)",
-   "fin": "2026-11-20",
-   "fuente": "Ayuntamiento",
-   "id": "zgz-31567",
-   "inicio": "2026-11-09",
-   "tipo": "Otros",
-   "titulo": "JOSÉ ATARÉS, 105",
-   "via": "",
-   "visto": "2026-11-16"
   }
  },
  "calle-marques-de-la-cadena": {
@@ -7004,7 +6626,7 @@
    "tipo": "Corte",
    "titulo": "CERBUNA PEDRO, 39",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "zgz-30876": {
    "detalle": "Hasta el 18-02-2027. Continuando con las obras para su renovación integral",
@@ -7015,7 +6637,7 @@
    "tipo": "Corte",
    "titulo": "CERBUNA PEDRO, 5",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "zgz-31536": {
    "detalle": "Continuando con las obras para su renovación integral",
@@ -7026,7 +6648,7 @@
    "tipo": "Corte",
    "titulo": "CERBUNA PEDRO, 5",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   }
  },
  "calle-sadaba": {
@@ -7052,7 +6674,7 @@
    "tipo": "Obras",
    "titulo": "CELORRIO SIXTO, 11",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "zgz-31658": {
    "detalle": "Hasta el 11-12-2026. Continuando con las obras del proyecto de renovación del Parque Tío Jorge y como segunda fase para renovar el ramal de saneamiento que cruza la vía a la altura de Valle de Zuriza",
@@ -7153,7 +6775,7 @@
    "tipo": "Corte",
    "titulo": "COSO, 94",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   }
  },
  "empresarium-pg-ind": {
@@ -7166,7 +6788,7 @@
    "tipo": "Otros",
    "titulo": "EMPRESARIUM PG.IND., 0",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   }
  },
  "enmedio-pnf": {
@@ -7179,7 +6801,7 @@
    "tipo": "Corte",
    "titulo": "ENMEDIO PÑF, 2",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "zgz-31855": {
    "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
@@ -7226,6 +6848,17 @@
    "titulo": "GRAN VIA, 33",
    "via": "Entre los números 33 y 37",
    "visto": "2026-12-16"
+  },
+  "zgz-32062": {
+   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
+   "fin": "2026-12-18",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-32062",
+   "inicio": "2026-12-18",
+   "tipo": "Suministro",
+   "titulo": "GRAN VIA, 17",
+   "via": "",
+   "visto": "2026-12-17"
   }
  },
  "lasala-manuel": {
@@ -7249,7 +6882,7 @@
    "tipo": "Corte",
    "titulo": "LASALA MANUEL, 2",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   }
  },
  "miral-domingo": {
@@ -7262,7 +6895,7 @@
    "tipo": "Corte",
    "titulo": "MIRAL DOMINGO, 1",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   }
  },
  "palencia": {
@@ -7275,7 +6908,7 @@
    "tipo": "Otros",
    "titulo": "PALENCIA, 8",
    "via": "",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   }
  },
  "paseo-de-maria-agustin": {
@@ -7375,116 +7008,6 @@
   }
  },
  "z-40": {
-  "dgt-30065804": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30065804",
-   "inicio": "2026-11-16",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 24.243 · sentido creciente · orientación oeste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30067495": {
-   "detalle": "Tráfico lento",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30067495",
-   "inicio": "2026-11-16",
-   "tipo": "Retención",
-   "titulo": "Z-40",
-   "via": "pk 14.75–15.2 · sentido decreciente · orientación noreste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30068183": {
-   "detalle": "Tráfico lento",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30068183",
-   "inicio": "2026-11-16",
-   "tipo": "Retención",
-   "titulo": "Z-40",
-   "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30069599": {
-   "detalle": "Obras en la vía",
-   "fin": "2026-11-16",
-   "fuente": "DGT",
-   "id": "dgt-30069599",
-   "inicio": "2026-11-16",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 13.8 · sentido decreciente · orientación norte",
-   "visto": "2026-11-16"
-  },
-  "dgt-30070030": {
-   "detalle": "Obras en la vía",
-   "fin": "2026-11-16",
-   "fuente": "DGT",
-   "id": "dgt-30070030",
-   "inicio": "2026-11-16",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 20.6–21.0 · sentido decreciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30070164": {
-   "detalle": "Obras en la vía",
-   "fin": "2026-11-16",
-   "fuente": "DGT",
-   "id": "dgt-30070164",
-   "inicio": "2026-11-16",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 33.0 · sentido decreciente · orientación sur",
-   "visto": "2026-11-16"
-  },
-  "dgt-30070251": {
-   "detalle": "Obras en la vía",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30070251",
-   "inicio": "2026-11-16",
-   "tipo": "Obras",
-   "titulo": "Z-40",
-   "via": "pk 14.4–14.5 · sentido decreciente · orientación norte",
-   "visto": "2026-11-16"
-  },
-  "dgt-30087248": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30087248",
-   "inicio": "2026-11-16",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 19.283 · sentido decreciente · orientación noreste",
-   "visto": "2026-11-16"
-  },
-  "dgt-30094655": {
-   "detalle": "Tráfico lento",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30094655",
-   "inicio": "2026-11-16",
-   "tipo": "Retención",
-   "titulo": "Z-40",
-   "via": "pk 23.0–24.0 · sentido decreciente · orientación este",
-   "visto": "2026-11-16"
-  },
-  "dgt-30100097": {
-   "detalle": "Vehículo detenido",
-   "fin": null,
-   "fuente": "DGT",
-   "id": "dgt-30100097",
-   "inicio": "2026-11-16",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 30.573 · sentido decreciente · orientación este",
-   "visto": "2026-11-16"
-  },
   "dgt-30102456": {
    "detalle": "Obras en la vía",
    "fin": null,
@@ -11355,7 +10878,7 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 14.0–33.0 · ambos sentidos",
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "dgt-31052638": {
    "detalle": "Vehículo detenido",
