@@ -5994,6 +5994,61 @@
    "titulo": "A-2",
    "via": "pk 323.549 · sentido creciente · orientación este",
    "visto": "2026-12-16"
+  },
+  "dgt-31055509": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31055509",
+   "inicio": "2026-12-17",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 313.63 · sentido creciente · orientación noreste",
+   "visto": "2026-12-17"
+  },
+  "dgt-31055626": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31055626",
+   "inicio": "2026-12-17",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 322.0–322.6 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-17"
+  },
+  "dgt-31056100": {
+   "detalle": "Vehículo en llamas",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31056100",
+   "inicio": "2026-12-17",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 313.6 · sentido creciente · orientación noreste",
+   "visto": "2026-12-17"
+  },
+  "dgt-31056101": {
+   "detalle": "Vehículo en llamas",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31056101",
+   "inicio": "2026-12-17",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 312.0–313.6 · sentido creciente · orientación noreste",
+   "visto": "2026-12-17"
+  },
+  "dgt-31056342": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31056342",
+   "inicio": "2026-12-17",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 316.5–318.2 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-17"
   }
  },
  "alvarado-pedro-de": {
@@ -6328,6 +6383,17 @@
    "titulo": "AP-68",
    "via": "pk 287.455 · sentido decreciente · orientación noroeste",
    "visto": "2026-12-11"
+  },
+  "dgt-31056678": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31056678",
+   "inicio": "2026-12-17",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 280.388 · sentido creciente · orientación sureste",
+   "visto": "2026-12-17"
   }
  },
  "avenida-de-madrid": {
@@ -10890,6 +10956,39 @@
    "titulo": "Z-40",
    "via": "pk 17.36 · sentido decreciente · orientación noroeste",
    "visto": "2026-12-16"
+  },
+  "dgt-31055556": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31055556",
+   "inicio": "2026-12-17",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
+   "visto": "2026-12-17"
+  },
+  "dgt-31056194": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31056194",
+   "inicio": "2026-12-17",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 14.75–15.2 · sentido decreciente · orientación noreste",
+   "visto": "2026-12-17"
+  },
+  "dgt-31056542": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31056542",
+   "inicio": "2026-12-17",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 33.705 · sentido creciente · orientación noreste",
+   "visto": "2026-12-17"
   }
  }
 }
