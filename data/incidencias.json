@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T17:36+01:00",
+ "actualizado": "2026-12-17T18:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 60,
-   "ultima_ok": "2026-12-17T17:36+01:00"
+   "ultima_ok": "2026-12-17T18:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 5,
-   "ultima_ok": "2026-12-17T17:36+01:00"
+   "ultima_ok": "2026-12-17T18:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -910,25 +910,11 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31075212",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 276.909 · sentido creciente · orientación norte",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-17",
-   "fin": null,
-   "lat": 41.613102,
-   "lon": -0.932431,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-31075255",
    "fuente": "DGT",
    "tipo": "Retención",
    "titulo": "Z-40",
-   "via": "pk 23.0–24.0 · sentido decreciente · orientación este",
+   "via": "pk 23.0–25.0 · sentido decreciente · orientación este",
    "detalle": "Tráfico lento",
    "causa": "Tráfico lento",
    "inicio": "2026-12-17",
@@ -952,17 +938,31 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31075636",
+   "id": "dgt-31076157",
    "fuente": "DGT",
-   "tipo": "Retención",
-   "titulo": "A-68",
-   "via": "pk 232.0–233.25 · sentido creciente · orientación noroeste",
-   "detalle": "Tráfico lento",
-   "causa": "Tráfico lento",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 27.9 · sentido creciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
    "inicio": "2026-12-17",
    "fin": null,
-   "lat": 41.625713,
-   "lon": -0.84891886,
+   "lat": 41.613537,
+   "lon": -0.9295582,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31076188",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "ZP-2105",
+   "via": "pk 2.939 · sentido decreciente · orientación noroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-17",
+   "fin": null,
+   "lat": 41.5838,
+   "lon": -0.827738,
    "precision": "exacta"
   }
  ]

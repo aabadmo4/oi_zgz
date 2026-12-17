@@ -11273,7 +11273,18 @@
    "inicio": "2026-12-17",
    "tipo": "Retención",
    "titulo": "Z-40",
-   "via": "pk 23.0–24.0 · sentido decreciente · orientación este",
+   "via": "pk 23.0–25.0 · sentido decreciente · orientación este",
+   "visto": "2026-12-17"
+  },
+  "dgt-31076157": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31076157",
+   "inicio": "2026-12-17",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 27.9 · sentido creciente · orientación oeste",
    "visto": "2026-12-17"
   }
  }
