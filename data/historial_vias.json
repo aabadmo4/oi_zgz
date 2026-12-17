@@ -6049,6 +6049,39 @@
    "titulo": "A-2",
    "via": "pk 316.5–318.2 · sentido decreciente · orientación oeste",
    "visto": "2026-12-17"
+  },
+  "dgt-31059234": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31059234",
+   "inicio": "2026-12-17",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 323.942 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-17"
+  },
+  "dgt-31059321": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31059321",
+   "inicio": "2026-12-17",
+   "tipo": "Otros",
+   "titulo": "VS-A-2-D",
+   "via": "pk 323.041 · sentido decreciente",
+   "visto": "2026-12-17"
+  },
+  "dgt-31059322": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31059322",
+   "inicio": "2026-12-17",
+   "tipo": "Retención",
+   "titulo": "A-2",
+   "via": "pk 323.0–324.6 · sentido decreciente · orientación noroeste",
+   "visto": "2026-12-17"
   }
  },
  "alvarado-pedro-de": {
@@ -6393,6 +6426,17 @@
    "tipo": "Otros",
    "titulo": "AP-68",
    "via": "pk 280.388 · sentido creciente · orientación sureste",
+   "visto": "2026-12-17"
+  },
+  "dgt-31058114": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31058114",
+   "inicio": "2026-12-17",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 290.657 · sentido decreciente · orientación noroeste",
    "visto": "2026-12-17"
   }
  },
@@ -10988,6 +11032,17 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 33.705 · sentido creciente · orientación noreste",
+   "visto": "2026-12-17"
+  },
+  "dgt-31057212": {
+   "detalle": "Vehículo en llamas",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31057212",
+   "inicio": "2026-12-17",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 33.0–34.0 · sentido creciente · orientación norte",
    "visto": "2026-12-17"
   }
  }
