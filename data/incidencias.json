@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:02+01:00",
+ "actualizado": "2026-12-17T14:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 60,
-   "ultima_ok": "2026-12-17T13:01+01:00"
+   "ultima_ok": "2026-12-17T14:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-17T13:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-12-17T14:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -438,32 +438,6 @@
    "nombre": "Calle Júpiter"
   },
   {
-   "id": "zgz-32064",
-   "fuente": "Ayuntamiento",
-   "tipo": "Corte",
-   "titulo": "TORRES QUEVEDO L., 8",
-   "via": "",
-   "detalle": "HASTA EL 22-12-2026. Continuando con la reparación de colector que comenzó ayer 16 de diciembre con carácter de urgencia y para realizar un nuevo pozo, hasta el 22 de diciembre.",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-22",
-   "lat": 41.65536,
-   "lon": -0.9069804,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.655379,
-      -0.906976
-     ],
-     [
-      41.655341,
-      -0.906985
-     ]
-    ]
-   ],
-   "nombre": "Calle Torres Quevedo L."
-  },
-  {
    "id": "zgz-32014",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -564,6 +538,32 @@
    "lon": -0.8743492,
    "precision": "portal",
    "nombre": "Calle Pedro Villacampa"
+  },
+  {
+   "id": "zgz-32067",
+   "fuente": "Ayuntamiento",
+   "tipo": "Corte",
+   "titulo": "TORRES QUEVEDO L., 8",
+   "via": "",
+   "detalle": "HASTA EL 22-12-2026. Continuando con la reparación de colector que comenzó ayer 16 de diciembre con caracter de urgencia y para realizar un nuevo pozo, hasta el 22 de diciembre,",
+   "inicio": "2026-12-16",
+   "fin": "2026-12-22",
+   "lat": 41.65536,
+   "lon": -0.9069804,
+   "precision": "calle",
+   "trazado": [
+    [
+     [
+      41.655379,
+      -0.906976
+     ],
+     [
+      41.655341,
+      -0.906985
+     ]
+    ]
+   ],
+   "nombre": "Calle Leonardo Torres Quevedo"
   },
   {
    "id": "zgz-32047",
@@ -924,45 +924,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31066191",
+   "id": "dgt-31069413",
    "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 257.77 · sentido creciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-17",
-   "fin": null,
-   "lat": 41.73713,
-   "lon": -1.07169,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31067656",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-D",
-   "via": "pk 323.501 · sentido creciente · orientación sureste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-17",
-   "fin": null,
-   "lat": 41.68028,
-   "lon": -0.86775,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31067765",
-   "fuente": "DGT",
-   "tipo": "Otros",
+   "tipo": "Retención",
    "titulo": "A-2",
-   "via": "pk 320.29–320.3 · sentido decreciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
+   "via": "pk 322.0–322.6 · sentido decreciente · orientación oeste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
    "inicio": "2026-12-17",
    "fin": null,
-   "lat": 41.68086,
-   "lon": -0.904184,
+   "lat": 41.67964,
+   "lon": -0.8836497,
    "precision": "exacta"
   }
  ]
