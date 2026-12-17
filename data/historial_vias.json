@@ -6082,6 +6082,72 @@
    "titulo": "A-2",
    "via": "pk 323.0–324.6 · sentido decreciente · orientación noroeste",
    "visto": "2026-12-17"
+  },
+  "dgt-31060702": {
+   "detalle": "Objeto en la calzada",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31060702",
+   "inicio": "2026-12-17",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 313.0 · sentido creciente · orientación noreste",
+   "visto": "2026-12-17"
+  },
+  "dgt-31060705": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31060705",
+   "inicio": "2026-12-17",
+   "tipo": "Otros",
+   "titulo": "VS-A-2-D",
+   "via": "pk 322.921 · sentido creciente · orientación este",
+   "visto": "2026-12-17"
+  },
+  "dgt-31061330": {
+   "detalle": "Accidente",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31061330",
+   "inicio": "2026-12-17",
+   "tipo": "Accidente",
+   "titulo": "VS-A-2-D",
+   "via": "pk 322.64 · sentido decreciente",
+   "visto": "2026-12-17"
+  },
+  "dgt-31061340": {
+   "detalle": "Accidente",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31061340",
+   "inicio": "2026-12-17",
+   "tipo": "Accidente",
+   "titulo": "VS-A-2-D",
+   "via": "pk 322.64–323.0 · sentido decreciente",
+   "visto": "2026-12-17"
+  },
+  "dgt-31061398": {
+   "detalle": "Accidente",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31061398",
+   "inicio": "2026-12-17",
+   "tipo": "Accidente",
+   "titulo": "A-2",
+   "via": "pk 323.816 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-17"
+  },
+  "dgt-31061814": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31061814",
+   "inicio": "2026-12-17",
+   "tipo": "Otros",
+   "titulo": "VS-A-2-D",
+   "via": "pk 321.792 · sentido creciente · orientación este",
+   "visto": "2026-12-17"
   }
  },
  "alvarado-pedro-de": {
