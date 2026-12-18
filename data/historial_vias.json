@@ -6179,7 +6179,7 @@
    "inicio": "2026-12-18",
    "tipo": "Retención",
    "titulo": "A-2",
-   "via": "pk 318.5–320.0 · sentido creciente · orientación noreste",
+   "via": "pk 319.0–320.0 · sentido creciente · orientación noreste",
    "visto": "2026-12-18"
   },
   "dgt-31095718": {
@@ -11153,6 +11153,17 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 13.6–34.0 · ambos sentidos",
+   "visto": "2026-12-18"
+  },
+  "dgt-31096089": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31096089",
+   "inicio": "2026-12-18",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 22.603 · sentido decreciente · orientación noreste",
    "visto": "2026-12-18"
   }
  }
