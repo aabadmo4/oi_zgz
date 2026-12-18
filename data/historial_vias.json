@@ -6471,6 +6471,17 @@
    "titulo": "AP-68",
    "via": "pk 290.657 · sentido decreciente · orientación noroeste",
    "visto": "2026-12-17"
+  },
+  "dgt-31088816": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31088816",
+   "inicio": "2026-12-18",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 291.0–291.055 · sentido creciente · orientación sureste",
+   "visto": "2026-12-18"
   }
  },
  "avenida-de-madrid": {

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T09:01+01:00",
+ "actualizado": "2026-12-18T10:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 51,
-   "ultima_ok": "2026-12-18T09:01+01:00"
+   "ultima_ok": "2026-12-18T10:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 4,
-   "ultima_ok": "2026-12-18T09:01+01:00"
+   "n": 5,
+   "ultima_ok": "2026-12-18T10:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -751,20 +751,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31083413",
-   "fuente": "DGT",
-   "tipo": "Corte",
-   "titulo": "A-2",
-   "via": "pk 313.0 · sentido decreciente · orientación suroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-18",
-   "fin": null,
-   "lat": 41.64224,
-   "lon": -0.97085255,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-31083556",
    "fuente": "DGT",
    "tipo": "Otros",
@@ -779,17 +765,45 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31085313",
+   "id": "dgt-31083413",
    "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-330",
-   "via": "pk 489.622 · sentido creciente · orientación noreste",
+   "tipo": "Corte",
+   "titulo": "A-2",
+   "via": "pk 313.0 · sentido decreciente · orientación suroeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-18",
    "fin": null,
-   "lat": 41.60578,
-   "lon": -0.93194,
+   "lat": 41.64224,
+   "lon": -0.97085255,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31088816",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 291.0–291.055 · sentido creciente · orientación sureste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-18",
+   "fin": null,
+   "lat": 41.69069,
+   "lon": -0.963814,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31088319",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-232",
+   "via": "pk 251.922 · sentido creciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-18",
+   "fin": null,
+   "lat": 41.70951,
+   "lon": -1.012461,
    "precision": "exacta"
   }
  ]
