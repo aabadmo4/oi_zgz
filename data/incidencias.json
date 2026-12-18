@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-18T12:01+01:00",
+ "actualizado": "2026-12-18T13:03+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 51,
-   "ultima_ok": "2026-12-18T12:01+01:00"
+   "n": 55,
+   "ultima_ok": "2026-12-18T13:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 6,
-   "ultima_ok": "2026-12-18T12:01+01:00"
+   "ultima_ok": "2026-12-18T13:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -172,6 +172,20 @@
    "nombre": "Calle Empresarium Pg.ind."
   },
   {
+   "id": "zgz-32084",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "ECHEGARAY Y CABALLERO, 4",
+   "via": "",
+   "detalle": "Para la reparación del firme en la intersección con la calle Monreal, salida sentido de circulación a Z-30",
+   "inicio": "2026-12-21",
+   "fin": "2026-12-22",
+   "lat": 41.6587584,
+   "lon": -0.8910568,
+   "precision": "portal",
+   "nombre": "Paseo de Echegaray y Caballero"
+  },
+  {
    "id": "zgz-31988",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -242,6 +256,20 @@
    "nombre": "Calle Arz Domenech"
   },
   {
+   "id": "zgz-32083",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "GALE FELISA, 44",
+   "via": "",
+   "detalle": "Continuando con la ampliación de aceras e instalación de pasos de peatones inteligentes en la Calle Felisa Galé",
+   "inicio": "2026-12-21",
+   "fin": "2027-01-14",
+   "lat": 41.6606703,
+   "lon": -0.8592905,
+   "precision": "portal",
+   "nombre": "Calle de Felisa Galé"
+  },
+  {
    "id": "zgz-31985",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -263,7 +291,7 @@
    "via": "Entre la calle Arkanoid y Joaquin Rodrigo (antes del badén del CPEI Zaragoza Sur)",
    "detalle": "Para la reparación de la acometida de vertido",
    "inicio": "2026-12-15",
-   "fin": "2026-12-18",
+   "fin": "2026-12-23",
    "lat": 41.6344303,
    "lon": -0.9469228,
    "precision": "portal",
@@ -394,6 +422,20 @@
    "lon": -0.9453343,
    "precision": "portal",
    "nombre": "Calle Joaquín Rodrigo"
+  },
+  {
+   "id": "zgz-32082",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "GALE FELISA, 1",
+   "via": "",
+   "detalle": "Continuando con la ampliación de aceras e instalación de pasos de peatones inteligentes en la Calle Felisa Galé",
+   "inicio": "2026-12-21",
+   "fin": "2027-01-14",
+   "lat": 41.663462,
+   "lon": -0.861164,
+   "precision": "portal",
+   "nombre": "Calle de Felisa Galé"
   },
   {
    "id": "zgz-31940",
@@ -591,6 +633,56 @@
    "nombre": "Calle de Enmedio"
   },
   {
+   "id": "zgz-32081",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "REBOLLEDO RODRIGO DE, 53",
+   "via": "",
+   "detalle": "Para realizar una canalización eléctrica a la altura del n.o 53",
+   "inicio": "2026-12-21",
+   "fin": "2026-12-30",
+   "lat": 41.6459811,
+   "lon": -0.8626608,
+   "precision": "calle",
+   "trazado": [
+    [
+     [
+      41.645831,
+      -0.86115
+     ],
+     [
+      41.645872,
+      -0.861536
+     ],
+     [
+      41.645901,
+      -0.861835
+     ],
+     [
+      41.64591,
+      -0.861949
+     ],
+     [
+      41.645919,
+      -0.862046
+     ],
+     [
+      41.646021,
+      -0.863055
+     ],
+     [
+      41.64612,
+      -0.864067
+     ],
+     [
+      41.646131,
+      -0.864172
+     ]
+    ]
+   ],
+   "nombre": "Calle Rodrigo Rebolledo"
+  },
+  {
    "id": "zgz-31747",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -737,17 +829,17 @@
    "nombre": "Calle de Policarpo Romea"
   },
   {
-   "id": "dgt-31086620",
+   "id": "dgt-31085230",
    "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 308.0 · sentido decreciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
+   "tipo": "Obras",
+   "titulo": "N-232",
+   "via": "pk 249.4–249.7 · sentido decreciente · orientación este",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
    "inicio": "2026-12-18",
-   "fin": null,
-   "lat": 41.622368,
-   "lon": -1.020695,
+   "fin": "2026-12-18",
+   "lat": 41.695156,
+   "lon": -0.9894163,
    "precision": "exacta"
   },
   {
@@ -765,6 +857,20 @@
    "precision": "exacta"
   },
   {
+   "id": "dgt-31086620",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 308.0 · sentido decreciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-18",
+   "fin": null,
+   "lat": 41.622368,
+   "lon": -1.020695,
+   "precision": "exacta"
+  },
+  {
    "id": "dgt-31083556",
    "fuente": "DGT",
    "tipo": "Otros",
@@ -779,34 +885,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31088816",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "AP-68",
-   "via": "pk 291.0–291.055 · sentido creciente · orientación sureste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-18",
-   "fin": null,
-   "lat": 41.69069,
-   "lon": -0.963814,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31089386",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-C",
-   "via": "pk 317.67–317.8 · sentido creciente · orientación noreste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-18",
-   "fin": null,
-   "lat": 41.673588,
-   "lon": -0.9297041,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-31090745",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -818,6 +896,20 @@
    "fin": null,
    "lat": 41.622513,
    "lon": -0.85698414,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31092769",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 13.6–34.0 · ambos sentidos",
+   "detalle": "",
+   "causa": null,
+   "inicio": "2026-12-18",
+   "fin": null,
+   "lat": 41.642437,
+   "lon": -0.97030026,
    "precision": "exacta"
   }
  ]
