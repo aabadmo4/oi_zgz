@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-18T23:49+01:00",
+ "actualizado": "2026-12-19T00:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 55,
-   "ultima_ok": "2026-12-18T23:49+01:00"
+   "n": 40,
+   "ultima_ok": "2026-12-19T00:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 0,
-   "ultima_ok": "2026-12-18T23:49+01:00"
+   "ultima_ok": "2026-12-19T00:01+01:00"
   }
  },
- "sin_ubicar": 4,
+ "sin_ubicar": 2,
  "incidencias": [
   {
    "id": "zgz-25688",
@@ -144,20 +144,6 @@
    "nombre": "Calle de Domingo Miral"
   },
   {
-   "id": "zgz-31719",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "BIARRITZ, 4",
-   "via": "",
-   "detalle": "Hasta el 18-12-2026. Continuando con la sustitución de tubería de abastecimiento y para realizar el cruce a la altura de la Calle Vicente Blanco García",
-   "inicio": "2026-11-19",
-   "fin": "2026-12-18",
-   "lat": 41.6582715,
-   "lon": -0.9203372,
-   "precision": "portal",
-   "nombre": "Calle de Biarritz"
-  },
-  {
    "id": "zgz-31932",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -200,34 +186,6 @@
    "nombre": "Paseo de la Ribera"
   },
   {
-   "id": "zgz-31991",
-   "fuente": "Ayuntamiento",
-   "tipo": "Obras",
-   "titulo": "TORRES CAMINO DE LAS, 9",
-   "via": "A la altura de las calles Silvestre Perez y Jorge Cocci",
-   "detalle": "Dentro de las obras de restauración del Río Huerva (Lote 2) y para realizar labores de descarga de tierras entre los pasos de peatones",
-   "inicio": "2026-12-14",
-   "fin": "2026-12-18",
-   "lat": 41.6465024,
-   "lon": -0.8736027,
-   "precision": "portal",
-   "nombre": "Camino de las Torres"
-  },
-  {
-   "id": "zgz-32061",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ALLENDE SALVADOR AV., 11",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 16 horas",
-   "inicio": "2026-12-18",
-   "fin": "2026-12-18",
-   "lat": 41.668354,
-   "lon": -0.876991,
-   "precision": "portal",
-   "nombre": "Avenida Salvador Allende"
-  },
-  {
    "id": "zgz-30876",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -242,20 +200,6 @@
    "nombre": "Calle Pedro Cerbuna"
   },
   {
-   "id": "zgz-32063",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "DOMENECH(ARZ), 2",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
-   "inicio": "2026-12-18",
-   "fin": "2026-12-18",
-   "lat": 41.6458964,
-   "lon": -0.8878274,
-   "precision": "portal",
-   "nombre": "Calle Arz Domenech"
-  },
-  {
    "id": "zgz-32083",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -268,20 +212,6 @@
    "lon": -0.8592905,
    "precision": "portal",
    "nombre": "Calle de Felisa Galé"
-  },
-  {
-   "id": "zgz-31985",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "LEON MOYANO(TTE.CNEL), 42",
-   "via": "A la altura del n.º 42 (paso de peatones)",
-   "detalle": "Para la reparación de vertido",
-   "inicio": "2026-12-14",
-   "fin": "2026-12-18",
-   "lat": 41.6269434,
-   "lon": -0.8775313,
-   "precision": "calle",
-   "nombre": "Calle Tte.cnel Leon Moyano"
   },
   {
    "id": "zgz-31989",
@@ -368,20 +298,6 @@
    "nombre": "Calle Palencia"
   },
   {
-   "id": "zgz-31986",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "BOLTAÑA RONDA DE , 0",
-   "via": "En la rotonda con la intersección con av. De Majas de Goya",
-   "detalle": "Para la reparación de dos arquetas situadas en la traza del tranvía",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-18",
-   "lat": 41.6903203,
-   "lon": -0.8744011,
-   "precision": "calle",
-   "nombre": "Ronda de Boltaña"
-  },
-  {
    "id": "zgz-31933",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -394,20 +310,6 @@
    "lon": -0.890504,
    "precision": "portal",
    "nombre": "Calle de Manuel Lasala"
-  },
-  {
-   "id": "zgz-31937",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "SAN ALBERTO MAGNO, 17",
-   "via": "",
-   "detalle": "Continuando con la canalización eléctrica por dicha calle",
-   "inicio": "2026-12-09",
-   "fin": "2026-12-18",
-   "lat": 41.650904,
-   "lon": -0.930188,
-   "precision": "portal",
-   "nombre": "Calle de San Alberto Magno"
   },
   {
    "id": "zgz-32060",
@@ -436,20 +338,6 @@
    "lon": -0.861164,
    "precision": "portal",
    "nombre": "Calle de Felisa Galé"
-  },
-  {
-   "id": "zgz-31940",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "VILLACAMPA PEDRO, 14",
-   "via": "",
-   "detalle": "Para renovar la conexión a pozo de registro de un sumidero",
-   "inicio": "2026-12-14",
-   "fin": "2026-12-18",
-   "lat": 41.660112,
-   "lon": -0.8743492,
-   "precision": "portal",
-   "nombre": "Calle Pedro Villacampa"
   },
   {
    "id": "zgz-32067",
@@ -492,20 +380,6 @@
    "nombre": "Calle del Coso"
   },
   {
-   "id": "zgz-32062",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "GRAN VIA, 17",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
-   "inicio": "2026-12-18",
-   "fin": "2026-12-18",
-   "lat": 41.645931,
-   "lon": -0.8880084,
-   "precision": "portal",
-   "nombre": "Gran Vía de Santiago Ramón y Cajal"
-  },
-  {
    "id": "zgz-31722",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -518,34 +392,6 @@
    "lon": -0.872402,
    "precision": "portal",
    "nombre": "Calle Alcalá"
-  },
-  {
-   "id": "zgz-32015",
-   "fuente": "Ayuntamiento",
-   "tipo": "Corte",
-   "titulo": "SERRANO JOSE(MAESTRO), 8",
-   "via": "",
-   "detalle": "Continuando con las obras de la Avenida Valencia y para renovar servicios",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-18",
-   "lat": 41.646954697447455,
-   "lon": -0.8975107008363078,
-   "precision": "aprox",
-   "nombre": "Calle Maestro José Serrano"
-  },
-  {
-   "id": "zgz-31839",
-   "fuente": "Ayuntamiento",
-   "tipo": "Corte",
-   "titulo": "ARAGON JUAN DE (DON), 16",
-   "via": "",
-   "detalle": "Hasta el 18-12-2026 Para modificar pavimentos y elevar su cota en el no 28, del 1 al 18 de diciembre",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-18",
-   "lat": 41.6535285,
-   "lon": -0.8752669,
-   "precision": "portal",
-   "nombre": "Calle de Don Juan de Aragón"
   },
   {
    "id": "zgz-31536",
@@ -618,21 +464,6 @@
    "nombre": "Calle Doctor Blanco Cordero"
   },
   {
-   "id": "zgz-31144",
-   "fuente": "Ayuntamiento",
-   "tipo": "Corte",
-   "titulo": "ENMEDIO PÑF, 2",
-   "via": "",
-   "detalle": "HASTA EL 18-12-2026. Para renovar el colector de saneamiento entre la Plaza de España y la Calle del Paso",
-   "inicio": "2026-10-05",
-   "fin": "2026-12-18",
-   "lat": 41.7615458,
-   "lon": -0.7982642,
-   "precision": "portal",
-   "barrio": "Peñaflor",
-   "nombre": "Calle de Enmedio"
-  },
-  {
    "id": "zgz-32081",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -695,20 +526,6 @@
    "lon": -0.9080364,
    "precision": "portal",
    "nombre": "Calle de Lastanosa"
-  },
-  {
-   "id": "zgz-31720",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "RANILLAS AVENIDA DE, 7",
-   "via": "",
-   "detalle": "Para construir una isleta y modificar el paso de peatones ubicado bajo la pasarela de la Torre del Agua",
-   "inicio": "2026-11-19",
-   "fin": "2026-12-18",
-   "lat": 41.6717818,
-   "lon": -0.8982894,
-   "precision": "calle",
-   "nombre": "Avenida de las Ranillas"
   },
   {
    "id": "zgz-31621",
