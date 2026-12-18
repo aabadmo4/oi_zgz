@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T04:01+01:00",
+ "actualizado": "2026-12-18T05:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 51,
-   "ultima_ok": "2026-12-18T04:01+01:00"
+   "ultima_ok": "2026-12-18T05:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 2,
-   "ultima_ok": "2026-12-18T04:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-18T05:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -751,17 +751,45 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31082306",
+   "id": "dgt-31083555",
    "fuente": "DGT",
-   "tipo": "Obras",
+   "tipo": "Otros",
    "titulo": "A-2",
-   "via": "pk 312.2–313.4 · sentido decreciente · orientación suroeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-17",
+   "via": "pk 313.58–314.4 · sentido decreciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-18",
    "fin": null,
-   "lat": 41.634827,
-   "lon": -0.97361064,
+   "lat": 41.646446,
+   "lon": -0.9659702,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31083556",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 313.58–314.4 · sentido decreciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-18",
+   "fin": null,
+   "lat": 41.646446,
+   "lon": -0.9659702,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31083413",
+   "fuente": "DGT",
+   "tipo": "Corte",
+   "titulo": "A-2",
+   "via": "pk 313.0 · sentido decreciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-18",
+   "fin": null,
+   "lat": 41.64224,
+   "lon": -0.97085255,
    "precision": "exacta"
   }
  ]
