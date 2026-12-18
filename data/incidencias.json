@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T06:01+01:00",
+ "actualizado": "2026-12-18T07:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 51,
-   "ultima_ok": "2026-12-18T06:01+01:00"
+   "ultima_ok": "2026-12-18T07:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 2,
-   "ultima_ok": "2026-12-18T06:01+01:00"
+   "n": 8,
+   "ultima_ok": "2026-12-18T07:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -762,6 +762,90 @@
    "fin": null,
    "lat": 41.646446,
    "lon": -0.9659702,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31084103",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-68",
+   "via": "pk 232.943 · sentido creciente · orientación noroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-18",
+   "fin": null,
+   "lat": 41.623825,
+   "lon": -0.846451,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31084119",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 14.75–15.2 · sentido decreciente · orientación noreste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-18",
+   "fin": null,
+   "lat": 41.665405,
+   "lon": -0.83814114,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31084163",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-18",
+   "fin": null,
+   "lat": 41.624924,
+   "lon": -0.8490524,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31084274",
+   "fuente": "DGT",
+   "tipo": "Retención",
+   "titulo": "A-68",
+   "via": "pk 230.0 · sentido decreciente · orientación sureste",
+   "detalle": "Tráfico lento",
+   "causa": "Tráfico lento",
+   "inicio": "2026-12-18",
+   "fin": null,
+   "lat": 41.604263,
+   "lon": -0.8264776,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31084288",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 18.6 · sentido decreciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-18",
+   "fin": null,
+   "lat": 41.63374,
+   "lon": -0.835071,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31084362",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 489.772 · sentido creciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-18",
+   "fin": null,
+   "lat": 41.606842,
+   "lon": -0.930789,
    "precision": "exacta"
   }
  ]
