@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:01+01:00",
+ "actualizado": "2026-12-19T21:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 40,
-   "ultima_ok": "2026-12-19T20:01+01:00"
+   "ultima_ok": "2026-12-19T21:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-19T20:01+01:00"
+   "n": 2,
+   "ultima_ok": "2026-12-19T21:01+01:00"
   }
  },
  "sin_ubicar": 2,
@@ -646,73 +646,31 @@
    "nombre": "Calle de Policarpo Romea"
   },
   {
-   "id": "dgt-31125441",
+   "id": "dgt-31127320",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 246.531 · sentido decreciente · orientación sureste",
+   "titulo": "N-232",
+   "via": "pk 244.608 · sentido creciente · orientación oeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-19",
    "fin": null,
-   "lat": 41.688732,
-   "lon": -0.960479,
+   "lat": 41.66963,
+   "lon": -0.943208,
    "precision": "exacta"
   },
   {
-   "id": "dgt-31125904",
+   "id": "dgt-31127615",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 17.764 · sentido creciente · orientación sur",
+   "titulo": "N-330",
+   "via": "pk 505.835 · sentido creciente · orientación noreste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-19",
    "fin": null,
-   "lat": 41.64063,
-   "lon": -0.83132,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31125967",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 301.33 · sentido creciente · orientación noreste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-19",
-   "fin": null,
-   "lat": 41.759293,
-   "lon": -0.8343442,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31126172",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 244.401 · sentido decreciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-19",
-   "fin": null,
-   "lat": 41.67894,
-   "lon": -0.93748,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31126299",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-125",
-   "via": "pk 8.16 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-19",
-   "fin": null,
-   "lat": 41.66063,
-   "lon": -0.95416,
+   "lat": 41.70217,
+   "lon": -0.8662,
    "precision": "exacta"
   }
  ]
