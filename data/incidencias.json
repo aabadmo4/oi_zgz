@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T22:01+01:00",
+ "actualizado": "2026-12-19T23:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 40,
-   "ultima_ok": "2026-12-19T22:01+01:00"
+   "ultima_ok": "2026-12-19T23:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 2,
-   "ultima_ok": "2026-12-19T22:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-12-19T23:01+01:00"
   }
  },
  "sin_ubicar": 2,
@@ -646,31 +646,45 @@
    "nombre": "Calle de Policarpo Romea"
   },
   {
-   "id": "dgt-31128855",
-   "fuente": "DGT",
-   "tipo": "Accidente",
-   "titulo": "N-2",
-   "via": "pk 330.0–331.0 · sentido creciente · orientación sureste",
-   "detalle": "Accidente",
-   "causa": "Accidente",
-   "inicio": "2026-12-19",
-   "fin": null,
-   "lat": 41.651814,
-   "lon": -0.7946663,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31128912",
+   "id": "dgt-31129540",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 16.337 · sentido creciente · orientación sureste",
+   "titulo": "N-330",
+   "via": "pk 503.846 · sentido decreciente · orientación sureste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-19",
    "fin": null,
-   "lat": 41.65154,
-   "lon": -0.83908,
+   "lat": 41.6865,
+   "lon": -0.87369,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31129733",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-68",
+   "via": "pk 243.205 · sentido creciente · orientación noroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-19",
+   "fin": null,
+   "lat": 41.672348,
+   "lon": -0.925977,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31129760",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-23",
+   "via": "pk 274.674 · sentido creciente · orientación norte",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-19",
+   "fin": null,
+   "lat": 41.59433,
+   "lon": -0.94245,
    "precision": "exacta"
   }
  ]
