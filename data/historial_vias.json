@@ -10703,6 +10703,17 @@
    "titulo": "Z-40",
    "via": "pk 31.855 · sentido decreciente · orientación sureste",
    "visto": "2026-12-19"
+  },
+  "dgt-31108929": {
+   "detalle": "",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31108929",
+   "inicio": "2026-12-19",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 20.0–33.0 · ambos sentidos",
+   "visto": "2026-12-19"
   }
  }
 }
