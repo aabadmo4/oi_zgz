@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T14:21+01:00",
+ "actualizado": "2026-12-20T15:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 49,
-   "ultima_ok": "2026-12-20T14:20+01:00"
+   "ultima_ok": "2026-12-20T15:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 2,
-   "ultima_ok": "2026-12-20T14:20+01:00"
+   "ultima_ok": "2026-12-20T15:01+01:00"
   }
  },
  "sin_ubicar": 2,
@@ -863,31 +863,31 @@
    "nombre": "Calle de Policarpo Romea"
   },
   {
-   "id": "dgt-31139039",
+   "id": "dgt-31140608",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 25.373 · sentido decreciente · orientación este",
+   "titulo": "N-330",
+   "via": "pk 488.162 · sentido decreciente · orientación sur",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-20",
    "fin": null,
-   "lat": 41.60573,
-   "lon": -0.901478,
+   "lat": 41.59505,
+   "lon": -0.94121,
    "precision": "exacta"
   },
   {
-   "id": "dgt-31139927",
+   "id": "dgt-31140839",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 276.137 · sentido creciente · orientación norte",
+   "titulo": "VS-A-2-D",
+   "via": "pk 316.261 · sentido creciente · orientación noreste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-20",
    "fin": null,
-   "lat": 41.60646,
-   "lon": -0.93543,
+   "lat": 41.66362,
+   "lon": -0.94124,
    "precision": "exacta"
   }
  ]
