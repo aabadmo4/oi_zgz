@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T02:00+01:00",
+ "actualizado": "2026-12-20T02:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 49,
-   "ultima_ok": "2026-12-20T01:58+01:00"
+   "ultima_ok": "2026-12-20T02:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-20T01:58+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-20T02:01+01:00"
   }
  },
  "sin_ubicar": 2,
@@ -916,20 +916,6 @@
    "fin": null,
    "lat": 41.5971,
    "lon": -0.93817,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31131559",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-120",
-   "via": "pk 3.46 · sentido creciente · orientación suroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-20",
-   "fin": null,
-   "lat": 41.63048,
-   "lon": -0.98987,
    "precision": "exacta"
   }
  ]
