@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T12:01+01:00",
+ "actualizado": "2026-12-20T13:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 49,
-   "ultima_ok": "2026-12-20T12:01+01:00"
+   "ultima_ok": "2026-12-20T13:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 3,
-   "ultima_ok": "2026-12-20T12:01+01:00"
+   "ultima_ok": "2026-12-20T13:01+01:00"
   }
  },
  "sin_ubicar": 2,
@@ -863,34 +863,6 @@
    "nombre": "Calle de Policarpo Romea"
   },
   {
-   "id": "dgt-31135480",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "ZP-5102",
-   "via": "pk 0.46 · sentido creciente · orientación noroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-20",
-   "fin": null,
-   "lat": 41.74139,
-   "lon": -1.06826,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31136590",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 247.196 · sentido creciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-20",
-   "fin": null,
-   "lat": 41.69082,
-   "lon": -0.969248,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-31136337",
    "fuente": "DGT",
    "tipo": "Otros",
@@ -902,6 +874,34 @@
    "fin": null,
    "lat": 41.65923,
    "lon": -0.94626,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31138146",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-123",
+   "via": "pk 0.301 · sentido creciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-20",
+   "fin": null,
+   "lat": 41.6717,
+   "lon": -0.83663,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31138264",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 509.392 · sentido creciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-20",
+   "fin": null,
+   "lat": 41.73106,
+   "lon": -0.84959,
    "precision": "exacta"
   }
  ]
