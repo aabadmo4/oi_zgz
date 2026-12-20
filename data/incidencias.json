@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T00:04+01:00",
+ "actualizado": "2026-12-20T01:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 49,
-   "ultima_ok": "2026-12-20T00:01+01:00"
+   "ultima_ok": "2026-12-20T01:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 2,
-   "ultima_ok": "2026-12-20T00:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-12-20T01:01+01:00"
   }
  },
  "sin_ubicar": 2,
@@ -863,31 +863,45 @@
    "nombre": "Calle de Policarpo Romea"
   },
   {
-   "id": "dgt-31129540",
+   "id": "dgt-31131042",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "N-330",
-   "via": "pk 503.846 · sentido decreciente · orientación sureste",
+   "titulo": "Z-40",
+   "via": "pk 22.9 · sentido creciente · orientación suroeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
-   "inicio": "2026-12-19",
+   "inicio": "2026-12-20",
    "fin": null,
-   "lat": 41.6865,
-   "lon": -0.87369,
+   "lat": 41.61077,
+   "lon": -0.87414,
    "precision": "exacta"
   },
   {
-   "id": "dgt-31129733",
+   "id": "dgt-31131060",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "AP-68",
+   "via": "pk 282.276 · sentido decreciente · orientación noroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-20",
+   "fin": null,
+   "lat": 41.73689,
+   "lon": -1.04417,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31131085",
    "fuente": "DGT",
    "tipo": "Otros",
    "titulo": "A-68",
-   "via": "pk 243.205 · sentido creciente · orientación noroeste",
+   "via": "pk 233.302 · sentido creciente · orientación noroeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
-   "inicio": "2026-12-19",
+   "inicio": "2026-12-20",
    "fin": null,
-   "lat": 41.672348,
-   "lon": -0.925977,
+   "lat": 41.626,
+   "lon": -0.84944,
    "precision": "exacta"
   }
  ]
