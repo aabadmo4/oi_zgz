@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-20T23:25+01:00",
+ "actualizado": "2026-12-21T00:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 49,
-   "ultima_ok": "2026-12-20T23:24+01:00"
+   "n": 55,
+   "ultima_ok": "2026-12-21T00:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 2,
-   "ultima_ok": "2026-12-20T23:24+01:00"
+   "ultima_ok": "2026-12-21T00:01+01:00"
   }
  },
  "sin_ubicar": 2,
@@ -200,6 +200,20 @@
    "nombre": "Calle Pedro Cerbuna"
   },
   {
+   "id": "zgz-32098",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "SANTA GEMA, 45",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
+   "inicio": "2026-12-22",
+   "fin": "2026-12-22",
+   "lat": 41.6319513,
+   "lon": -0.8792143,
+   "precision": "portal",
+   "nombre": "Calle de Santa Gema"
+  },
+  {
    "id": "zgz-32092",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
@@ -213,6 +227,20 @@
    "precision": "aprox",
    "barrio": "San Gregorio",
    "nombre": "Calle Regantes de los SGR"
+  },
+  {
+   "id": "zgz-32096",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "NAVAS DE TOLOSA, 4",
+   "via": "Entre C/ Pablo Sarasate y C/ Tenor Gayarre",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
+   "inicio": "2026-12-22",
+   "fin": "2026-12-22",
+   "lat": 41.6539935,
+   "lon": -0.9005744,
+   "precision": "portal",
+   "nombre": "Calle de las Navas de Tolosa"
   },
   {
    "id": "zgz-32083",
@@ -568,6 +596,20 @@
    "nombre": "Calle Filosofo Engels F."
   },
   {
+   "id": "zgz-32099",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "ESLAVA HILARION, 11",
+   "via": "Entre C/ Pablo Sarasate y C/ Tenor Gayarre",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
+   "inicio": "2026-12-22",
+   "fin": "2026-12-22",
+   "lat": 41.652464,
+   "lon": -0.899794,
+   "precision": "portal",
+   "nombre": "Calle de Hilarión Eslava"
+  },
+  {
    "id": "zgz-31722",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -681,6 +723,20 @@
    "nombre": "Calle de Oceanía"
   },
   {
+   "id": "zgz-32097",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "TERRAZAS DE CUELLAR, 0",
+   "via": "Entre el n.º 1 y C/ José Salarrullana de Dios",
+   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
+   "inicio": "2026-12-22",
+   "fin": "2026-12-22",
+   "lat": 41.6324427,
+   "lon": -0.8792393,
+   "precision": "calle",
+   "nombre": "Calle de las Terrazas de Cuéllar"
+  },
+  {
    "id": "zgz-32081",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -743,6 +799,35 @@
    "lon": -0.9080364,
    "precision": "portal",
    "nombre": "Calle de Lastanosa"
+  },
+  {
+   "id": "zgz-32094",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "ALMUD DEL SJN, 0",
+   "via": "",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 14 horas",
+   "inicio": "2026-12-22",
+   "fin": "2026-12-22",
+   "lat": 41.717801191436855,
+   "lon": -0.8394979955361181,
+   "precision": "aprox",
+   "barrio": "San Juan de Mozarrifar",
+   "nombre": "Calle Almud del San Juan"
+  },
+  {
+   "id": "zgz-32095",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "SARASATE PABLO, 9",
+   "via": "Entre C/ Navas de Tolosa y C/ Blanca de Navarra",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
+   "inicio": "2026-12-22",
+   "fin": "2026-12-22",
+   "lat": 41.653527,
+   "lon": -0.8996148,
+   "precision": "portal",
+   "nombre": "Calle de Pablo Sarasate"
   },
   {
    "id": "zgz-31621",
