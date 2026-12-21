@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-21T23:02+01:00",
+ "actualizado": "2026-12-22T00:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 59,
-   "ultima_ok": "2026-12-21T23:01+01:00"
+   "n": 50,
+   "ultima_ok": "2026-12-22T00:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-21T23:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-22T00:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -302,21 +302,6 @@
    "nombre": "Calle de Santa Gema"
   },
   {
-   "id": "zgz-32092",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "REGANTES DE LOS SGR, 6",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "lat": 41.69584981240179,
-   "lon": -0.8643921827899701,
-   "precision": "aprox",
-   "barrio": "San Gregorio",
-   "nombre": "Calle Regantes de los SGR"
-  },
-  {
    "id": "zgz-32096",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
@@ -373,35 +358,6 @@
    "nombre": "Calle Pedro de Alvarado"
   },
   {
-   "id": "zgz-32086",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "SARTRE JEAN PAUL, 10",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "lat": 41.6788425,
-   "lon": -0.8738506,
-   "precision": "calle",
-   "nombre": "Calle Jean Paul Sartre"
-  },
-  {
-   "id": "zgz-32091",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "JESUS Y MARIA SGR, 1",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "lat": 41.6938126,
-   "lon": -0.8667867,
-   "precision": "portal",
-   "barrio": "San Gregorio",
-   "nombre": "Calle de Jesús y María"
-  },
-  {
    "id": "zgz-30805",
    "fuente": "Ayuntamiento",
    "tipo": "Obras",
@@ -414,20 +370,6 @@
    "lon": -0.864414,
    "precision": "portal",
    "nombre": "Calle Doctor Iranzo"
-  },
-  {
-   "id": "zgz-32085",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ASIA CONTINENTE, 9",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "lat": 41.678574,
-   "lon": -0.873912,
-   "precision": "portal",
-   "nombre": "Calle de Asia"
   },
   {
    "id": "zgz-31425",
@@ -486,20 +428,6 @@
    "nombre": "Calle de Manuel Lasala"
   },
   {
-   "id": "zgz-32090",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "RICARDOS (GENERAL), 8",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "lat": 41.641273,
-   "lon": -0.870692,
-   "precision": "portal",
-   "nombre": "Calle General Ricardos"
-  },
-  {
    "id": "zgz-32060",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -526,20 +454,6 @@
    "lon": -0.861164,
    "precision": "portal",
    "nombre": "Calle de Felisa Galé"
-  },
-  {
-   "id": "zgz-32087",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ALLENDE SALVADOR AV., 11",
-   "via": "Desde C/ Continente de Oceanía hasta C/ Jean Paul Sartre",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "lat": 41.668354,
-   "lon": -0.876991,
-   "precision": "portal",
-   "nombre": "Avenida Salvador Allende"
   },
   {
    "id": "zgz-32067",
@@ -582,108 +496,6 @@
    "nombre": "Calle del Coso"
   },
   {
-   "id": "zgz-32089",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ENGELS F. (FILOSOFO), 0",
-   "via": "Desde C/ Islas Canarias hasta C/ Jean Paul Sartre",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "lat": 41.6788563,
-   "lon": -0.8753874,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.679046,
-      -0.871334
-     ],
-     [
-      41.679081,
-      -0.872694
-     ],
-     [
-      41.679086,
-      -0.873013
-     ],
-     [
-      41.679098,
-      -0.873962
-     ],
-     [
-      41.679034,
-      -0.874536
-     ],
-     [
-      41.679025,
-      -0.874614
-     ],
-     [
-      41.678995,
-      -0.874805
-     ],
-     [
-      41.678959,
-      -0.874971
-     ],
-     [
-      41.678882,
-      -0.875306
-     ],
-     [
-      41.678804,
-      -0.875553
-     ],
-     [
-      41.678686,
-      -0.875933
-     ],
-     [
-      41.678552,
-      -0.87618
-     ],
-     [
-      41.678523,
-      -0.876256
-     ],
-     [
-      41.678264,
-      -0.876744
-     ],
-     [
-      41.677787,
-      -0.877447
-     ],
-     [
-      41.677498,
-      -0.877795
-     ],
-     [
-      41.677183,
-      -0.878147
-     ],
-     [
-      41.677019,
-      -0.878309
-     ],
-     [
-      41.676837,
-      -0.878447
-     ],
-     [
-      41.676617,
-      -0.878529
-     ],
-     [
-      41.676503,
-      -0.878576
-     ]
-    ]
-   ],
-   "nombre": "Calle Filosofo Engels F."
-  },
-  {
    "id": "zgz-32099",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
@@ -724,21 +536,6 @@
    "lon": -0.8596966767022661,
    "precision": "aprox",
    "nombre": "Calle Alcalde Francisco Caballero"
-  },
-  {
-   "id": "zgz-32093",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "CRISTO REY SGR, 37",
-   "via": "Entre el n.º 1 y el n.º 17 inclusive",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "lat": 41.6923912,
-   "lon": -0.8651962,
-   "precision": "portal",
-   "barrio": "San Gregorio",
-   "nombre": "Calle de Cristo Rey"
   },
   {
    "id": "zgz-31536",
@@ -809,20 +606,6 @@
    "lon": -0.868073,
    "precision": "portal",
    "nombre": "Calle Doctor Blanco Cordero"
-  },
-  {
-   "id": "zgz-32088",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "OCEANIA CONTINENTE, 13",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 18 horas",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "lat": 41.678407,
-   "lon": -0.874784,
-   "precision": "portal",
-   "nombre": "Calle de Oceanía"
   },
   {
    "id": "zgz-32097",
@@ -1078,45 +861,31 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31178706",
+   "id": "dgt-31179255",
    "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "AP-68",
-   "via": "pk 286.432 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 324.8–325.1 · sentido creciente · orientación este",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
    "inicio": "2026-12-21",
    "fin": null,
-   "lat": 41.71971,
-   "lon": -1.000105,
+   "lat": 41.67753,
+   "lon": -0.84648615,
    "precision": "exacta"
   },
   {
-   "id": "dgt-31178758",
+   "id": "dgt-31179374",
    "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "AP-68",
-   "via": "pk 280.887 · sentido decreciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
+   "tipo": "Corte",
+   "titulo": "A-2",
+   "via": "pk 325.0 · sentido creciente · orientación este",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
    "inicio": "2026-12-21",
    "fin": null,
-   "lat": 41.744427,
-   "lon": -1.057501,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31178873",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 21.125 · sentido creciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-21",
-   "fin": null,
-   "lat": 41.62168,
-   "lon": -0.85940653,
+   "lat": 41.677723,
+   "lon": -0.8476534,
    "precision": "exacta"
   }
  ]
