@@ -5389,6 +5389,17 @@
    "titulo": "A-2",
    "via": "pk 308.374 · sentido creciente · orientación este",
    "visto": "2026-12-21"
+  },
+  "dgt-31160554": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31160554",
+   "inicio": "2026-12-21",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 309.922 · sentido creciente · orientación este",
+   "visto": "2026-12-21"
   }
  },
  "alvarado-pedro-de": {
@@ -5819,6 +5830,19 @@
    "visto": "2026-12-21"
   }
  },
+ "caballero-fco-alcalde": {
+  "zgz-32101": {
+   "detalle": "Continuando con la instalación de placas fotovoltaicas (Planta solar lote 3) entre la Calle Pedro Lázaro y la Avenida de la Jota",
+   "fin": "2027-01-15",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-32101",
+   "inicio": "2026-08-17",
+   "tipo": "Otros",
+   "titulo": "CABALLERO FCO(ALCALDE, 52",
+   "via": "",
+   "visto": "2026-12-21"
+  }
+ },
  "calle-agustin-de-quinto": {
   "zgz-29137": {
    "detalle": "Continuando con las obras del Río Huerva lote 1 y para trasladar las casetas de obra actualmente ubicadas en Bruno Solano.",
@@ -5976,17 +6000,30 @@
    "visto": "2026-11-24"
   }
  },
+ "calle-jose-atares": {
+  "zgz-29864": {
+   "detalle": "Para la instalación de placas fotovoltaicas (Planta solar lote 1) en el estacionamiento situado entre el CDM Siglo XXI y el IES Miguel Molinos",
+   "fin": "2027-01-15",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-29864",
+   "inicio": "2026-06-27",
+   "tipo": "Otros",
+   "titulo": "JOSÉ ATARÉS, 105",
+   "via": "",
+   "visto": "2026-12-21"
+  }
+ },
  "calle-marques-de-la-cadena": {
   "zgz-29691": {
    "detalle": "Para la instalación de placas fotovoltaicas (Planta solar lote 2) en el estacionamiento situado entre los números 66 y 68.",
-   "fin": "2026-12-05",
+   "fin": "2027-01-15",
    "fuente": "Ayuntamiento",
    "id": "zgz-29691",
    "inicio": "2026-06-15",
    "tipo": "Otros",
    "titulo": "CADENA(MARQUES DE LA), 7",
    "via": "",
-   "visto": "2026-12-05"
+   "visto": "2026-12-21"
   }
  },
  "calle-pedro-cerbuna": {
@@ -10051,6 +10088,28 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 29.162 · sentido creciente · orientación oeste",
+   "visto": "2026-12-21"
+  },
+  "dgt-31157308": {
+   "detalle": "Obras en la vía",
+   "fin": "2026-12-21",
+   "fuente": "DGT",
+   "id": "dgt-31157308",
+   "inicio": "2026-12-21",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 20.0–34.0 · sentido creciente · orientación oeste",
+   "visto": "2026-12-21"
+  },
+  "dgt-31157323": {
+   "detalle": "Obras en la vía",
+   "fin": "2026-12-21",
+   "fuente": "DGT",
+   "id": "dgt-31157323",
+   "inicio": "2026-12-21",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 20.0–34.0 · sentido decreciente · orientación suroeste",
    "visto": "2026-12-21"
   }
  }

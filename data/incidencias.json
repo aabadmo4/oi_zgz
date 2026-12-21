@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-21T10:01+01:00",
+ "actualizado": "2026-12-21T11:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 56,
-   "ultima_ok": "2026-12-21T10:01+01:00"
+   "n": 59,
+   "ultima_ok": "2026-12-21T11:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 1,
-   "ultima_ok": "2026-12-21T10:01+01:00"
+   "n": 7,
+   "ultima_ok": "2026-12-21T11:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -100,6 +100,94 @@
    "lon": -0.8970815,
    "precision": "portal",
    "nombre": "Avenida de Valencia"
+  },
+  {
+   "id": "zgz-29691",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "CADENA(MARQUES DE LA), 7",
+   "via": "",
+   "detalle": "Para la instalación de placas fotovoltaicas (Planta solar lote 2) en el estacionamiento situado entre los números 66 y 68.",
+   "inicio": "2026-06-15",
+   "fin": "2027-01-15",
+   "lat": 41.660856970744895,
+   "lon": -0.8603194362593231,
+   "precision": "aprox",
+   "nombre": "Calle Marqués de la Cadena"
+  },
+  {
+   "id": "zgz-29864",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "JOSÉ ATARÉS, 105",
+   "via": "",
+   "detalle": "Para la instalación de placas fotovoltaicas (Planta solar lote 1) en el estacionamiento situado entre el CDM Siglo XXI y el IES Miguel Molinos",
+   "inicio": "2026-06-27",
+   "fin": "2027-01-15",
+   "lat": 41.6737583,
+   "lon": -0.8978557,
+   "precision": "calle",
+   "trazado": [
+    [
+     [
+      41.672158,
+      -0.89698
+     ],
+     [
+      41.672227,
+      -0.897042
+     ],
+     [
+      41.672302,
+      -0.897105
+     ],
+     [
+      41.672434,
+      -0.897207
+     ],
+     [
+      41.672467,
+      -0.897232
+     ],
+     [
+      41.672872,
+      -0.897472
+     ],
+     [
+      41.672929,
+      -0.897502
+     ],
+     [
+      41.672958,
+      -0.897517
+     ],
+     [
+      41.673231,
+      -0.897661
+     ],
+     [
+      41.673625,
+      -0.897822
+     ],
+     [
+      41.673896,
+      -0.897891
+     ],
+     [
+      41.673978,
+      -0.897909
+     ],
+     [
+      41.675444,
+      -0.898264
+     ],
+     [
+      41.675547,
+      -0.898281
+     ]
+    ]
+   ],
+   "nombre": "Calle José Atarés"
   },
   {
    "id": "zgz-29394",
@@ -624,6 +712,20 @@
    "nombre": "Calle Alcalá"
   },
   {
+   "id": "zgz-32101",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "CABALLERO FCO(ALCALDE, 52",
+   "via": "",
+   "detalle": "Continuando con la instalación de placas fotovoltaicas (Planta solar lote 3) entre la Calle Pedro Lázaro y la Avenida de la Jota",
+   "inicio": "2026-08-17",
+   "fin": "2027-01-15",
+   "lat": 41.67283493889929,
+   "lon": -0.8596966767022661,
+   "precision": "aprox",
+   "nombre": "Calle Alcalde Francisco Caballero"
+  },
+  {
    "id": "zgz-32093",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
@@ -959,6 +1061,90 @@
    "fin": "2026-12-21",
    "lat": 41.74,
    "lon": -1.0795492,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31157308",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 20.0–34.0 · sentido creciente · orientación oeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-21",
+   "fin": "2026-12-21",
+   "lat": 41.642437,
+   "lon": -0.97030026,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31157323",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 20.0–34.0 · sentido decreciente · orientación suroeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-21",
+   "fin": "2026-12-21",
+   "lat": 41.62564,
+   "lon": -0.8469971,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31160379",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-23",
+   "via": "pk 271.305 · sentido creciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-21",
+   "fin": null,
+   "lat": 41.56929,
+   "lon": -0.96343,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31160447",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-23",
+   "via": "pk 272.233 · sentido creciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-21",
+   "fin": null,
+   "lat": 41.57725,
+   "lon": -0.95999,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31160554",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 309.922 · sentido creciente · orientación este",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-21",
+   "fin": null,
+   "lat": 41.62754,
+   "lon": -0.99963,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31160847",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 505.914 · sentido decreciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-21",
+   "fin": null,
+   "lat": 41.70301,
+   "lon": -0.86664,
    "precision": "exacta"
   }
  ]
