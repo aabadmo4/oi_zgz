@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T08:01+01:00",
+ "actualizado": "2026-12-21T09:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 55,
-   "ultima_ok": "2026-12-21T08:01+01:00"
+   "ultima_ok": "2026-12-21T09:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 5,
-   "ultima_ok": "2026-12-21T08:01+01:00"
+   "ultima_ok": "2026-12-21T09:01+01:00"
   }
  },
  "sin_ubicar": 2,
@@ -948,31 +948,17 @@
    "nombre": "Calle de Policarpo Romea"
   },
   {
-   "id": "dgt-31153560",
+   "id": "dgt-31093649",
    "fuente": "DGT",
-   "tipo": "Retención",
-   "titulo": "Z-40",
-   "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
-   "detalle": "Tráfico lento",
-   "causa": "Tráfico lento",
+   "tipo": "Obras",
+   "titulo": "A-68",
+   "via": "pk 258.5–259.5 · sentido decreciente · orientación sureste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
    "inicio": "2026-12-21",
-   "fin": null,
-   "lat": 41.624924,
-   "lon": -0.8490524,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31154361",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 318.009 · sentido decreciente · orientación sur",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-21",
-   "fin": null,
-   "lat": 41.675056,
-   "lon": -0.928985,
+   "fin": "2026-12-21",
+   "lat": 41.74,
+   "lon": -1.0795492,
    "precision": "exacta"
   },
   {
@@ -990,31 +976,45 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31154661",
-   "fuente": "DGT",
-   "tipo": "Retención",
-   "titulo": "Z-40",
-   "via": "pk 14.75–15.2 · sentido decreciente · orientación noreste",
-   "detalle": "Tráfico lento",
-   "causa": "Tráfico lento",
-   "inicio": "2026-12-21",
-   "fin": null,
-   "lat": 41.665405,
-   "lon": -0.83814114,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31154665",
+   "id": "dgt-31156795",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "N-330",
-   "via": "pk 505.46 · sentido creciente · orientación norte",
+   "titulo": "Z-40",
+   "via": "pk 19.483 · sentido decreciente · orientación noreste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-21",
    "fin": null,
-   "lat": 41.69895,
-   "lon": -0.86784,
+   "lat": 41.62866,
+   "lon": -0.84279,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31156806",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 308.374 · sentido creciente · orientación este",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-21",
+   "fin": null,
+   "lat": 41.623264,
+   "lon": -1.016577,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31156892",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 29.162 · sentido creciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-21",
+   "fin": null,
+   "lat": 41.6188,
+   "lon": -0.943291,
    "precision": "exacta"
   }
  ]
