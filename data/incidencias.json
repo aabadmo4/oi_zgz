@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T22:01+01:00",
+ "actualizado": "2026-12-22T22:59+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 53,
-   "ultima_ok": "2026-12-22T22:01+01:00"
+   "ultima_ok": "2026-12-22T22:58+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 8,
-   "ultima_ok": "2026-12-22T22:01+01:00"
+   "n": 7,
+   "ultima_ok": "2026-12-22T22:58+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -957,20 +957,6 @@
    "fin": null,
    "lat": 41.679913,
    "lon": -0.89564735,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31221593",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "N-330",
-   "via": "pk 507.322 · sentido creciente · orientación noreste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-22",
-   "fin": null,
-   "lat": 41.7141,
-   "lon": -0.859108,
    "precision": "exacta"
   }
  ]
