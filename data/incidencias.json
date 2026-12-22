@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-22T10:02+01:00",
+ "actualizado": "2026-12-22T11:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 50,
-   "ultima_ok": "2026-12-22T10:01+01:00"
+   "n": 51,
+   "ultima_ok": "2026-12-22T11:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 3,
-   "ultima_ok": "2026-12-22T10:01+01:00"
+   "n": 2,
+   "ultima_ok": "2026-12-22T11:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -608,6 +608,21 @@
    "nombre": "Calle Doctor Blanco Cordero"
   },
   {
+   "id": "zgz-31144",
+   "fuente": "Ayuntamiento",
+   "tipo": "Corte",
+   "titulo": "ENMEDIO PÑF, 2",
+   "via": "",
+   "detalle": "HASTA EL 13-01-2027. Para renovar el colector de saneamiento entre la Plaza de España y la Calle del Paso",
+   "inicio": "2026-10-05",
+   "fin": "2027-01-13",
+   "lat": 41.7615458,
+   "lon": -0.7982642,
+   "precision": "portal",
+   "barrio": "Peñaflor",
+   "nombre": "Calle de Enmedio"
+  },
+  {
    "id": "zgz-32097",
    "fuente": "Ayuntamiento",
    "tipo": "Suministro",
@@ -833,45 +848,31 @@
    "nombre": "Calle de Policarpo Romea"
   },
   {
-   "id": "dgt-31183487",
+   "id": "dgt-31186943",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-68",
+   "via": "pk 255.204 · sentido decreciente · orientación sureste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-22",
+   "fin": null,
+   "lat": 41.72655,
+   "lon": -1.04388,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31187167",
    "fuente": "DGT",
    "tipo": "Otros",
    "titulo": "N-330",
-   "via": "pk 503.011 · sentido creciente · orientación noreste",
+   "via": "pk 490.746 · sentido decreciente · orientación suroeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-22",
    "fin": null,
-   "lat": 41.682037,
-   "lon": -0.875981,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31184123",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 19.634 · sentido decreciente · orientación noreste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-22",
-   "fin": null,
-   "lat": 41.6275,
-   "lon": -0.843629,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31185349",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 319.933 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-22",
-   "fin": null,
-   "lat": 41.68134,
-   "lon": -0.90843,
+   "lat": 41.61346,
+   "lon": -0.92289,
    "precision": "exacta"
   }
  ]
