@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-22T23:01+01:00",
+ "actualizado": "2026-12-23T00:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 53,
-   "ultima_ok": "2026-12-22T23:01+01:00"
+   "n": 42,
+   "ultima_ok": "2026-12-23T00:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 7,
-   "ultima_ok": "2026-12-22T23:01+01:00"
+   "ultima_ok": "2026-12-23T00:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -246,20 +246,6 @@
    "nombre": "Calle Empresarium Pg.ind."
   },
   {
-   "id": "zgz-32084",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "ECHEGARAY Y CABALLERO, 4",
-   "via": "",
-   "detalle": "Para la reparación del firme en la intersección con la calle Monreal, salida sentido de circulación a Z-30",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-22",
-   "lat": 41.6587584,
-   "lon": -0.8910568,
-   "precision": "portal",
-   "nombre": "Paseo de Echegaray y Caballero"
-  },
-  {
    "id": "zgz-31988",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -300,34 +286,6 @@
    "lon": -0.9060161,
    "precision": "portal",
    "nombre": "Calle Don José Echegaray"
-  },
-  {
-   "id": "zgz-32098",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "SANTA GEMA, 45",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
-   "inicio": "2026-12-22",
-   "fin": "2026-12-22",
-   "lat": 41.6319513,
-   "lon": -0.8792143,
-   "precision": "portal",
-   "nombre": "Calle de Santa Gema"
-  },
-  {
-   "id": "zgz-32096",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "NAVAS DE TOLOSA, 4",
-   "via": "Entre C/ Pablo Sarasate y C/ Tenor Gayarre",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
-   "inicio": "2026-12-22",
-   "fin": "2026-12-22",
-   "lat": 41.6539935,
-   "lon": -0.9005744,
-   "precision": "portal",
-   "nombre": "Calle de las Navas de Tolosa"
   },
   {
    "id": "zgz-32083",
@@ -470,32 +428,6 @@
    "nombre": "Calle de Felisa Galé"
   },
   {
-   "id": "zgz-32067",
-   "fuente": "Ayuntamiento",
-   "tipo": "Corte",
-   "titulo": "TORRES QUEVEDO L., 8",
-   "via": "",
-   "detalle": "HASTA EL 22-12-2026. Continuando con la reparación de colector que comenzó ayer 16 de diciembre con caracter de urgencia y para realizar un nuevo pozo, hasta el 22 de diciembre,",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-22",
-   "lat": 41.65536,
-   "lon": -0.9069804,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.655379,
-      -0.906976
-     ],
-     [
-      41.655341,
-      -0.906985
-     ]
-    ]
-   ],
-   "nombre": "Calle Leonardo Torres Quevedo"
-  },
-  {
    "id": "zgz-31975",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -508,20 +440,6 @@
    "lon": -0.8772879,
    "precision": "calle",
    "nombre": "Calle del Coso"
-  },
-  {
-   "id": "zgz-32099",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ESLAVA HILARION, 11",
-   "via": "Entre C/ Pablo Sarasate y C/ Tenor Gayarre",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
-   "inicio": "2026-12-22",
-   "fin": "2026-12-22",
-   "lat": 41.652464,
-   "lon": -0.899794,
-   "precision": "portal",
-   "nombre": "Calle de Hilarión Eslava"
   },
   {
    "id": "zgz-31722",
@@ -580,20 +498,6 @@
    "nombre": "Calle de Juan Pablo Bonet"
   },
   {
-   "id": "zgz-31781",
-   "fuente": "Ayuntamiento",
-   "tipo": "Corte",
-   "titulo": "ORUS JOAQUIN, 10",
-   "via": "",
-   "detalle": "Hasta el 22-12-2026. Continuando con las obras del Proyecto de Urbanización G-19-1 (entorno antigua Estación del Portillo) y para realizar conexiones de servicios",
-   "inicio": "2026-11-27",
-   "fin": "2026-12-22",
-   "lat": 41.65062,
-   "lon": -0.8956927,
-   "precision": "portal",
-   "nombre": "Calle de Joaquín Orús"
-  },
-  {
    "id": "zgz-31825",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -635,20 +539,6 @@
    "precision": "portal",
    "barrio": "Peñaflor",
    "nombre": "Calle de Enmedio"
-  },
-  {
-   "id": "zgz-32097",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "TERRAZAS DE CUELLAR, 0",
-   "via": "Entre el n.º 1 y C/ José Salarrullana de Dios",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
-   "inicio": "2026-12-22",
-   "fin": "2026-12-22",
-   "lat": 41.6324427,
-   "lon": -0.8792393,
-   "precision": "calle",
-   "nombre": "Calle de las Terrazas de Cuéllar"
   },
   {
    "id": "zgz-32081",
@@ -699,49 +589,6 @@
     ]
    ],
    "nombre": "Calle Rodrigo Rebolledo"
-  },
-  {
-   "id": "zgz-31747",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "LASTANOSA, 8",
-   "via": "",
-   "detalle": "Para efectuar la reposición de pavimentos sobre dos reparaciones de tubería de abastecimiento efectuadas por las brigadas municipales",
-   "inicio": "2026-11-23",
-   "fin": "2026-12-22",
-   "lat": 41.6531941,
-   "lon": -0.9080364,
-   "precision": "portal",
-   "nombre": "Calle de Lastanosa"
-  },
-  {
-   "id": "zgz-32094",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "ALMUD DEL SJN, 0",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 14 horas",
-   "inicio": "2026-12-22",
-   "fin": "2026-12-22",
-   "lat": 41.717801191436855,
-   "lon": -0.8394979955361181,
-   "precision": "aprox",
-   "barrio": "San Juan de Mozarrifar",
-   "nombre": "Calle Almud del San Juan"
-  },
-  {
-   "id": "zgz-32095",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "SARASATE PABLO, 9",
-   "via": "Entre C/ Navas de Tolosa y C/ Blanca de Navarra",
-   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
-   "inicio": "2026-12-22",
-   "fin": "2026-12-22",
-   "lat": 41.653527,
-   "lon": -0.8996148,
-   "precision": "portal",
-   "nombre": "Calle de Pablo Sarasate"
   },
   {
    "id": "zgz-31621",
@@ -820,20 +667,6 @@
    "nombre": "Calle de Balbino Orensanz"
   },
   {
-   "id": "zgz-31706",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "VICENTE ANDRES(MOSEN), 1",
-   "via": "",
-   "detalle": "Para ampliar aceras e instalar pasos inteligentes en el cruce con Calle Ciudadela",
-   "inicio": "2026-11-19",
-   "fin": "2026-12-22",
-   "lat": 41.6509713,
-   "lon": -0.9145177,
-   "precision": "portal",
-   "nombre": "Calle de Mosén Andrés Vicente"
-  },
-  {
    "id": "zgz-31093",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -876,34 +709,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31220769",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-D",
-   "via": "pk 321.282 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-22",
-   "fin": null,
-   "lat": 41.680096,
-   "lon": -0.892484,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31220861",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-D",
-   "via": "pk 321.378 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-22",
-   "fin": null,
-   "lat": 41.68006,
-   "lon": -0.891413,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-31220882",
    "fuente": "DGT",
    "tipo": "Accidente",
@@ -932,20 +737,6 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31221191",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "CHE-0101",
-   "via": "pk 0.14 · sentido creciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-22",
-   "fin": null,
-   "lat": 41.6352,
-   "lon": -0.92392,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-31221442",
    "fuente": "DGT",
    "tipo": "Accidente",
@@ -957,6 +748,48 @@
    "fin": null,
    "lat": 41.679913,
    "lon": -0.89564735,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31222302",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "VS-A-2-C",
+   "via": "pk 315.251 · sentido creciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-22",
+   "fin": null,
+   "lat": 41.658268,
+   "lon": -0.951441,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31222662",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-23",
+   "via": "pk 294.322 · sentido decreciente · orientación sur",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-22",
+   "fin": null,
+   "lat": 41.70181,
+   "lon": -0.83904,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31223081",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "VS-A-2-D",
+   "via": "pk 322.33 · sentido creciente · orientación este",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-22",
+   "fin": null,
+   "lat": 41.68011,
+   "lon": -0.8808,
    "precision": "exacta"
   }
  ]
