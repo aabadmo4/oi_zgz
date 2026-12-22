@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T12:02+01:00",
+ "actualizado": "2026-12-22T13:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 53,
-   "ultima_ok": "2026-12-22T12:01+01:00"
+   "ultima_ok": "2026-12-22T13:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 1,
-   "ultima_ok": "2026-12-22T12:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-22T13:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -862,17 +862,59 @@
    "nombre": "Calle de Policarpo Romea"
   },
   {
-   "id": "dgt-31188281",
+   "id": "dgt-31192940",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 319.593 · sentido creciente · orientación este",
+   "titulo": "A-68",
+   "via": "pk 250.326 · sentido creciente · orientación oeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-22",
    "fin": null,
-   "lat": 41.681606,
-   "lon": -0.912321,
+   "lat": 41.696888,
+   "lon": -1.00095,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31193387",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-23",
+   "via": "pk 296.523 · sentido decreciente · orientación sureste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-22",
+   "fin": null,
+   "lat": 41.71885,
+   "lon": -0.84977,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31193638",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 313.177 · sentido decreciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-22",
+   "fin": null,
+   "lat": 41.64365,
+   "lon": -0.96952,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31193776",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "VS-A-2-C",
+   "via": "pk 315.626 · sentido creciente · orientación este",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-22",
+   "fin": null,
+   "lat": 41.6601,
+   "lon": -0.9477,
    "precision": "exacta"
   }
  ]
