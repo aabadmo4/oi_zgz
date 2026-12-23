@@ -10142,6 +10142,17 @@
    "titulo": "Z-40",
    "via": "pk 30.442 · sentido creciente · orientación oeste",
    "visto": "2026-12-23"
+  },
+  "dgt-31232016": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31232016",
+   "inicio": "2026-12-23",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 28.013 · sentido creciente · orientación oeste",
+   "visto": "2026-12-23"
   }
  }
 }
