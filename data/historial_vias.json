@@ -5767,6 +5767,28 @@
    "titulo": "AP-68",
    "via": "pk 285.0 · sentido decreciente · orientación oeste",
    "visto": "2026-12-23"
+  },
+  "dgt-31258650": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31258650",
+   "inicio": "2026-12-23",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 286.035 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-23"
+  },
+  "dgt-31263364": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31263364",
+   "inicio": "2026-12-23",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 280.981 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-23"
   }
  },
  "avenida-de-valencia": {
@@ -10295,6 +10317,50 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 19.515 · sentido decreciente · orientación noreste",
+   "visto": "2026-12-23"
+  },
+  "dgt-31249613": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31249613",
+   "inicio": "2026-12-23",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 23.0–24.0 · sentido decreciente · orientación este",
+   "visto": "2026-12-23"
+  },
+  "dgt-31262342": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31262342",
+   "inicio": "2026-12-23",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 29.49–29.497 · sentido creciente · orientación oeste",
+   "visto": "2026-12-23"
+  },
+  "dgt-31263307": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31263307",
+   "inicio": "2026-12-23",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 19.267 · sentido creciente · orientación suroeste",
+   "visto": "2026-12-23"
+  },
+  "dgt-31263388": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31263388",
+   "inicio": "2026-12-23",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 19.316 · sentido decreciente · orientación noreste",
    "visto": "2026-12-23"
   }
  }
