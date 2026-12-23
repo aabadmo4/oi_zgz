@@ -5679,6 +5679,17 @@
    "titulo": "AP-68",
    "via": "pk 284.341 · sentido decreciente · orientación noroeste",
    "visto": "2026-12-22"
+  },
+  "dgt-31227784": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31227784",
+   "inicio": "2026-12-23",
+   "tipo": "Obras",
+   "titulo": "AP-68",
+   "via": "pk 285.0 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-23"
   }
  },
  "avenida-de-valencia": {
