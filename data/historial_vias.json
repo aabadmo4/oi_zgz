@@ -5323,6 +5323,17 @@
    "titulo": "VS-A-2-D",
    "via": "pk 322.33 · sentido creciente · orientación este",
    "visto": "2026-12-23"
+  },
+  "dgt-31223785": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31223785",
+   "inicio": "2026-12-23",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 313.563 · sentido creciente · orientación noreste",
+   "visto": "2026-12-23"
   }
  },
  "alvarado-pedro-de": {
