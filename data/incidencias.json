@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-23T09:02+01:00",
+ "actualizado": "2026-12-23T10:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 42,
-   "ultima_ok": "2026-12-23T09:01+01:00"
+   "n": 43,
+   "ultima_ok": "2026-12-23T10:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 2,
-   "ultima_ok": "2026-12-23T09:01+01:00"
+   "n": 9,
+   "ultima_ok": "2026-12-23T10:01+01:00"
   }
  },
  "sin_ubicar": 4,
@@ -316,6 +316,20 @@
    "nombre": "Calle de Antonio Vivaldi"
   },
   {
+   "id": "zgz-32121",
+   "fuente": "Ayuntamiento",
+   "tipo": "Otros",
+   "titulo": "HEROISMO, 1",
+   "via": "",
+   "detalle": "Continuando con la canalización eléctrica",
+   "inicio": "2026-11-20",
+   "fin": "2027-01-05",
+   "lat": 41.651362,
+   "lon": -0.873678,
+   "precision": "portal",
+   "nombre": "Calle del Heroísmo"
+  },
+  {
    "id": "zgz-31591",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -407,7 +421,7 @@
    "via": "",
    "detalle": "Para reparar una avería de riego a la altura de la Calle Maurice Ravel",
    "inicio": "2026-12-17",
-   "fin": "2026-12-24",
+   "fin": "2027-01-08",
    "lat": 41.6386408,
    "lon": -0.9453343,
    "precision": "portal",
@@ -709,17 +723,115 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31228482",
+   "id": "dgt-31228755",
+   "fuente": "DGT",
+   "tipo": "Obras",
+   "titulo": "A-68",
+   "via": "pk 246.47–246.9 · sentido creciente · orientación noroeste",
+   "detalle": "Obras en la vía",
+   "causa": "Obras en la vía",
+   "inicio": "2026-12-23",
+   "fin": null,
+   "lat": 41.691277,
+   "lon": -0.9654385,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31230260",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 246.025 · sentido creciente · orientación noroeste",
+   "titulo": "Z-40",
+   "via": "pk 28.009 · sentido decreciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-23",
    "fin": null,
-   "lat": 41.68634,
-   "lon": -0.95432,
+   "lat": 41.61317,
+   "lon": -0.931348,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31230506",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-232",
+   "via": "pk 251.237 · sentido decreciente · orientación este",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-23",
+   "fin": null,
+   "lat": 41.70475,
+   "lon": -1.00677,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31231356",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-23",
+   "via": "pk 272.479 · sentido creciente · orientación noreste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-23",
+   "fin": null,
+   "lat": 41.57916,
+   "lon": -0.958532,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31231380",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 27.151 · sentido creciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-23",
+   "fin": null,
+   "lat": 41.61064,
+   "lon": -0.92171,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31231459",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-2a",
+   "via": "pk 326.341 · sentido creciente · orientación sureste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-23",
+   "fin": null,
+   "lat": 41.669468,
+   "lon": -0.83950335,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31231583",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 27.054 · sentido creciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-23",
+   "fin": null,
+   "lat": 41.61032,
+   "lon": -0.92068,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31231633",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 30.442 · sentido creciente · orientación oeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-23",
+   "fin": null,
+   "lat": 41.61893,
+   "lon": -0.95854,
    "precision": "exacta"
   }
  ]
