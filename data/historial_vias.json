@@ -5334,6 +5334,17 @@
    "titulo": "A-2",
    "via": "pk 319.2–319.3 · sentido creciente · orientación este",
    "visto": "2026-12-24"
+  },
+  "dgt-31302572": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31302572",
+   "inicio": "2026-12-24",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 329.368 · sentido creciente · orientación este",
+   "visto": "2026-12-24"
   }
  },
  "alvarado-pedro-de": {
@@ -5712,6 +5723,28 @@
    "titulo": "AP-68",
    "via": "pk 283.597 · sentido creciente · orientación este",
    "visto": "2026-12-23"
+  },
+  "dgt-31302580": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31302580",
+   "inicio": "2026-12-24",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 288.871 · sentido creciente · orientación sureste",
+   "visto": "2026-12-24"
+  },
+  "dgt-31302594": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31302594",
+   "inicio": "2026-12-24",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 289.838 · sentido creciente · orientación sureste",
+   "visto": "2026-12-24"
   }
  },
  "avenida-de-valencia": {
