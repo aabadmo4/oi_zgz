@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T18:01+01:00",
+ "actualizado": "2026-12-25T18:47+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 36,
-   "ultima_ok": "2026-12-25T18:01+01:00"
+   "ultima_ok": "2026-12-25T18:47+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 1,
-   "ultima_ok": "2026-12-25T18:01+01:00"
+   "n": 4,
+   "ultima_ok": "2026-12-25T18:47+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -577,17 +577,59 @@
    "nombre": "Avenida de Valencia"
   },
   {
-   "id": "dgt-31318950",
+   "id": "dgt-31319031",
    "fuente": "DGT",
    "tipo": "Otros",
    "titulo": "A-2",
-   "via": "pk 312.808 · sentido decreciente · orientación suroeste",
+   "via": "pk 312.8–312.89 · sentido decreciente · orientación suroeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-25",
    "fin": null,
-   "lat": 41.640827,
-   "lon": -0.971959,
+   "lat": 41.64025,
+   "lon": -0.9713988,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31319612",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 312.8–312.89 · sentido decreciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-25",
+   "fin": null,
+   "lat": 41.64025,
+   "lon": -0.9713988,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31319694",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "ZP-2101",
+   "via": "pk 6.819 · sentido decreciente · orientación noroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-25",
+   "fin": null,
+   "lat": 41.62042,
+   "lon": -0.78543,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31320034",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "CHE-0101",
+   "via": "pk 0.094 · sentido creciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-25",
+   "fin": null,
+   "lat": 41.63578,
+   "lon": -0.92361,
    "precision": "exacta"
   }
  ]
