@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T21:01+01:00",
+ "actualizado": "2026-12-25T22:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 36,
-   "ultima_ok": "2026-12-25T21:01+01:00"
+   "ultima_ok": "2026-12-25T22:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 5,
-   "ultima_ok": "2026-12-25T21:01+01:00"
+   "n": 0,
+   "ultima_ok": "2026-12-25T22:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -575,76 +575,6 @@
    "lon": -0.8946807,
    "precision": "portal",
    "nombre": "Avenida de Valencia"
-  },
-  {
-   "id": "dgt-31320333",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-D",
-   "via": "pk 321.8–321.82 · sentido decreciente",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-25",
-   "fin": null,
-   "lat": 41.68008,
-   "lon": -0.88670915,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31321576",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 330.94–331.0 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-25",
-   "fin": null,
-   "lat": 41.65806,
-   "lon": -0.78101134,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31322143",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 329.95–330.0 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-25",
-   "fin": null,
-   "lat": 41.661945,
-   "lon": -0.79196954,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31322824",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 27.727 · sentido creciente · orientación oeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-25",
-   "fin": null,
-   "lat": 41.612984,
-   "lon": -0.927695,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31322790",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 243.4–243.451 · sentido creciente · orientación noroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-25",
-   "fin": null,
-   "lat": 41.674564,
-   "lon": -0.927382,
-   "precision": "exacta"
   }
  ]
 }
