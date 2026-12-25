@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T01:01+01:00",
+ "actualizado": "2026-12-25T02:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 36,
-   "ultima_ok": "2026-12-25T01:01+01:00"
+   "ultima_ok": "2026-12-25T02:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 0,
-   "ultima_ok": "2026-12-25T01:01+01:00"
+   "n": 1,
+   "ultima_ok": "2026-12-25T02:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -575,6 +575,20 @@
    "lon": -0.8946807,
    "precision": "portal",
    "nombre": "Avenida de Valencia"
+  },
+  {
+   "id": "dgt-31307951",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 504.004 · sentido decreciente · orientación sur",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-25",
+   "fin": null,
+   "lat": 41.68708,
+   "lon": -0.87288,
+   "precision": "exacta"
   }
  ]
 }
