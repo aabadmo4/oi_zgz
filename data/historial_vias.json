@@ -9768,6 +9768,17 @@
    "titulo": "Z-40",
    "via": "pk 20.069 · sentido creciente · orientación suroeste",
    "visto": "2026-12-26"
+  },
+  "dgt-31330217": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31330217",
+   "inicio": "2026-12-26",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 23.0–24.0 · sentido decreciente · orientación este",
+   "visto": "2026-12-26"
   }
  }
 }
