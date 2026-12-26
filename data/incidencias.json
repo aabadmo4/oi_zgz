@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T20:01+01:00",
+ "actualizado": "2026-12-26T21:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 36,
-   "ultima_ok": "2026-12-26T20:01+01:00"
+   "ultima_ok": "2026-12-26T21:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 6,
-   "ultima_ok": "2026-12-26T20:01+01:00"
+   "n": 3,
+   "ultima_ok": "2026-12-26T21:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -591,73 +591,31 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31347674",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-C",
-   "via": "pk 325.837 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-26",
-   "fin": null,
-   "lat": 41.67596,
-   "lon": -0.83757,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31347818",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "VS-A-2-C",
-   "via": "pk 325.837 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-26",
-   "fin": null,
-   "lat": 41.67597,
-   "lon": -0.83756,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31348219",
+   "id": "dgt-31349649",
    "fuente": "DGT",
    "tipo": "Otros",
    "titulo": "A-2",
-   "via": "pk 328.556 · sentido decreciente · orientación oeste",
+   "via": "pk 324.553 · sentido decreciente · orientación oeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-26",
    "fin": null,
-   "lat": 41.66616,
-   "lon": -0.80833,
+   "lat": 41.67894,
+   "lon": -0.85291,
    "precision": "exacta"
   },
   {
-   "id": "dgt-31348247",
+   "id": "dgt-31349693",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-23",
-   "via": "pk 295.923 · sentido creciente · orientación norte",
+   "titulo": "VS-A-2-D",
+   "via": "pk 321.174 · sentido creciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-26",
    "fin": null,
-   "lat": 41.7135,
-   "lon": -0.8495,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31348283",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 320.118 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-26",
-   "fin": null,
-   "lat": 41.68105,
-   "lon": -0.90626,
+   "lat": 41.68008,
+   "lon": -0.89368,
    "precision": "exacta"
   }
  ]
