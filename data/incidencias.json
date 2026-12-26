@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-26T23:01+01:00",
+ "actualizado": "2026-12-27T00:02+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 36,
-   "ultima_ok": "2026-12-26T23:01+01:00"
+   "n": 38,
+   "ultima_ok": "2026-12-27T00:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 2,
-   "ultima_ok": "2026-12-26T23:01+01:00"
+   "ultima_ok": "2026-12-27T00:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -258,6 +258,84 @@
    "lon": -0.8760315,
    "precision": "portal",
    "nombre": "Paseo de la Ribera"
+  },
+  {
+   "id": "zgz-32133",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "CANTIN Y GAMBOA FCO, 16",
+   "via": "Entre C/ La Torre y C/ Manuela Sancho",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 10 horas",
+   "inicio": "2026-12-28",
+   "fin": "2026-12-28",
+   "lat": 41.6506378,
+   "lon": -0.8721422,
+   "precision": "calle",
+   "trazado": [
+    [
+     [
+      41.651525,
+      -0.873721
+     ],
+     [
+      41.65151,
+      -0.873664
+     ],
+     [
+      41.651484,
+      -0.873605
+     ],
+     [
+      41.651444,
+      -0.873537
+     ],
+     [
+      41.651007,
+      -0.872773
+     ],
+     [
+      41.650988,
+      -0.87274
+     ],
+     [
+      41.650973,
+      -0.872712
+     ],
+     [
+      41.650843,
+      -0.87251
+     ],
+     [
+      41.650193,
+      -0.871345
+     ],
+     [
+      41.650156,
+      -0.871279
+     ],
+     [
+      41.650124,
+      -0.871222
+     ],
+     [
+      41.64995,
+      -0.870909
+     ],
+     [
+      41.6498,
+      -0.870635
+     ],
+     [
+      41.649785,
+      -0.870608
+     ],
+     [
+      41.649756,
+      -0.870557
+     ]
+    ]
+   ],
+   "nombre": "Calle Francisco Cantín y Gamboa"
   },
   {
    "id": "zgz-32129",
@@ -563,6 +641,21 @@
    "nombre": "Calle de Balbino Orensanz"
   },
   {
+   "id": "zgz-32132",
+   "fuente": "Ayuntamiento",
+   "tipo": "Suministro",
+   "titulo": "TRIGONIERO IBON MRL, 10",
+   "via": "Entre C/ Lagos de Llosas y Pº Lagos del Alba",
+   "detalle": "Cortes de Agua. Desde las 8 hasta las 12 horas",
+   "inicio": "2026-12-28",
+   "fin": "2026-12-28",
+   "lat": 41.6610252,
+   "lon": -0.9313129,
+   "precision": "portal",
+   "barrio": "Miralbueno",
+   "nombre": "Calle Ibón de Trigoniero"
+  },
+  {
    "id": "zgz-31093",
    "fuente": "Ayuntamiento",
    "tipo": "Corte",
@@ -577,31 +670,31 @@
    "nombre": "Avenida de Valencia"
   },
   {
-   "id": "dgt-31351058",
+   "id": "dgt-31352514",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "VS-A-2-D",
-   "via": "pk 321.296 · sentido creciente · orientación este",
+   "titulo": "A-23",
+   "via": "pk 293.489 · sentido decreciente · orientación sureste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-26",
    "fin": null,
-   "lat": 41.68009,
-   "lon": -0.89233,
+   "lat": 41.69464,
+   "lon": -0.83651,
    "precision": "exacta"
   },
   {
-   "id": "dgt-31351152",
+   "id": "dgt-31352524",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 255.153 · sentido creciente · orientación noroeste",
+   "titulo": "N-232",
+   "via": "pk 243.32 · sentido creciente · orientación oeste",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-26",
    "fin": null,
-   "lat": 41.72637,
-   "lon": -1.043173,
+   "lat": 41.66336,
+   "lon": -0.93028,
    "precision": "exacta"
   }
  ]
