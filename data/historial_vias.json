@@ -5301,6 +5301,50 @@
    "titulo": "A-2",
    "via": "pk 310.829 · sentido creciente · orientación este",
    "visto": "2026-12-28"
+  },
+  "dgt-31427581": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31427581",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 306.186 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-28"
+  },
+  "dgt-31428687": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31428687",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 312.273 · sentido creciente · orientación este",
+   "visto": "2026-12-28"
+  },
+  "dgt-31429227": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31429227",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 310.094 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-28"
+  },
+  "dgt-31429422": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31429422",
+   "inicio": "2026-12-28",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 324.5–325.8 · sentido creciente · orientación sureste",
+   "visto": "2026-12-28"
   }
  },
  "alvarado-pedro-de": {
@@ -5766,6 +5810,28 @@
    "tipo": "Otros",
    "titulo": "AP-68",
    "via": "pk 286.779 · sentido creciente · orientación este",
+   "visto": "2026-12-28"
+  },
+  "dgt-31429081": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31429081",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 285.609 · sentido creciente · orientación este",
+   "visto": "2026-12-28"
+  },
+  "dgt-31429094": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31429094",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 286.562 · sentido creciente · orientación este",
    "visto": "2026-12-28"
   }
  },
