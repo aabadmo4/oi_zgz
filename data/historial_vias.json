@@ -4949,6 +4949,61 @@
    "titulo": "A-2",
    "via": "pk 320.019 · sentido decreciente · orientación oeste",
    "visto": "2026-12-28"
+  },
+  "dgt-31390730": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31390730",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 314.261 · sentido decreciente · orientación suroeste",
+   "visto": "2026-12-28"
+  },
+  "dgt-31390885": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31390885",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 311.383 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-28"
+  },
+  "dgt-31391128": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31391128",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 313.823 · sentido creciente · orientación noreste",
+   "visto": "2026-12-28"
+  },
+  "dgt-31391340": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31391340",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 318.37 · sentido decreciente · orientación suroeste",
+   "visto": "2026-12-28"
+  },
+  "dgt-31391448": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31391448",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 302.534 · sentido decreciente · orientación sur",
+   "visto": "2026-12-28"
   }
  },
  "alvarado-pedro-de": {
@@ -5371,6 +5426,39 @@
    "titulo": "AP-68",
    "via": "pk 286.89 · sentido creciente · orientación este",
    "visto": "2026-12-27"
+  },
+  "dgt-31390250": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31390250",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 278.835 · sentido creciente · orientación este",
+   "visto": "2026-12-28"
+  },
+  "dgt-31390503": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31390503",
+   "inicio": "2026-12-28",
+   "tipo": "Obras",
+   "titulo": "AP-68",
+   "via": "pk 283.741 · sentido creciente · orientación sureste",
+   "visto": "2026-12-28"
+  },
+  "dgt-31390708": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31390708",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 286.714 · sentido creciente · orientación este",
+   "visto": "2026-12-28"
   }
  },
  "avenida-de-valencia": {
@@ -9536,6 +9624,61 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 21.318 · sentido creciente · orientación oeste",
+   "visto": "2026-12-28"
+  },
+  "dgt-31389478": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31389478",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 14.438 · sentido creciente · orientación sureste",
+   "visto": "2026-12-28"
+  },
+  "dgt-31390723": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31390723",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 14.439 · sentido creciente · orientación sureste",
+   "visto": "2026-12-28"
+  },
+  "dgt-31391112": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31391112",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 33.86 · sentido creciente · orientación noreste",
+   "visto": "2026-12-28"
+  },
+  "dgt-31391471": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31391471",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 16.545 · sentido decreciente · orientación noroeste",
+   "visto": "2026-12-28"
+  },
+  "dgt-31391649": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31391649",
+   "inicio": "2026-12-28",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 14.788 · sentido decreciente · orientación norte",
    "visto": "2026-12-28"
   }
  }
