@@ -17,7 +17,7 @@ function set(v){try{localStorage.setItem(K,v)}catch(e){}}
 function close(){if(b&&b.parentNode)b.parentNode.removeChild(b);b=null}
 function choose(v){set(v);gtag('consent','update',{analytics_storage:v});if(v==='granted')gtag('event','page_view');close()}
 function open(){if(b)return;b=document.createElement('div');b.id='oi-cb';b.setAttribute('role','dialog');b.setAttribute('aria-label','Cookies de estadísticas');
-b.innerHTML='<p>Usamos Google Analytics para medir de forma estadística el uso de la web. Solo se activa si aceptas. <a href="/privacidad.html">Más información</a></p><div><button type="button" data-v="denied">Rechazar</button><button type="button" data-v="granted">Aceptar</button></div>';
+b.innerHTML='<p>Usamos Google Analytics para medir de forma estadística el uso de la web. Solo se activa si aceptas. <a href="/privacidad.html">Política de privacidad y cookies</a></p><div><button type="button" data-v="denied">Rechazar</button><button type="button" data-v="granted">Aceptar</button></div>';
 b.addEventListener('click',function(e){var v=e.target&&e.target.getAttribute&&e.target.getAttribute('data-v');if(v)choose(v)});
 document.body.appendChild(b)}
 function init(){var s=document.createElement('style');
@@ -63,7 +63,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 28px}
 <main>
 <article>
 <h1>Política de privacidad y cookies</h1>
-<p class="mute">Última actualización: 15 de noviembre de 2026</p>
+<p class="mute">Última actualización: 28 de diciembre de 2026</p>
 
 <h2>1. Responsable</h2>
 <p>El responsable de este sitio web (obraseincidenciaszaragoza.es) es <strong>Adán Nahir Abad Mora</strong> (organización <strong>TechECS_EU</strong>), con correo de contacto <strong>techecs.eu@gmail.com</strong>.</p>
@@ -82,7 +82,6 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 28px}
 <li><strong>Google AdSense (Google Ireland Ltd.)</strong>: muestra publicidad. Google y sus socios publicitarios pueden usar cookies e identificadores para mostrar anuncios y medir su rendimiento. Para visitantes del Espacio Económico Europeo, el Reino Unido y Suiza se solicita tu consentimiento mediante un mensaje de gestión de consentimiento (CMP) antes de usar estas tecnologías. Más información: <a href="https://policies.google.com/technologies/ads?hl=es" target="_blank" rel="noopener">cómo usa Google los datos en publicidad</a>.</li>
 <li><strong>Google Analytics (Google Ireland Ltd.)</strong>: mide de forma estadística el uso del sitio (páginas vistas, origen de las visitas, tipo de dispositivo). Usa cookies o identificadores propios y, para visitantes del Espacio Económico Europeo, el Reino Unido y Suiza, solo se activa si das tu consentimiento. Más información: <a href="https://policies.google.com/technologies/partner-sites?hl=es" target="_blank" rel="noopener">cómo usa Google los datos de los sitios que usan sus servicios</a>.</li>
 <li><strong>OpenStreetMap</strong>: proporciona las imágenes del mapa y la localización de direcciones. Al cargar el mapa, tu IP llega a sus servidores. Más información en la <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">política de privacidad de la Fundación OSM</a>.</li>
-<li><strong>Google Fonts</strong>: sirve las tipografías de la web, por lo que tu IP llega a los servidores de Google.</li>
 <li><strong>cdnjs (Cloudflare)</strong>: entrega la librería del mapa (Leaflet), por lo que tu IP llega a sus servidores.</li>
 </ul>
 

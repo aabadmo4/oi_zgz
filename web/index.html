@@ -17,7 +17,7 @@ function set(v){try{localStorage.setItem(K,v)}catch(e){}}
 function close(){if(b&&b.parentNode)b.parentNode.removeChild(b);b=null}
 function choose(v){set(v);gtag('consent','update',{analytics_storage:v});if(v==='granted')gtag('event','page_view');close()}
 function open(){if(b)return;b=document.createElement('div');b.id='oi-cb';b.setAttribute('role','dialog');b.setAttribute('aria-label','Cookies de estadísticas');
-b.innerHTML='<p>Usamos Google Analytics para medir de forma estadística el uso de la web. Solo se activa si aceptas. <a href="/privacidad.html">Más información</a></p><div><button type="button" data-v="denied">Rechazar</button><button type="button" data-v="granted">Aceptar</button></div>';
+b.innerHTML='<p>Usamos Google Analytics para medir de forma estadística el uso de la web. Solo se activa si aceptas. <a href="/privacidad.html">Política de privacidad y cookies</a></p><div><button type="button" data-v="denied">Rechazar</button><button type="button" data-v="granted">Aceptar</button></div>';
 b.addEventListener('click',function(e){var v=e.target&&e.target.getAttribute&&e.target.getAttribute('data-v');if(v)choose(v)});
 document.body.appendChild(b)}
 function init(){var s=document.createElement('style');
@@ -57,12 +57,17 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 ]}
 </script>
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <!-- AdSense: el ID de editor también está en ADS.client (más abajo) -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2672664299641705" crossorigin="anonymous"></script>
 <style>
+/* Barlow y Barlow Condensed (licencia OFL en /fonts/OFL.txt), alojadas en la propia web */
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(/fonts/barlow-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(/fonts/barlow-500.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(/fonts/barlow-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Barlow Condensed";font-weight:800;font-display:swap;src:url(/fonts/barlow-condensed-800.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{--bg:#f2f1ec;--panel:#fff;--ink:#1d2024;--mute:#5d646c;--line:#d9d8d2;--sign:#ffc400;--asfalto:#22262b;--focus:#0b57d0;--err:#b3261e}
 @media(prefers-color-scheme:dark){:root{--bg:#171a1e;--panel:#22262b;--ink:#eceae4;--mute:#a4abb3;--line:#3a4048;--focus:#8ab4f8;--err:#ffb4ab}}
 *{box-sizing:border-box}
@@ -311,7 +316,9 @@ const r=x.match(/^(.+?)\s+(AVENIDA DE|CARRETERA|CRT)$/i);if(r){pre=/^av/i.test(r
 x=x.toLowerCase().replace(/(^|[\s(.\-])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase()).replace(/\b(Ii|Iii|Iv|Vi|Vii|Viii|Ix)\b/g,v=>v.toUpperCase()).split(' ').map((w,k)=>k&&MIN_.test(w)?w.toLowerCase():w).join(' ');
 return{nom:(pre?pre+' ':'')+x,num:n==='0'?'':n}}
 const dUTC=s=>{const [y,m,d]=String(s).split('-').map(Number);return Date.UTC(y,m-1,d)};
-const fCorta=(s,sinAnio)=>new Date(dUTC(s)).toLocaleDateString('es-ES',{day:'numeric',month:'short',...(sinAnio?{}:{year:'numeric'}),timeZone:'UTC'});
+// Los formateadores se crean una vez: crear uno por fecha es lento en móviles
+const FMT=[{year:'numeric'},{}].map(o=>new Intl.DateTimeFormat('es-ES',{day:'numeric',month:'short',...o,timeZone:'UTC'}));
+const fCorta=(s,sinAnio)=>FMT[sinAnio?1:0].format(dUTC(s));
 const dias=n=>n===1?'1 día':n+' días';
 function estado(i){const h=new Date(),hoy=Date.UTC(h.getFullYear(),h.getMonth(),h.getDate()),a=i.inicio&&dUTC(i.inicio),b=i.fin&&dUTC(i.fin),D=864e5;
 if(a&&a>hoy){const n=Math.round((a-hoy)/D);return{k:'k-fut',t:'Próxima',r:n===1?'Empieza mañana':'Empieza en '+dias(n)}}
@@ -359,19 +366,25 @@ b.onclick=async()=>{const url=location.origin+'/#'+i.id,text=textoCompartir(i);
 if(navigator.share){try{await navigator.share({title:'Obras e Incidencias Zaragoza',text,url})}catch(_){}return}
 const t=b.textContent;try{await navigator.clipboard.writeText(text+'\n'+url);b.textContent='✓ Mensaje copiado'}catch(_){b.textContent='No se pudo copiar'}setTimeout(()=>b.textContent=t,2000)}});
 map.on('popupclose',()=>{try{history.replaceState(null,'',location.pathname+location.search)}catch(_){}});
-function pintar(){
-limite=PAG;
+// Marcador, trazado y texto de búsqueda de cada incidencia: se crean una vez y al filtrar solo se muestran u ocultan
+const fichas=new Map();let diaFichas=0,esperaQ=0;
+function ficha(i){let x=fichas.get(i);if(x)return x;const fut=estado(i).k==='k-fut';
+const m=L.marker([i.lat,i.lon],{icon:icono(i,fut),title:nombreVis(i),zIndexOffset:fut?-1000:0}).bindPopup(()=>popup(i),{maxWidth:340,minWidth:240,autoPanPaddingTopLeft:[52,12],autoPanPaddingBottomRight:[56,12]});
+const g=L.layerGroup([m]);if(i.trazado)g.addLayer(L.polyline(i.trazado,{color:(TIPOS[i.tipo]||TIPOS.Otros)[1],weight:6,opacity:.85}));
+x={m,g,txt:plano(`${i.titulo} ${i.nombre||''} ${i.via||''} ${i.detalle||''}`)};fichas.set(i,x);return x}
+// En los filtros, primero se ve el botón pulsado y después se actualizan el mapa y la lista
+const pintarLuego=()=>requestAnimationFrame(()=>setTimeout(pintar));
+function pintar(porMover){
+clearTimeout(esperaQ);limite=PAG;
+if(diaFichas!==hoyUTC()){capa.clearLayers();fichas.clear();diaFichas=hoyUTC()} // al cambiar de día cambia el icono de las próximas
+if(!porMover)map.closePopup(); // al filtrar se cierra la ficha; al mover el mapa, no
 dist.clear();if(radioSel&&miPos)datos.forEach(i=>dist.set(i.id,distM(miPos.lat,miPos.lon,i.lat,i.lon)));
 const q=plano($('q').value.trim()),f=$('fuente').value,b=map.getBounds();
-filtrados=datos.filter(i=>(!tipoSel||i.tipo===tipoSel)&&enEstado(i,estadoSel)&&(!radioSel||dist.get(i.id)<=radioSel)&&(!f||i.fuente===f)&&(!q||plano(`${i.titulo} ${i.nombre||''} ${i.via||''} ${i.detalle||''}`).includes(q))&&(!visSolo||b.contains([i.lat,i.lon])));
+filtrados=datos.filter(i=>(!tipoSel||i.tipo===tipoSel)&&enEstado(i,estadoSel)&&(!radioSel||dist.get(i.id)<=radioSel)&&(!f||i.fuente===f)&&(!q||ficha(i).txt.includes(q))&&(!visSolo||b.contains([i.lat,i.lon])));
 if(radioSel)filtrados.sort((a,b)=>dist.get(a.id)-dist.get(b.id));
-capa.clearLayers();marcas.clear();
-filtrados.forEach(i=>{
-const m=L.marker([i.lat,i.lon],{icon:icono(i,estado(i).k==='k-fut'),title:nombreVis(i),zIndexOffset:estado(i).k==='k-fut'?-1000:0}).bindPopup(()=>popup(i),{maxWidth:340,minWidth:240,autoPanPaddingTopLeft:[52,12],autoPanPaddingBottomRight:[56,12]});
-capa.addLayer(m);
-if(i.trazado)capa.addLayer(L.polyline(i.trazado,{color:(TIPOS[i.tipo]||TIPOS.Otros)[1],weight:6,opacity:.85}));
-marcas.set(i.id,m);
-});
+const ver=new Set(filtrados);marcas.clear();
+fichas.forEach((x,i)=>{if(!ver.has(i))capa.removeLayer(x.g)});
+filtrados.forEach(i=>{const {m,g}=ficha(i);if(!capa.hasLayer(g))capa.addLayer(g);marcas.set(i.id,m)});
 lista();
 }
 function lista(){
@@ -393,7 +406,7 @@ function chips(){const c={};datos.forEach(i=>c[i.tipo]=(c[i.tipo]||0)+1);
 const b=(t,txt,n)=>`<button type="button" class="chip" aria-pressed="${tipoSel===t}" data-t="${t}"${n===0&&tipoSel!==t?' disabled':''}>${tipoSel===t?'✓ ':''}${txt}<small>${n}</small></button>`;
 $('chips').innerHTML=b('','Todas',datos.length)+Object.entries(TIPOS).map(([t,[e]])=>b(t,`${e} ${t}`,c[t]||0)).join('');
 estadosUI()}
-$('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;tipoSel=b.dataset.t===tipoSel?'':b.dataset.t;chips();pintar()};
+$('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;tipoSel=b.dataset.t===tipoSel?'':b.dataset.t;chips();pintarLuego()};
 // ---- Controles del mapa (arriba a la derecha): filtro por estado y leyenda ----
 const MC={}; // clave -> {btn,panel}
 const svgIc=d=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">${d}</svg>`;
@@ -429,7 +442,7 @@ ctlMC.onAdd=()=>{const c=L.DomUtil.create('div','leaflet-control mc'),bar=L.DomU
 const nuevo=(k,ic,etiqueta,cls)=>{const btn=L.DomUtil.create('button','mc-btn',bar);btn.type='button';btn.innerHTML=ic;btn.setAttribute('aria-label',etiqueta);btn.title=etiqueta;btn.setAttribute('aria-haspopup','true');btn.setAttribute('aria-controls','mc-'+k);btn.setAttribute('aria-expanded','false');
 const panel=L.DomUtil.create('div','mc-panel'+(cls?' '+cls:''),c);panel.id='mc-'+k;panel.hidden=true;panel.setAttribute('role','group');panel.setAttribute('aria-label',etiqueta);
 btn.onclick=()=>abrirMC(k);MC[k]={btn,panel};return MC[k]};
-nuevo('estado',IC_RELOJ,'Filtrar por estado').panel.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;estadoSel=b.dataset.e===estadoSel?'':b.dataset.e;chips();pintar();abrirMC('')};
+nuevo('estado',IC_RELOJ,'Filtrar por estado').panel.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;estadoSel=b.dataset.e===estadoSel?'':b.dataset.e;chips();pintarLuego();abrirMC('')};
 nuevo('cerca',IC_UBI,'Cerca de mí').panel.onclick=e=>{const b=e.target.closest('.chip');if(b)elegirRadio(+b.dataset.r)};
 nuevo('leyenda',IC_INFO,'Leyenda de iconos','lg-p').panel.innerHTML=leyendaHTML();
 L.DomEvent.disableClickPropagation(c);L.DomEvent.disableScrollPropagation(c);
@@ -440,8 +453,9 @@ ctlMC.addTo(map);cercaUI();
 $('cuenta').onclick=e=>{const q=e.target.closest('.qf');if(!q)return;if(q.dataset.q==='r')quitarRadio();else{estadoSel='';chips();pintar()}};
 $('vis').onchange=e=>{visSolo=e.target.checked;pintar()};
 chips();
-['q','fuente'].forEach(id=>$(id).addEventListener('input',pintar));
-map.on('moveend',()=>{if(visSolo)pintar()});
+$('q').addEventListener('input',()=>{clearTimeout(esperaQ);esperaQ=setTimeout(pintar,200)}); // espera a que se deje de escribir
+$('fuente').addEventListener('input',pintarLuego);
+map.on('moveend',()=>{if(visSolo)pintar(true)});
 const adArriba=crearAd('banner');$('adTop').appendChild(adArriba);pushAd(adArriba);
 fetch('data/incidencias.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
 datos=d.incidencias||[];chips();
