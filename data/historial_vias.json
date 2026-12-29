@@ -6284,6 +6284,17 @@
    "titulo": "AP-68",
    "via": "pk 286.562 · sentido creciente · orientación este",
    "visto": "2026-12-28"
+  },
+  "dgt-31483715": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31483715",
+   "inicio": "2026-12-30",
+   "tipo": "Otros",
+   "titulo": "AP-68",
+   "via": "pk 291.215 · sentido creciente · orientación sureste",
+   "visto": "2026-12-30"
   }
  },
  "avenida-de-valencia": {
