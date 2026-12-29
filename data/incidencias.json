@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-29T23:01+01:00",
+ "actualizado": "2026-12-30T00:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 38,
-   "ultima_ok": "2026-12-29T23:01+01:00"
+   "n": 36,
+   "ultima_ok": "2026-12-30T00:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 1,
-   "ultima_ok": "2026-12-29T23:01+01:00"
+   "n": 2,
+   "ultima_ok": "2026-12-30T00:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -338,52 +338,6 @@
    "nombre": "Calle Pedro Cerbuna"
   },
   {
-   "id": "zgz-32134",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "TERUEL PASEO, 10",
-   "via": "Entre Avd. José Anselmo Clavé y el n.º 30 incluido",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
-   "inicio": "2026-12-29",
-   "fin": "2026-12-29",
-   "lat": 41.6485495,
-   "lon": -0.8895989,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.648447,
-      -0.889599
-     ],
-     [
-      41.64849,
-      -0.889591
-     ],
-     [
-      41.648517,
-      -0.889592
-     ],
-     [
-      41.648543,
-      -0.889596
-     ],
-     [
-      41.648571,
-      -0.889608
-     ],
-     [
-      41.648592,
-      -0.889629
-     ],
-     [
-      41.648622,
-      -0.88967
-     ]
-    ]
-   ],
-   "nombre": "Paseo de Teruel"
-  },
-  {
    "id": "zgz-32083",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -466,20 +420,6 @@
    "lon": -0.8794143,
    "precision": "portal",
    "nombre": "Calle Palencia"
-  },
-  {
-   "id": "zgz-32135",
-   "fuente": "Ayuntamiento",
-   "tipo": "Suministro",
-   "titulo": "CLAVE JOSE ANSELMO, 11",
-   "via": "",
-   "detalle": "Cortes de Agua. Desde las 10 hasta las 12 horas",
-   "inicio": "2026-12-29",
-   "fin": "2026-12-29",
-   "lat": 41.6528206,
-   "lon": -0.8935064,
-   "precision": "calle",
-   "nombre": "Calle José Anselmo Clavé"
   },
   {
    "id": "zgz-31933",
@@ -684,6 +624,20 @@
    "fin": null,
    "lat": 41.67962,
    "lon": -0.8800469,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31483376",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 308.984 · sentido decreciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-29",
+   "fin": null,
+   "lat": 41.62518,
+   "lon": -1.00998,
    "precision": "exacta"
   }
  ]
