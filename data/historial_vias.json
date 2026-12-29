@@ -5708,6 +5708,50 @@
    "titulo": "A-2",
    "via": "pk 310.579 · sentido creciente · orientación noreste",
    "visto": "2026-12-29"
+  },
+  "dgt-31472857": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31472857",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 319.739 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-29"
+  },
+  "dgt-31473028": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31473028",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 314.561 · sentido creciente · orientación noreste",
+   "visto": "2026-12-29"
+  },
+  "dgt-31473177": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31473177",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 318.522 · sentido creciente · orientación noreste",
+   "visto": "2026-12-29"
+  },
+  "dgt-31473334": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31473334",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 319.677 · sentido creciente · orientación este",
+   "visto": "2026-12-29"
   }
  },
  "alvarado-pedro-de": {
@@ -10748,6 +10792,28 @@
    "tipo": "Retención",
    "titulo": "Z-40",
    "via": "pk 23.0–24.0 · sentido decreciente · orientación este",
+   "visto": "2026-12-29"
+  },
+  "dgt-31470000": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31470000",
+   "inicio": "2026-12-29",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 24.0–25.0 · sentido decreciente · orientación sureste",
+   "visto": "2026-12-29"
+  },
+  "dgt-31472793": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31472793",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 29.461 · sentido creciente · orientación oeste",
    "visto": "2026-12-29"
   }
  }
