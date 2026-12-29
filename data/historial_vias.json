@@ -5235,6 +5235,50 @@
    "titulo": "VS-A-2-C",
    "via": "pk 315.642 · sentido creciente · orientación noreste",
    "visto": "2026-12-29"
+  },
+  "dgt-31440288": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31440288",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 320.892 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-29"
+  },
+  "dgt-31440500": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31440500",
+   "inicio": "2026-12-29",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 315.9–316.2 · sentido creciente · orientación este",
+   "visto": "2026-12-29"
+  },
+  "dgt-31442092": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31442092",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 316.605 · sentido decreciente · orientación suroeste",
+   "visto": "2026-12-29"
+  },
+  "dgt-31442126": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31442126",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 315.607 · sentido decreciente · orientación suroeste",
+   "visto": "2026-12-29"
   }
  },
  "alvarado-pedro-de": {
@@ -5869,6 +5913,19 @@
    "titulo": "IRANZO (DOCTOR), 6",
    "via": "Números pares, entre C/ Compromiso de Caspe y C/ Batalla de Lepanto",
    "visto": "2026-12-16"
+  }
+ },
+ "calle-jaime-ferran": {
+  "zgz-31618": {
+   "detalle": "Continuando con la canalización eléctrica",
+   "fin": "2027-01-22",
+   "fuente": "Ayuntamiento",
+   "id": "zgz-31618",
+   "inicio": "2026-11-12",
+   "tipo": "Otros",
+   "titulo": "FERRAN JAIME, 9",
+   "via": "",
+   "visto": "2026-12-29"
   }
  },
  "calle-jeronimo-cancer": {
@@ -10075,6 +10132,39 @@
    "tipo": "Obras",
    "titulo": "Z-40",
    "via": "pk 33.2 · sentido creciente · orientación noreste",
+   "visto": "2026-12-29"
+  },
+  "dgt-31438767": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31438767",
+   "inicio": "2026-12-29",
+   "tipo": "Obras",
+   "titulo": "Z-40",
+   "via": "pk 33.2 · sentido creciente · orientación noreste",
+   "visto": "2026-12-29"
+  },
+  "dgt-31441622": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31441622",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 21.822 · sentido creciente · orientación suroeste",
+   "visto": "2026-12-29"
+  },
+  "dgt-31441707": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31441707",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 23.886 · sentido creciente · orientación oeste",
    "visto": "2026-12-29"
   }
  }
