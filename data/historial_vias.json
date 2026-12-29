@@ -5873,6 +5873,28 @@
    "titulo": "A-2",
    "via": "pk 320.09 · sentido creciente · orientación este",
    "visto": "2026-12-29"
+  },
+  "dgt-31479935": {
+   "detalle": "Obras en la vía",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31479935",
+   "inicio": "2026-12-29",
+   "tipo": "Obras",
+   "titulo": "A-2",
+   "via": "pk 322.3–322.8 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-29"
+  },
+  "dgt-31480674": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31480674",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 315.911 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-29"
   }
  },
  "alvarado-pedro-de": {
@@ -10979,6 +11001,61 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 20.464 · sentido decreciente · orientación este",
+   "visto": "2026-12-29"
+  },
+  "dgt-31480759": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31480759",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 32.883 · sentido decreciente · orientación sur",
+   "visto": "2026-12-29"
+  },
+  "dgt-31480776": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31480776",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 31.876 · sentido decreciente · orientación sureste",
+   "visto": "2026-12-29"
+  },
+  "dgt-31480844": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31480844",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 28.012 · sentido decreciente · orientación este",
+   "visto": "2026-12-29"
+  },
+  "dgt-31480846": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31480846",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 31.12 · sentido creciente · orientación oeste",
+   "visto": "2026-12-29"
+  },
+  "dgt-31480853": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31480853",
+   "inicio": "2026-12-29",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 31.947 · sentido creciente · orientación noroeste",
    "visto": "2026-12-29"
   }
  }
