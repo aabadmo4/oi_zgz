@@ -10980,6 +10980,28 @@
    "titulo": "Z-40",
    "via": "pk 32.284 · sentido creciente · orientación norte",
    "visto": "2026-12-30"
+  },
+  "dgt-31485878": {
+   "detalle": "Tráfico lento",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31485878",
+   "inicio": "2026-12-30",
+   "tipo": "Retención",
+   "titulo": "Z-40",
+   "via": "pk 20.18–20.5 · sentido decreciente · orientación este",
+   "visto": "2026-12-30"
+  },
+  "dgt-31486483": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31486483",
+   "inicio": "2026-12-30",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 15.558 · sentido decreciente · orientación norte",
+   "visto": "2026-12-30"
   }
  }
 }
