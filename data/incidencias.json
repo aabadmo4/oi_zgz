@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-30T23:01+01:00",
+ "actualizado": "2026-12-31T00:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 36,
-   "ultima_ok": "2026-12-30T23:01+01:00"
+   "n": 33,
+   "ultima_ok": "2026-12-31T00:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 0,
-   "ultima_ok": "2026-12-30T23:01+01:00"
+   "n": 1,
+   "ultima_ok": "2026-12-31T00:01+01:00"
   }
  },
- "sin_ubicar": 3,
+ "sin_ubicar": 1,
  "incidencias": [
   {
    "id": "zgz-25688",
@@ -535,56 +535,6 @@
    "nombre": "Calle de Enmedio"
   },
   {
-   "id": "zgz-32081",
-   "fuente": "Ayuntamiento",
-   "tipo": "Otros",
-   "titulo": "REBOLLEDO RODRIGO DE, 53",
-   "via": "",
-   "detalle": "Para realizar una canalización eléctrica a la altura del n.o 53",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-30",
-   "lat": 41.6459811,
-   "lon": -0.8626608,
-   "precision": "calle",
-   "trazado": [
-    [
-     [
-      41.645831,
-      -0.86115
-     ],
-     [
-      41.645872,
-      -0.861536
-     ],
-     [
-      41.645901,
-      -0.861835
-     ],
-     [
-      41.64591,
-      -0.861949
-     ],
-     [
-      41.645919,
-      -0.862046
-     ],
-     [
-      41.646021,
-      -0.863055
-     ],
-     [
-      41.64612,
-      -0.864067
-     ],
-     [
-      41.646131,
-      -0.864172
-     ]
-    ]
-   ],
-   "nombre": "Calle Rodrigo Rebolledo"
-  },
-  {
    "id": "zgz-31675",
    "fuente": "Ayuntamiento",
    "tipo": "Otros",
@@ -611,6 +561,20 @@
    "lon": -0.8946807,
    "precision": "portal",
    "nombre": "Avenida de Valencia"
+  },
+  {
+   "id": "dgt-31523735",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 488.069 · sentido decreciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2026-12-30",
+   "fin": null,
+   "lat": 41.59424,
+   "lon": -0.9416733,
+   "precision": "exacta"
   }
  ]
 }
