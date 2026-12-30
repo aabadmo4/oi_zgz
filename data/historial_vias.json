@@ -6170,6 +6170,17 @@
    "titulo": "A-2",
    "via": "pk 315.391 · sentido decreciente · orientación suroeste",
    "visto": "2026-12-30"
+  },
+  "dgt-31518826": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31518826",
+   "inicio": "2026-12-30",
+   "tipo": "Otros",
+   "titulo": "A-2",
+   "via": "pk 306.637 · sentido decreciente · orientación oeste",
+   "visto": "2026-12-30"
   }
  },
  "alvarado-pedro-de": {
@@ -11529,6 +11540,28 @@
    "tipo": "Retención",
    "titulo": "Z-40",
    "via": "pk 23.0–24.0 · sentido decreciente · orientación este",
+   "visto": "2026-12-30"
+  },
+  "dgt-31518712": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31518712",
+   "inicio": "2026-12-30",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 17.88 · sentido creciente · orientación sur",
+   "visto": "2026-12-30"
+  },
+  "dgt-31518859": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31518859",
+   "inicio": "2026-12-30",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 31.852 · sentido decreciente · orientación sureste",
    "visto": "2026-12-30"
   }
  }
