@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T02:01+01:00",
+ "actualizado": "2026-12-30T03:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 36,
-   "ultima_ok": "2026-12-30T02:01+01:00"
+   "ultima_ok": "2026-12-30T03:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 4,
-   "ultima_ok": "2026-12-30T02:01+01:00"
+   "n": 1,
+   "ultima_ok": "2026-12-30T03:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -613,20 +613,6 @@
    "nombre": "Avenida de Valencia"
   },
   {
-   "id": "dgt-31479935",
-   "fuente": "DGT",
-   "tipo": "Obras",
-   "titulo": "A-2",
-   "via": "pk 322.3–322.8 · sentido decreciente · orientación oeste",
-   "detalle": "Obras en la vía",
-   "causa": "Obras en la vía",
-   "inicio": "2026-12-29",
-   "fin": null,
-   "lat": 41.67962,
-   "lon": -0.8800469,
-   "precision": "exacta"
-  },
-  {
    "id": "dgt-31483956",
    "fuente": "DGT",
    "tipo": "Obras",
@@ -638,34 +624,6 @@
    "fin": null,
    "lat": 41.622368,
    "lon": -1.020695,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31484042",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 20.683 · sentido creciente · orientación suroeste",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-30",
-   "fin": null,
-   "lat": 41.62349,
-   "lon": -0.85472,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31484135",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "Z-40",
-   "via": "pk 32.284 · sentido creciente · orientación norte",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2026-12-30",
-   "fin": null,
-   "lat": 41.6279,
-   "lon": -0.97336,
    "precision": "exacta"
   }
  ]
