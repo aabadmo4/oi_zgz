@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T20:01+01:00",
+ "actualizado": "2026-12-30T21:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 36,
-   "ultima_ok": "2026-12-30T20:01+01:00"
+   "ultima_ok": "2026-12-30T21:01+01:00"
   },
   "dgt": {
    "ok": true,
    "n": 2,
-   "ultima_ok": "2026-12-30T20:01+01:00"
+   "ultima_ok": "2026-12-30T21:01+01:00"
   }
  },
  "sin_ubicar": 3,
@@ -627,17 +627,17 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31519700",
+   "id": "dgt-31521784",
    "fuente": "DGT",
    "tipo": "Otros",
-   "titulo": "A-68",
-   "via": "pk 234.024 · sentido decreciente · orientación sureste",
+   "titulo": "N-125",
+   "via": "pk 4.428 · sentido creciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2026-12-30",
    "fin": null,
-   "lat": 41.63079,
-   "lon": -0.85666,
+   "lat": 41.664616,
+   "lon": -0.997478,
    "precision": "exacta"
   }
  ]
