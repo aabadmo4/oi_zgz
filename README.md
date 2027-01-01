@@ -176,6 +176,7 @@ El `cron` de GitHub Actions (`schedule: '17 * * * *'`) no funciona de forma fiab
 ├── web/                           # Archivos estáticos de la web: se publican tal cual en la raíz del sitio
 │   ├── index.html                 # Aplicación (HTML + CSS + JS, sin build)
 │   ├── acerca.html, avisolegal.html, privacidad.html
+│   ├── fonts/                     # Barlow y Barlow Condensed (woff2, licencia OFL): no se piden a Google
 │   ├── ads.txt                    # Google AdSense
 │   ├── CNAME                      # Dominio personalizado (también lo usa generar_paginas.py para las URLs)
 │   └── favicon.ico, icon-*.png, apple-touch-icon.png, obraseincidenciaszaragoza.jpg   # Iconos e imagen
@@ -356,6 +357,7 @@ Toda ayuda es bienvenida. Algunas ideas basadas en el estado actual del código:
 - [Ayuntamiento de Zaragoza](https://www.zaragoza.es/) y [DGT](https://www.dgt.es/) (datos públicos)
 - Mapa y geocodificación: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright), [Nominatim](https://nominatim.org/)
 - Mapa interactivo: [Leaflet](https://leafletjs.com/)
+- Tipografías: [Barlow](https://github.com/jpt/barlow), con licencia SIL OFL 1.1 (`web/fonts/OFL.txt`)
 
 ## Licencia
 
