@@ -10558,6 +10558,17 @@
    "titulo": "Z-40",
    "via": "pk 22.0–23.0 · sentido creciente · orientación suroeste",
    "visto": "2027-01-02"
+  },
+  "dgt-31546218": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31546218",
+   "inicio": "2027-01-02",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 23.371 · sentido creciente · orientación suroeste",
+   "visto": "2027-01-02"
   }
  }
 }
