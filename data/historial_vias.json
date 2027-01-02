@@ -10545,7 +10545,7 @@
    "inicio": "2027-01-02",
    "tipo": "Retención",
    "titulo": "Z-40",
-   "via": "pk 23.0–24.0 · sentido decreciente · orientación este",
+   "via": "pk 23.0–26.0 · sentido decreciente · orientación este",
    "visto": "2027-01-02"
   },
   "dgt-31543015": {
@@ -10568,6 +10568,17 @@
    "tipo": "Otros",
    "titulo": "Z-40",
    "via": "pk 23.371 · sentido creciente · orientación suroeste",
+   "visto": "2027-01-02"
+  },
+  "dgt-31548098": {
+   "detalle": "Vehículo detenido",
+   "fin": null,
+   "fuente": "DGT",
+   "id": "dgt-31548098",
+   "inicio": "2027-01-02",
+   "tipo": "Otros",
+   "titulo": "Z-40",
+   "via": "pk 24.463 · sentido decreciente · orientación este",
    "visto": "2027-01-02"
   }
  }

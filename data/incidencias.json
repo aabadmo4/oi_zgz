@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T13:01+01:00",
+ "actualizado": "2027-01-02T14:01+01:00",
  "licencia": "CC BY 4.0",
  "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "atribucion": "Origen de los datos: Ayuntamiento de Zaragoza y Dirección General de Tráfico (DGT). Datos tratados (nombres normalizados y ubicaciones geocodificadas) por Obras e Incidencias Zaragoza. El Ayuntamiento y la DGT no avalan este servicio.",
@@ -7,12 +7,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 29,
-   "ultima_ok": "2027-01-02T13:01+01:00"
+   "ultima_ok": "2027-01-02T14:01+01:00"
   },
   "dgt": {
    "ok": true,
-   "n": 3,
-   "ultima_ok": "2027-01-02T13:01+01:00"
+   "n": 4,
+   "ultima_ok": "2027-01-02T14:01+01:00"
   }
  },
  "sin_ubicar": 1,
@@ -511,7 +511,7 @@
    "fuente": "DGT",
    "tipo": "Retención",
    "titulo": "Z-40",
-   "via": "pk 23.0–24.0 · sentido decreciente · orientación este",
+   "via": "pk 23.0–26.0 · sentido decreciente · orientación este",
    "detalle": "Tráfico lento",
    "causa": "Tráfico lento",
    "inicio": "2027-01-02",
@@ -521,31 +521,45 @@
    "precision": "exacta"
   },
   {
-   "id": "dgt-31544659",
-   "fuente": "DGT",
-   "tipo": "Otros",
-   "titulo": "A-2",
-   "via": "pk 305.484 · sentido creciente · orientación este",
-   "detalle": "Vehículo detenido",
-   "causa": "Vehículo detenido",
-   "inicio": "2027-01-02",
-   "fin": null,
-   "lat": 41.618587,
-   "lon": -1.049193,
-   "precision": "exacta"
-  },
-  {
-   "id": "dgt-31546218",
+   "id": "dgt-31548098",
    "fuente": "DGT",
    "tipo": "Otros",
    "titulo": "Z-40",
-   "via": "pk 23.371 · sentido creciente · orientación suroeste",
+   "via": "pk 24.463 · sentido decreciente · orientación este",
    "detalle": "Vehículo detenido",
    "causa": "Vehículo detenido",
    "inicio": "2027-01-02",
    "fin": null,
-   "lat": 41.60842,
-   "lon": -0.8785,
+   "lat": 41.60475,
+   "lon": -0.890638,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31548676",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 504.797 · sentido decreciente · orientación sur",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2027-01-02",
+   "fin": null,
+   "lat": 41.69339,
+   "lon": -0.87015,
+   "precision": "exacta"
+  },
+  {
+   "id": "dgt-31548712",
+   "fuente": "DGT",
+   "tipo": "Otros",
+   "titulo": "N-330",
+   "via": "pk 503.638 · sentido decreciente · orientación suroeste",
+   "detalle": "Vehículo detenido",
+   "causa": "Vehículo detenido",
+   "inicio": "2027-01-02",
+   "fin": null,
+   "lat": 41.68528,
+   "lon": -0.87405,
    "precision": "exacta"
   }
  ]
